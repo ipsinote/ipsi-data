@@ -1,60 +1,40 @@
 {
-"checkedAt": "2026-11-25T08:45+09:00",
+"checkedAt": "2026-11-29T10:16+09:00",
 "registry": {
 "updated": "2026-11-25",
 "rules": 60,
 "sources": 78
 },
 "run": {
-"auto": 60,
-"opened": 30,
-"ok": 30,
+"auto": 59,
+"opened": 37,
+"ok": 37,
 "robots": 0,
 "failed": 0,
 "thin": 0,
-"notDue": 30
+"notDue": 22
 },
 "summary": {
-"high": 4,
-"mid": 5,
-"low": 1
+"high": 2,
+"mid": 3,
+"low": 0
 },
 "events": [
 {
-"source": "g-spam",
+"source": "g-oauth-verify",
 "rules": [
-"R-G1"
+"R-YT16"
 ],
 "level": "high",
-"what": "수정일 Last updated 2026-08-28 → Last updated 2026-11-23 · 새 부분: Some back button hijacking was caused by third-party advertising platforms. Are / Can users report sites that engage in back button hijacking? / Does this policy apply to sites in Google Discover? / Does the back button hijacking policy apply if a user arrives at a website from / Does the back button hijacking policy apply when a website opens an external app"
+"what": "감시 낱말이 사라짐: personal use · 바뀐 부분: When is verification not needed"
 },
 {
-"source": "yt-api-insert",
+"source": "yt-api-rmf",
 "rules": [
-"R-YT5",
-"R-YT19"
+"R-YT15"
 ],
 "level": "high",
-"what": "수정일 Last updated 2026-11-12 → Last updated 2026-11-23 · 바뀐 부분: Request body"
-},
-{
-"source": "yt-api-quota",
-"rules": [
-"R-YT5"
-],
-"level": "high",
-"what": "수정일 Last updated 2026-11-12 → Last updated 2026-11-23 · 바뀐 부분: Quota and Compliance Audits Stay organized with collections Save and categorize"
-},
-{
-"source": "yt-api-videos",
-"rules": [
-"R-YT3",
-"R-YT5",
-"R-YT6",
-"R-YT19"
-],
-"level": "high",
-"what": "수정일 Last updated 2026-11-17 → Last updated 2026-11-23 · 바뀐 부분: Properties"
+"what": "수정일 Last updated 2026-10-15 → Last updated 2026-11-06 · 바뀐 부분: (첫 부분) / YouTube API Services - Required Minimum Functionality Stay organized with collec / YouTube embedded player and video playback / API Client Identity and Credentials / Set the Referer / Referer format"
 },
 {
 "source": "ai-code-changelog",
@@ -66,33 +46,13 @@
 "source": "ai-deprecations",
 "rules": [],
 "level": "mid",
-"what": "바뀐 부분: Overview / Migrating to replacements / Model status / 2026-09-30: Claude Sonnet 4.5 model · 새 부분: 2026-11-23: Claude Opus 4.5 model"
-},
-{
-"source": "ai-relnotes-app",
-"rules": [],
-"level": "mid",
-"what": "새 부분: November 24, 2026"
+"what": "바뀐 부분: Migrating to replacements / 2026-09-30: Claude Sonnet 4.5 model"
 },
 {
 "source": "ai-relnotes-platform",
 "rules": [],
 "level": "mid",
-"what": "새 부분: November 23, 2026 · 없어진 부분: April 23, 2026"
-},
-{
-"source": "g-status",
-"rules": [
-"R-G3"
-],
-"level": "mid",
-"what": "바뀐 부분: 2026"
-},
-{
-"source": "ai-migration",
-"rules": [],
-"level": "low",
-"what": "처음 기록"
+"what": "바뀐 부분: November 23, 2026 · 새 부분: November 20, 2026 / November 4, 2026 · 없어진 부분: April 29, 2026 / April 24, 2026"
 }
 ],
 "sources": {
@@ -105,7 +65,7 @@
 "rules": [
 "R-YT1"
 ],
-"checkedAt": "2026-11-25T08:45+09:00",
+"checkedAt": "2026-11-29T10:16+09:00",
 "status": "ok",
 "final": "",
 "title": "YouTube channel monetization policies - YouTube Help",
@@ -207,7 +167,7 @@
 "slideshow": 1,
 "reused content": 11
 },
-"lastOk": "2026-11-25T08:45+09:00",
+"lastOk": "2026-11-29T10:16+09:00",
 "failStreak": 0,
 "watchMissing": []
 },
@@ -220,7 +180,7 @@
 "rules": [
 "R-YT2"
 ],
-"checkedAt": "2026-11-25T08:45+09:00",
+"checkedAt": "2026-11-29T10:16+09:00",
 "status": "ok",
 "final": "",
 "title": "Spam Policy - YouTube Help",
@@ -252,7 +212,7 @@
 "automat": 2,
 "strike": 4
 },
-"lastOk": "2026-11-25T08:45+09:00",
+"lastOk": "2026-11-29T10:16+09:00",
 "failStreak": 0,
 "watchMissing": [],
 "changedAt": "2026-10-24T06:19+09:00",
@@ -271,7 +231,7 @@
 "rules": [
 "R-YT3"
 ],
-"checkedAt": "2026-11-25T08:45+09:00",
+"checkedAt": "2026-11-29T10:16+09:00",
 "status": "ok",
 "final": "",
 "title": "Disclosing use of GenAI content - Android phone & tablet - YouTube Help",
@@ -336,7 +296,7 @@
 "realistic": 14,
 "voice": 3
 },
-"lastOk": "2026-11-25T08:45+09:00",
+"lastOk": "2026-11-29T10:16+09:00",
 "failStreak": 0,
 "watchMissing": [
 "altered or synthetic"
@@ -351,7 +311,7 @@
 "rules": [
 "R-YT4"
 ],
-"checkedAt": "2026-11-25T08:45+09:00",
+"checkedAt": "2026-11-29T10:16+09:00",
 "status": "ok",
 "final": "",
 "title": "YouTube Partner Program overview & eligibility - Computer - YouTube Help",
@@ -423,7 +383,7 @@
 "8,000": 0,
 "20 million": 0
 },
-"lastOk": "2026-11-25T08:45+09:00",
+"lastOk": "2026-11-29T10:16+09:00",
 "failStreak": 0,
 "watchMissing": [
 "8,000",
@@ -532,7 +492,7 @@
 "R-YT5",
 "R-YT19"
 ],
-"checkedAt": "2026-11-25T08:45+09:00",
+"checkedAt": "2026-11-29T10:16+09:00",
 "status": "ok",
 "final": "https://developers.google.com/youtube/data/reference/rest/v3/videos/insert?hl=en",
 "title": "Videos: insert  |  YouTube Data API  |  Google for Developers",
@@ -602,7 +562,7 @@
 "quota": 3,
 "paidProductPlacementDetails": 1
 },
-"lastOk": "2026-11-25T08:45+09:00",
+"lastOk": "2026-11-29T10:16+09:00",
 "failStreak": 0,
 "watchMissing": [
 "audit"
@@ -628,7 +588,7 @@
 "R-YT5",
 "R-YT19"
 ],
-"checkedAt": "2026-11-25T08:45+09:00",
+"checkedAt": "2026-11-29T10:16+09:00",
 "status": "ok",
 "final": "https://developers.google.com/youtube/data/revision_history?hl=en",
 "title": "Revision History  |  YouTube Data API  |  Google for Developers",
@@ -962,7 +922,7 @@
 "private": 19,
 "hasPaidProductPlacement": 2
 },
-"lastOk": "2026-11-25T08:45+09:00",
+"lastOk": "2026-11-29T10:16+09:00",
 "failStreak": 0,
 "watchMissing": [],
 "changedAt": "2026-11-22T09:21+09:00",
@@ -988,7 +948,7 @@
 "rules": [
 "R-IG1"
 ],
-"checkedAt": "2026-11-25T08:45+09:00",
+"checkedAt": "2026-11-29T10:16+09:00",
 "status": "ok",
 "final": "",
 "title": "Helping Creators Find New Audiences | Instagram for Creators | Instagram for Creators",
@@ -1034,7 +994,7 @@
 "aggregator": 5,
 "watermark": 1
 },
-"lastOk": "2026-11-25T08:45+09:00",
+"lastOk": "2026-11-29T10:16+09:00",
 "failStreak": 0,
 "watchMissing": [],
 "changedAt": "2026-11-15T08:55+09:00",
@@ -1057,7 +1017,7 @@
 "rules": [
 "R-IG2"
 ],
-"checkedAt": "2026-11-25T08:45+09:00",
+"checkedAt": "2026-11-29T10:16+09:00",
 "status": "ok",
 "final": "https://developers.facebook.com/documentation/instagram-platform/content-publishing",
 "title": "",
@@ -1075,7 +1035,7 @@
 "24 hour": 1,
 "is_ai_generated": 3
 },
-"lastOk": "2026-11-25T08:45+09:00",
+"lastOk": "2026-11-29T10:16+09:00",
 "failStreak": 0,
 "watchMissing": [],
 "changedAt": "2026-11-06T22:06+09:00",
@@ -1094,7 +1054,7 @@
 "rules": [
 "R-TH1"
 ],
-"checkedAt": "2026-11-25T08:45+09:00",
+"checkedAt": "2026-11-29T10:16+09:00",
 "status": "ok",
 "final": "https://developers.facebook.com/documentation/threads/posts",
 "title": "",
@@ -1111,7 +1071,7 @@
 "250": 1,
 "tester": 2
 },
-"lastOk": "2026-11-25T08:45+09:00",
+"lastOk": "2026-11-29T10:16+09:00",
 "failStreak": 0,
 "watchMissing": [],
 "changedAt": "2026-11-22T09:21+09:00",
@@ -1165,7 +1125,7 @@
 "rules": [
 "R-TT1"
 ],
-"checkedAt": "2026-11-25T08:45+09:00",
+"checkedAt": "2026-11-29T10:16+09:00",
 "status": "ok",
 "final": "https://developers.tiktok.com/docs/en/content-sharing-guidelines",
 "title": "Content Sharing Guidelines | TikTok for Developers",
@@ -1208,7 +1168,7 @@
 "internal": 1,
 "5 users": 1
 },
-"lastOk": "2026-11-25T08:45+09:00",
+"lastOk": "2026-11-29T10:16+09:00",
 "failStreak": 0,
 "watchMissing": []
 },
@@ -1221,7 +1181,7 @@
 "rules": [
 "R-TT2"
 ],
-"checkedAt": "2026-11-25T08:45+09:00",
+"checkedAt": "2026-11-29T10:16+09:00",
 "status": "ok",
 "final": "https://www.tiktok.com/safety/en/policies-and-engagement/integrity-authenticity",
 "title": "Policies & engagement | TikTok",
@@ -1259,7 +1219,7 @@
 "label": 6,
 "unoriginal": 1
 },
-"lastOk": "2026-11-25T08:45+09:00",
+"lastOk": "2026-11-29T10:16+09:00",
 "failStreak": 0,
 "watchMissing": []
 },
@@ -1423,7 +1383,7 @@
 "rules": [
 "R-G1"
 ],
-"checkedAt": "2026-11-25T08:45+09:00",
+"checkedAt": "2026-11-29T10:16+09:00",
 "status": "ok",
 "final": "",
 "title": "Spam Policies for Google Web Search | Google Search Central  |  Documentation  |  Google for Developers",
@@ -1565,7 +1525,7 @@
 "doorway": 2,
 "site reputation abuse": 0
 },
-"lastOk": "2026-11-25T08:45+09:00",
+"lastOk": "2026-11-29T10:16+09:00",
 "failStreak": 0,
 "watchMissing": [
 "site reputation abuse"
@@ -1594,7 +1554,7 @@
 "rules": [
 "R-G2"
 ],
-"checkedAt": "2026-11-25T08:45+09:00",
+"checkedAt": "2026-11-29T10:16+09:00",
 "status": "ok",
 "final": "",
 "title": "Google Search's Guidance on Generative AI Content on Your Website | Google Search Central  |  Documentation  |  Google f",
@@ -1624,7 +1584,7 @@
 "scaled content abuse": 2,
 "metadata": 4
 },
-"lastOk": "2026-11-25T08:45+09:00",
+"lastOk": "2026-11-29T10:16+09:00",
 "failStreak": 0,
 "watchMissing": []
 },
@@ -1725,7 +1685,7 @@
 "rules": [
 "R-G3"
 ],
-"checkedAt": "2026-11-25T08:45+09:00",
+"checkedAt": "2026-11-29T10:16+09:00",
 "status": "ok",
 "final": "",
 "title": "History for Ranking | Google Search Status Dashboard",
@@ -1770,7 +1730,7 @@
 "spam update": 22,
 "core update": 34
 },
-"lastOk": "2026-11-25T08:45+09:00",
+"lastOk": "2026-11-29T10:16+09:00",
 "failStreak": 0,
 "watchMissing": [],
 "changedAt": "2026-11-25T08:45+09:00",
@@ -1784,8 +1744,8 @@
 "name": "네이버 이용약관",
 "owner": "네이버",
 "url": "https://policy.naver.com/rules/service.html",
-"method": "auto",
-"cycle": "m",
+"method": "manual",
+"cycle": "q",
 "rules": [
 "R-NV1",
 "R-NV2",
@@ -3092,7 +3052,7 @@
 "R-YT14",
 "R-YT15"
 ],
-"checkedAt": "2026-11-25T08:45+09:00",
+"checkedAt": "2026-11-29T10:16+09:00",
 "status": "ok",
 "final": "",
 "title": "YouTube API Services - Developer Policies  |  Google for Developers",
@@ -3176,7 +3136,7 @@
 "independently calculated": 1,
 "30 days": 7
 },
-"lastOk": "2026-11-25T08:45+09:00",
+"lastOk": "2026-11-29T10:16+09:00",
 "failStreak": 0,
 "watchMissing": [
 "Last updated"
@@ -3214,7 +3174,7 @@
 "R-YT6",
 "R-YT19"
 ],
-"checkedAt": "2026-11-25T08:45+09:00",
+"checkedAt": "2026-11-29T10:16+09:00",
 "status": "ok",
 "final": "https://developers.google.com/youtube/data/reference/rest/v3/videos?hl=en",
 "title": "Videos  |  YouTube Data API  |  Google for Developers",
@@ -3249,7 +3209,7 @@
 "defaults to public": 0,
 "paidProductPlacementDetails": 4
 },
-"lastOk": "2026-11-25T08:45+09:00",
+"lastOk": "2026-11-29T10:16+09:00",
 "failStreak": 0,
 "watchMissing": [
 "defaults to public"
@@ -3274,7 +3234,7 @@
 "rules": [
 "R-YT15"
 ],
-"checkedAt": "2026-11-25T08:45+09:00",
+"checkedAt": "2026-11-29T10:16+09:00",
 "status": "ok",
 "final": "",
 "title": "YouTube API Services Terms of Service  |  Google for Developers",
@@ -3398,7 +3358,7 @@
 "watch": {
 "Last updated": 0
 },
-"lastOk": "2026-11-25T08:45+09:00",
+"lastOk": "2026-11-29T10:16+09:00",
 "failStreak": 0,
 "watchMissing": [
 "Last updated"
@@ -3419,7 +3379,7 @@
 "rules": [
 "R-YT5"
 ],
-"checkedAt": "2026-11-25T08:45+09:00",
+"checkedAt": "2026-11-29T10:16+09:00",
 "status": "ok",
 "final": "https://developers.google.com/youtube/data/guides/quota_and_compliance_audits?hl=en",
 "title": "Quota and Compliance Audits  |  YouTube Data API  |  Google for Developers",
@@ -3459,7 +3419,7 @@
 "watch": {
 "100 videos.insert": 0
 },
-"lastOk": "2026-11-25T08:45+09:00",
+"lastOk": "2026-11-29T10:16+09:00",
 "failStreak": 0,
 "watchMissing": [
 "100 videos.insert"
@@ -3484,7 +3444,7 @@
 "rules": [
 "R-YT6"
 ],
-"checkedAt": "2026-11-25T08:45+09:00",
+"checkedAt": "2026-11-29T10:16+09:00",
 "status": "ok",
 "final": "",
 "title": "Set your channel or video’s audience - Computer - YouTube Help",
@@ -3536,7 +3496,7 @@
 "watch": {
 "override the channel setting": 1
 },
-"lastOk": "2026-11-25T08:45+09:00",
+"lastOk": "2026-11-29T10:16+09:00",
 "failStreak": 0,
 "watchMissing": []
 },
@@ -3549,7 +3509,7 @@
 "rules": [
 "R-YT17"
 ],
-"checkedAt": "2026-11-25T08:45+09:00",
+"checkedAt": "2026-11-29T10:16+09:00",
 "status": "ok",
 "final": "",
 "title": "Understand three-minute YouTube Shorts - YouTube Help",
@@ -3602,7 +3562,7 @@
 "three minutes": 4,
 "blocked globally": 2
 },
-"lastOk": "2026-11-25T08:45+09:00",
+"lastOk": "2026-11-29T10:16+09:00",
 "failStreak": 0,
 "watchMissing": []
 },
@@ -3615,7 +3575,7 @@
 "rules": [
 "R-YT16"
 ],
-"checkedAt": "2026-11-25T08:45+09:00",
+"checkedAt": "2026-11-29T10:16+09:00",
 "status": "ok",
 "final": "",
 "title": "Using OAuth 2.0 to Access Google APIs  |  Authorization  |  Google for Developers",
@@ -3699,7 +3659,7 @@
 "watch": {
 "expiring in 7 days": 1
 },
-"lastOk": "2026-11-25T08:45+09:00",
+"lastOk": "2026-11-29T10:16+09:00",
 "failStreak": 0,
 "watchMissing": []
 },
@@ -3712,7 +3672,7 @@
 "rules": [
 "R-YT2"
 ],
-"checkedAt": "2026-11-25T08:45+09:00",
+"checkedAt": "2026-11-29T10:16+09:00",
 "status": "ok",
 "final": "",
 "title": "Community Guidelines strike basics on YouTube - YouTube Help",
@@ -3761,7 +3721,7 @@
 "warning": 9,
 "90 days": 5
 },
-"lastOk": "2026-11-25T08:45+09:00",
+"lastOk": "2026-11-29T10:16+09:00",
 "failStreak": 0,
 "watchMissing": []
 },
@@ -3774,7 +3734,7 @@
 "rules": [
 "R-YT3"
 ],
-"checkedAt": "2026-11-25T08:45+09:00",
+"checkedAt": "2026-11-29T10:16+09:00",
 "status": "ok",
 "final": "https://blog.youtube/news-and-events/improving-ai-labels-viewers-creators/",
 "title": "Improving AI labels for viewers and creators\n            \n          \n           - YouTube Blog",
@@ -3815,7 +3775,7 @@
 "Shorts": 1,
 "label": 9
 },
-"lastOk": "2026-11-25T08:45+09:00",
+"lastOk": "2026-11-29T10:16+09:00",
 "failStreak": 0,
 "watchMissing": []
 },
@@ -3828,69 +3788,69 @@
 "rules": [
 "R-YT15"
 ],
-"checkedAt": "2026-11-01T06:51+09:00",
+"checkedAt": "2026-11-29T10:16+09:00",
 "status": "ok",
 "final": "",
 "title": "YouTube API Services - Required Minimum Functionality  |  Google for Developers",
-"updated": "Last updated 2026-10-15",
-"chars": 16861,
-"hash": "6b6d97f4a2ed",
+"updated": "Last updated 2026-11-06",
+"chars": 16922,
+"hash": "e8db708e92e6",
 "sections": [
 [
 "(첫 부분)",
-"92b640f95944"
+"a94d5e2ee3c5"
 ],
 [
 "YouTube API Services - Required Minimum Functionality Stay organized with collec",
-"251095af0bfd"
+"48e4769c99e8"
 ],
 [
 "YouTube embedded player and video playback",
-"d3cf4f906026"
+"88e48fc5f1b8"
 ],
 [
 "API Client Identity and Credentials",
-"c873e45adfaf"
+"bac2c250b895"
 ],
 [
 "Set the Referer",
-"3b957baf34c3"
+"49a02f8f0503"
 ],
 [
 "Referer format",
-"511d15719831"
+"a87e9a89b4ac"
 ],
 [
 "WebView Type",
-"0ad609c8d7a0"
+"df29a7c42ab0"
 ],
 [
 "Embedded YouTube Player size",
-"99773e4adb2f"
+"018c4736c913"
 ],
 [
 "Autoplay and scripted playbacks",
-"dab6818a241d"
+"614662ac3d7a"
 ],
 [
 "YouTube Player attributes",
-"94e3e37a080d"
+"373920444245"
 ],
 [
 "Overlays and frames",
-"37ccf3c8dba2"
+"42dc1d9308f1"
 ],
 [
 "Mouseovers",
-"08fa2e8c9ae9"
+"f30d3c2279a7"
 ],
 [
 "Uploading videos",
-"365e01ba0d61"
+"7dfb7d7c5b0d"
 ],
 [
 "Data requirements",
-"cada74f0855b"
+"255996774467"
 ],
 [
 "Displaying comments",
@@ -3918,9 +3878,32 @@
 "description": 8,
 "privacy": 2
 },
-"lastOk": "2026-11-01T06:51+09:00",
+"lastOk": "2026-11-29T10:16+09:00",
 "failStreak": 0,
-"watchMissing": []
+"watchMissing": [],
+"changedAt": "2026-11-29T10:16+09:00",
+"changes": {
+"changed": [
+"(첫 부분)",
+"YouTube API Services - Required Minimum Functionality Stay organized with collec",
+"YouTube embedded player and video playback",
+"API Client Identity and Credentials",
+"Set the Referer",
+"Referer format",
+"WebView Type",
+"Embedded YouTube Player size",
+"Autoplay and scripted playbacks",
+"YouTube Player attributes",
+"Overlays and frames",
+"Mouseovers",
+"Uploading videos",
+"Data requirements"
+],
+"updated": [
+"Last updated 2026-10-15",
+"Last updated 2026-11-06"
+]
+}
 },
 "g-oauth-verify": {
 "name": "OAuth 앱 검증이 필요 없는 경우(개인 사용 — 100명 미만)",
@@ -3931,17 +3914,17 @@
 "rules": [
 "R-YT16"
 ],
-"checkedAt": "2026-11-01T06:51+09:00",
+"checkedAt": "2026-11-29T10:16+09:00",
 "status": "ok",
 "final": "",
 "title": "When is verification not needed - Google Cloud Platform Console Help",
 "updated": "",
-"chars": 3404,
-"hash": "9b455bfa3a97",
+"chars": 3982,
+"hash": "721b105f5e0a",
 "sections": [
 [
 "When is verification not needed",
-"1031ba35b6a5"
+"9a7b8f0dfd9a"
 ],
 [
 "Was this helpful?",
@@ -3949,11 +3932,22 @@
 ]
 ],
 "watch": {
-"personal use": 2
+"personal use": 0
 },
-"lastOk": "2026-11-01T06:51+09:00",
+"lastOk": "2026-11-29T10:16+09:00",
 "failStreak": 0,
-"watchMissing": []
+"watchMissing": [
+"personal use"
+],
+"changedAt": "2026-11-29T10:16+09:00",
+"changes": {
+"changed": [
+"When is verification not needed"
+],
+"lost": [
+"personal use"
+]
+}
 },
 "yt-features": {
 "name": "기능 사용 권한(중급 — 전화 인증 · 고급)",
@@ -3964,7 +3958,7 @@
 "rules": [
 "R-YT18"
 ],
-"checkedAt": "2026-11-01T06:51+09:00",
+"checkedAt": "2026-11-29T10:16+09:00",
 "status": "ok",
 "final": "",
 "title": "Learn about feature access for YouTube Creators - YouTube Help",
@@ -3997,7 +3991,7 @@
 "intermediate": 5,
 "advanced": 8
 },
-"lastOk": "2026-11-01T06:51+09:00",
+"lastOk": "2026-11-29T10:16+09:00",
 "failStreak": 0,
 "watchMissing": []
 },
@@ -4010,7 +4004,7 @@
 "rules": [
 "R-YT18"
 ],
-"checkedAt": "2026-11-01T06:51+09:00",
+"checkedAt": "2026-11-29T10:16+09:00",
 "status": "ok",
 "final": "",
 "title": "Upload videos longer than 15 minutes - Android phone & tablet - YouTube Help",
@@ -4042,7 +4036,7 @@
 "watch": {
 "15 minutes": 3
 },
-"lastOk": "2026-11-01T06:51+09:00",
+"lastOk": "2026-11-29T10:16+09:00",
 "failStreak": 0,
 "watchMissing": []
 },
@@ -4055,7 +4049,7 @@
 "rules": [
 "R-YT19"
 ],
-"checkedAt": "2026-11-01T06:51+09:00",
+"checkedAt": "2026-11-29T10:16+09:00",
 "status": "ok",
 "final": "",
 "title": "Add branded content restrictions & disclosure labels - Computer - YouTube Help",
@@ -4079,7 +4073,7 @@
 "watch": {
 "paid promotion": 4
 },
-"lastOk": "2026-11-01T06:51+09:00",
+"lastOk": "2026-11-29T10:16+09:00",
 "failStreak": 0,
 "watchMissing": []
 },
@@ -4092,7 +4086,7 @@
 "rules": [
 "R-YT19"
 ],
-"checkedAt": "2026-11-01T06:51+09:00",
+"checkedAt": "2026-11-29T10:16+09:00",
 "status": "ok",
 "final": "",
 "title": "YouTube Branded Content Policies - YouTube Help",
@@ -4161,7 +4155,7 @@
 "branded content": 28,
 "brand partner": 4
 },
-"lastOk": "2026-11-01T06:51+09:00",
+"lastOk": "2026-11-29T10:16+09:00",
 "failStreak": 0,
 "watchMissing": []
 },
@@ -4174,7 +4168,7 @@
 "rules": [
 "R-YT20"
 ],
-"checkedAt": "2026-11-01T06:51+09:00",
+"checkedAt": "2026-11-29T10:16+09:00",
 "status": "ok",
 "final": "",
 "title": "Impersonation policy - YouTube Help",
@@ -4206,7 +4200,7 @@
 "watch": {
 "impersonat": 7
 },
-"lastOk": "2026-11-01T06:51+09:00",
+"lastOk": "2026-11-29T10:16+09:00",
 "failStreak": 0,
 "watchMissing": []
 },
@@ -4397,7 +4391,7 @@
 "method": "auto",
 "cycle": "w",
 "rules": [],
-"checkedAt": "2026-11-25T08:45+09:00",
+"checkedAt": "2026-11-29T10:16+09:00",
 "status": "ok",
 "final": "",
 "title": "Release notes | Claude Help Center",
@@ -4679,7 +4673,7 @@
 ]
 ],
 "watch": {},
-"lastOk": "2026-11-25T08:45+09:00",
+"lastOk": "2026-11-29T10:16+09:00",
 "failStreak": 0,
 "watchMissing": [],
 "changedAt": "2026-11-25T08:45+09:00",
@@ -4696,13 +4690,13 @@
 "method": "auto",
 "cycle": "w",
 "rules": [],
-"checkedAt": "2026-11-25T08:45+09:00",
+"checkedAt": "2026-11-29T10:16+09:00",
 "status": "ok",
 "final": "",
 "title": "Claude Platform release notes - Claude Platform Docs",
 "updated": "",
-"chars": 99593,
-"hash": "55b5351a33a3",
+"chars": 105338,
+"hash": "56a6dfc85efd",
 "sections": [
 [
 "(첫 부분)",
@@ -4710,7 +4704,11 @@
 ],
 [
 "November 23, 2026",
-"99ad31ff66b7"
+"981790699a11"
+],
+[
+"November 20, 2026",
+"44dc7555008a"
 ],
 [
 "November 17, 2026",
@@ -4731,6 +4729,10 @@
 [
 "November 5, 2026",
 "9e50f43519d9"
+],
+[
+"November 4, 2026",
+"e9b1c28b4ab6"
 ],
 [
 "November 3, 2026",
@@ -5015,27 +5017,24 @@
 [
 "April 30, 2026",
 "79f40421544a"
-],
-[
-"April 29, 2026",
-"23786b945235"
-],
-[
-"April 24, 2026",
-"f753b04c04f7"
 ]
 ],
 "watch": {},
-"lastOk": "2026-11-25T08:45+09:00",
+"lastOk": "2026-11-29T10:16+09:00",
 "failStreak": 0,
 "watchMissing": [],
-"changedAt": "2026-11-25T08:45+09:00",
+"changedAt": "2026-11-29T10:16+09:00",
 "changes": {
-"added": [
+"changed": [
 "November 23, 2026"
 ],
+"added": [
+"November 20, 2026",
+"November 4, 2026"
+],
 "removed": [
-"April 23, 2026"
+"April 29, 2026",
+"April 24, 2026"
 ]
 }
 },
@@ -5046,24 +5045,24 @@
 "method": "auto",
 "cycle": "w",
 "rules": [],
-"checkedAt": "2026-11-25T08:45+09:00",
+"checkedAt": "2026-11-29T10:16+09:00",
 "status": "ok",
 "final": "",
 "title": "Claude Code changelog - Claude Code Docs",
 "updated": "",
-"chars": 1373742,
-"hash": "afe137e1add1",
+"chars": 1395136,
+"hash": "38705c6bf9dd",
 "sections": [
 [
 "(첫 부분)",
-"afe137e1add1"
+"38705c6bf9dd"
 ]
 ],
 "watch": {},
-"lastOk": "2026-11-25T08:45+09:00",
+"lastOk": "2026-11-29T10:16+09:00",
 "failStreak": 0,
 "watchMissing": [],
-"changedAt": "2026-11-25T08:45+09:00",
+"changedAt": "2026-11-29T10:16+09:00",
 "changes": {
 "changed": [
 "(첫 부분)"
@@ -5077,7 +5076,7 @@
 "method": "auto",
 "cycle": "w",
 "rules": [],
-"checkedAt": "2026-11-25T08:45+09:00",
+"checkedAt": "2026-11-29T10:16+09:00",
 "status": "ok",
 "final": "",
 "title": "What's new - Claude Code Docs",
@@ -5091,7 +5090,7 @@
 ]
 ],
 "watch": {},
-"lastOk": "2026-11-25T08:45+09:00",
+"lastOk": "2026-11-29T10:16+09:00",
 "failStreak": 0,
 "watchMissing": []
 },
@@ -5102,7 +5101,7 @@
 "method": "auto",
 "cycle": "w",
 "rules": [],
-"checkedAt": "2026-11-25T08:45+09:00",
+"checkedAt": "2026-11-29T10:16+09:00",
 "status": "ok",
 "final": "",
 "title": "Models overview - Claude Platform Docs",
@@ -5138,7 +5137,7 @@
 "watch": {
 "claude-opus-5-5": 7
 },
-"lastOk": "2026-11-25T08:45+09:00",
+"lastOk": "2026-11-29T10:16+09:00",
 "failStreak": 0,
 "watchMissing": []
 },
@@ -5149,13 +5148,13 @@
 "method": "auto",
 "cycle": "w",
 "rules": [],
-"checkedAt": "2026-11-25T08:45+09:00",
+"checkedAt": "2026-11-29T10:16+09:00",
 "status": "ok",
 "final": "",
 "title": "Model deprecations - Claude Platform Docs",
 "updated": "",
-"chars": 9056,
-"hash": "f04e40788278",
+"chars": 9340,
+"hash": "ab0c5cbe3e3d",
 "sections": [
 [
 "(첫 부분)",
@@ -5167,7 +5166,7 @@
 ],
 [
 "Migrating to replacements",
-"2459a525fc3c"
+"0528549216c0"
 ],
 [
 "Notifications",
@@ -5199,7 +5198,7 @@
 ],
 [
 "2026-09-30: Claude Sonnet 4.5 model",
-"acc8457b5dfe"
+"0a49781be936"
 ],
 [
 "2026-06-05: Claude Opus 4.1 model",
@@ -5243,19 +5242,14 @@
 ]
 ],
 "watch": {},
-"lastOk": "2026-11-25T08:45+09:00",
+"lastOk": "2026-11-29T10:16+09:00",
 "failStreak": 0,
 "watchMissing": [],
-"changedAt": "2026-11-25T08:45+09:00",
+"changedAt": "2026-11-29T10:16+09:00",
 "changes": {
 "changed": [
-"Overview",
 "Migrating to replacements",
-"Model status",
 "2026-09-30: Claude Sonnet 4.5 model"
-],
-"added": [
-"2026-11-23: Claude Opus 4.5 model"
 ]
 }
 },
@@ -5266,7 +5260,7 @@
 "method": "auto",
 "cycle": "w",
 "rules": [],
-"checkedAt": "2026-11-25T08:45+09:00",
+"checkedAt": "2026-11-29T10:16+09:00",
 "status": "ok",
 "final": "",
 "chars": 399,
@@ -5285,7 +5279,7 @@
 ]
 ],
 "watch": {},
-"lastOk": "2026-11-25T08:45+09:00",
+"lastOk": "2026-11-29T10:16+09:00",
 "watchMissing": []
 }
 }

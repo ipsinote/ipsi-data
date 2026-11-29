@@ -2,6 +2,19 @@
 
 나이스 학교기본정보를 매일 받아 지난번과 비교한 결과입니다. 최신이 위에 있습니다.
 
+## 2026-11-30
+
+- 새로 생김: 전남광주 광양시 광양황금중학교 (중학교)
+- 바뀜: 전남광주 비아고등학교 — home: http://bia.gen.hs.kr → http://nbia.jge.hs.kr
+- 바뀜: 경기 원종초등학교 — home: http://www.wonjong.es.kr → https://wonjong-e.goebc.kr
+- 바뀜: 경기 율면초등학교 — home: http://www.goeic.kr → https://yulmyun.goeic.kr
+- 바뀜: 경기 평안초등학교 — home: (없음) → https://pyeongan-e.goept.kr/pyeongan-e/main.do
+- 바뀜: 강원 상평초등학교 — address: 강원도 양양군 서면 물윗구미길 25 → 강원특별자치도 양양군 서면 물윗구미길 25
+- 바뀜: 강원 신평초등학교 — home: http://shinpyeong.gwe.es.kr → http://shinpyoung.gwe.es.kr
+- 바뀜: 충북 충북여자고등학교 — home: http://www.chungbuk-g.kr → https://school.cbe.go.kr/chungbuk-h
+- 바뀜: 전북 상산고등학교 — home: http://www.jb-sangsan.hs.kr/ → https://school.jbedu.kr/sangsan
+- 바뀜: 전남광주 삼계부사관고등학교 — home: http://samgyenco.hs.jne.kr → http://samgyenco.hs.jge.kr
+
 ## 2026-11-22
 
 - 새로 생김: 경기 의정부시 훈민고등학교 (고등학교)

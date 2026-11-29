@@ -1,14 +1,15 @@
 {
- "date": "2026-11-29",
+ "date": "2026-11-30",
  "mode": "rotate",
- "planned": 1751,
- "fetched": 1750,
- "errors": 1,
- "with_exams_today": 627,
- "schools_total": 12066,
- "schools_with_exams": 4467,
+ "planned": 1717,
+ "fetched": 1715,
+ "errors": 2,
+ "with_exams_today": 641,
+ "schools_total": 12067,
+ "schools_with_exams": 4466,
  "limit_hit": false,
  "error_samples": [
-  "8841043 영순초등학교: <urlopen error timed out>"
+  "8502035 목포연동초등학교: The read operation timed out",
+  "8512053 관기초등학교: The read operation timed out"
  ]
 }

@@ -2,7 +2,7 @@
  "id": "n48",
  "org": "민족사관고",
  "what": "원서 접수 — 강원교육청 2027 고입 기본계획(HWP 첨부, 다른 기관의 공식 글 · 학교 누리집은 robots로 막힘)",
- "checkedAt": "2026-11-30T00:57:36+09:00",
+ "checkedAt": "2026-12-01T04:50:19+09:00",
  "opened": [
   {
    "url": "https://www.gwe.go.kr/main/bbs/view.do?bbsSn=50617&key=m2307210603513",
@@ -11,10 +11,6 @@
   },
   {
    "url": "https://www.minjok.hs.kr/",
-   "status": "ok"
-  },
-  {
-   "url": "https://www.minjok.hs.kr/board/bbs511/1457",
    "status": "ok"
   },
   {
@@ -28,10 +24,6 @@
  ],
  "notices": [
   {
-   "title": "09 2026.11 GLPS 2027 Winter Assistant 모집 공고 민족사관고등학교 졸업생 여러분 안녕하십니까? 본교는 초‧중학생들을 대상으로 방학 중에 영어로 진행하는 Global Leadership 캠",
-   "url": "https://www.minjok.hs.kr/board/bbs511/1457"
-  },
-  {
    "title": "26 2026.11 2027학년도 1학기 전·편입생 선발 안내 2027학년도 1학기 민족사관고등학교 전·편입생 선발계획을 다음과 같이 공고합니다. 자세한 내용은 첨부된 모집 요강을 참고하시기를 바랍니다. 1. 모집 ",
    "url": "https://www.minjok.hs.kr/board/bbs513/1446"
   },
@@ -43,10 +35,6 @@
  "ged": [],
  "titles": [
   {
-   "url": "https://www.minjok.hs.kr/board/bbs511/1457",
-   "title": "민족사관고등학교"
-  },
-  {
    "url": "https://www.minjok.hs.kr/board/bbs513/1446",
    "title": "민족사관고등학교"
   },
@@ -56,14 +44,6 @@
   }
  ],
  "files": [
-  {
-   "url": "https://www.minjok.hs.kr/board/bbs511/download/1457/1",
-   "name": "GLPS45_Assistant_모집공고문.pdf",
-   "status": "ok",
-   "type": "pdf",
-   "bytes": 62583,
-   "sha1": "9f55375c497c"
-  },
   {
    "url": "https://www.minjok.hs.kr/board/bbs513/download/1446/1",
    "name": "2027학년도 1학기 전편입 모집요강 및 서류양식.zip",

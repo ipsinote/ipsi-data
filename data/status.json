@@ -2,8 +2,8 @@
  "workflow": "neis",
  "conclusion": "success",
  "event": "schedule",
- "runUrl": "https://github.com/ipsinote/ipsi-data/actions/runs/46278934438",
- "startedAt": "2026-11-29T15:32:02Z",
- "finishedAt": "2026-11-29T16:11:06Z",
+ "runUrl": "https://github.com/ipsinote/ipsi-data/actions/runs/46492288026",
+ "startedAt": "2026-11-30T19:10:26Z",
+ "finishedAt": "2026-11-30T19:55:15Z",
  "schools": 12691
 }

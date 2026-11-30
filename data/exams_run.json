@@ -1,15 +1,12 @@
 {
- "date": "2026-11-30",
+ "date": "2026-12-01",
  "mode": "rotate",
- "planned": 1717,
- "fetched": 1715,
- "errors": 2,
- "with_exams_today": 641,
+ "planned": 1747,
+ "fetched": 1747,
+ "errors": 0,
+ "with_exams_today": 631,
  "schools_total": 12067,
- "schools_with_exams": 4466,
+ "schools_with_exams": 4465,
  "limit_hit": false,
- "error_samples": [
-  "8502035 목포연동초등학교: The read operation timed out",
-  "8512053 관기초등학교: The read operation timed out"
- ]
+ "error_samples": []
 }

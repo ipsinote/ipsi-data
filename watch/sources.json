@@ -1,7 +1,7 @@
 {
-"note": "페이지(공개판 v28.307)가 근거로 쓰는 주소 목록. ipsi-site tools/build_sources.py가 만든다. 주소·이름만 있고 원문 내용은 없다.",
-"generated": "2026-12-01",
-"ver": "v28.307",
+"note": "페이지(공개판 v28.314)가 근거로 쓰는 주소 목록. ipsi-site tools/build_sources.py가 만든다. 주소·이름만 있고 원문 내용은 없다.",
+"generated": "2026-12-02",
+"ver": "v28.314",
 "count": 556,
 "sources": [
 {
@@ -502,7 +502,9 @@
 "q-naesin-grade-vs-achieve",
 "q-sch-joint",
 "q-sch-test-ratio",
-"q-univ-last-year"
+"q-univ-hs-type-diff",
+"q-univ-last-year",
+"q-univ-naesin-compare"
 ],
 "dated": "2026-03-01",
 "cycle": "w"
@@ -1072,7 +1074,7 @@
 "id": "997cb8ad04",
 "url": "https://home.pen.go.kr/hischool/cm/cntnts/cntntsView.do?mi=12734&cntntsId=1847",
 "host": "home.pen.go.kr",
-"name": "부산광역시교육청 고입포털 후기고(특목고·자사고·학교장전형고) 안내",
+"name": "후기고(특목고, 자사고, 학교장전형고), 부산광역시교육청 고입포털",
 "kind": "공식",
 "cat": "교육청",
 "used": [
@@ -2928,7 +2930,7 @@
 "id": "7a67237342",
 "url": "https://mokpo.gidea.co.kr/main/ipsi/handbook.action?q=621b01bcf3940130b6413933d318f597ef9af6c13daf7925667e55342b2c0148",
 "host": "mokpo.gidea.co.kr",
-"name": "국립목포대 과학영재교육원 2027학년도 모집요강(일반전형, 2026-10-01 공고)",
+"name": "국립목포대 과학영재교육원 2027학년도 모집요강(특별전형, 2026-09-28 공고)",
 "kind": "공식",
 "cat": "기타",
 "used": [
@@ -3444,6 +3446,7 @@
 "q-naesin-grade-vs-achieve",
 "q-snu",
 "q-univ-jungsi-chungwon",
+"q-univ-naesin-compare",
 "r-naesin5-one2",
 "r-snu-jungsi-naesin",
 "snu27j"
@@ -4269,7 +4272,7 @@
 "id": "69030fdb49",
 "url": "https://www2.yonsei.ac.kr/entrance/plan/2028_plan.pdf",
 "host": "www2.yonsei.ac.kr",
-"name": "연세대 2028학년도 입학전형 시행계획",
+"name": "연세대 2028학년도 입학전형 시행계획(12쪽 추천형)",
 "kind": "공식",
 "cat": "대학 입학처",
 "used": [
@@ -4277,6 +4280,7 @@
 "q-susi",
 "q-univ-attend",
 "q-univ-gyogwa-what",
+"q-univ-hs-type-diff",
 "q-univ-jungsi-only",
 "q-univ-jungsi-record",
 "q-univ-nsu",
@@ -5276,7 +5280,8 @@
 "kind": "공식",
 "cat": "법령·정부",
 "used": [
-"q-univ-blind"
+"q-univ-blind",
+"q-univ-hs-type-diff"
 ],
 "dated": "2019-11-28",
 "cycle": "w"

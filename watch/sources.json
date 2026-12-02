@@ -1,8 +1,8 @@
 {
-"note": "페이지(공개판 v28.314)가 근거로 쓰는 주소 목록. ipsi-site tools/build_sources.py가 만든다. 주소·이름만 있고 원문 내용은 없다.",
-"generated": "2026-12-02",
-"ver": "v28.314",
-"count": 556,
+"note": "페이지(공개판 v28.319)가 근거로 쓰는 주소 목록. ipsi-site tools/build_sources.py가 만든다. 주소·이름만 있고 원문 내용은 없다.",
+"generated": "2026-12-03",
+"ver": "v28.319",
+"count": 557,
 "sources": [
 {
 "id": "1084a42981",
@@ -55,9 +55,10 @@
 "cat": "공공 데이터·API",
 "used": [
 "q-hs-alimi",
-"q-hs-choose"
+"q-hs-choose",
+"q-hs-easy-naesin"
 ],
-"dated": "2026-10-21",
+"dated": "2026-12-01",
 "cycle": "w"
 },
 {
@@ -498,6 +499,8 @@
 "cat": "교육청",
 "used": [
 "q-hs-choose",
+"q-hs-easy-naesin",
+"q-hs-elective-grade-achieve",
 "q-naesin",
 "q-naesin-grade-vs-achieve",
 "q-sch-joint",
@@ -2930,7 +2933,7 @@
 "id": "7a67237342",
 "url": "https://mokpo.gidea.co.kr/main/ipsi/handbook.action?q=621b01bcf3940130b6413933d318f597ef9af6c13daf7925667e55342b2c0148",
 "host": "mokpo.gidea.co.kr",
-"name": "국립목포대 과학영재교육원 2027학년도 모집요강(특별전형, 2026-09-28 공고)",
+"name": "국립목포대 과학영재교육원 2027학년도 모집요강(일반전형, 2026-10-01 공고)",
 "kind": "공식",
 "cat": "기타",
 "used": [
@@ -3420,6 +3423,7 @@
 "used": [
 "q-choejeo",
 "q-courses",
+"q-hs-easy-naesin",
 "q-snu",
 "q-susi",
 "q-univ-nsu",
@@ -3443,8 +3447,10 @@
 "q-csat-eng-grade",
 "q-g3-after",
 "q-gana",
+"q-hs-elective-grade-achieve",
 "q-naesin-grade-vs-achieve",
 "q-snu",
+"q-univ-gyogwa-subjects",
 "q-univ-jungsi-chungwon",
 "q-univ-naesin-compare",
 "r-naesin5-one2",
@@ -4259,6 +4265,8 @@
 "q-courses",
 "q-g2-winter",
 "q-hs-choose",
+"q-hs-easy-naesin",
+"q-hs-elective-grade-achieve",
 "q-med-subjects",
 "q-sch-joint",
 "q-yk",
@@ -4272,19 +4280,23 @@
 "id": "69030fdb49",
 "url": "https://www2.yonsei.ac.kr/entrance/plan/2028_plan.pdf",
 "host": "www2.yonsei.ac.kr",
-"name": "연세대 2028학년도 입학전형 시행계획(12쪽 추천형)",
+"name": "연세대 2028학년도 입학전형 시행계획(13쪽 추천형 수능 최저)",
 "kind": "공식",
 "cat": "대학 입학처",
 "used": [
+"q-hs-easy-naesin",
+"q-hs-elective-grade-achieve",
 "q-naesin-grade-vs-achieve",
 "q-susi",
 "q-univ-attend",
+"q-univ-gyogwa-subjects",
 "q-univ-gyogwa-what",
 "q-univ-hs-type-diff",
 "q-univ-jungsi-only",
 "q-univ-jungsi-record",
 "q-univ-nsu",
 "q-univ-rural",
+"q-univ-susi-type-choose",
 "q-yk",
 "r-yonsei-choejeo",
 "ys28"
@@ -6665,6 +6677,19 @@
 "cycle": "w"
 },
 {
+"id": "ee83aca8e2",
+"url": "https://www.kcue.or.kr/_upload/high/2026/05/13/application_cbb528bf08235e08f7b0f81bc50365c9.pdf",
+"host": "kcue.or.kr",
+"name": "「학교알리미를 활용한 학교 내신 평가 대비」, 데이터로 읽는 우리 교육 2026 Vol.04(교육부·한국교육개발원)",
+"kind": "공식",
+"cat": "입시 공식 기관",
+"used": [
+"q-hs-easy-naesin"
+],
+"dated": "2026-05-03",
+"cycle": "w"
+},
+{
 "id": "cbed06ec09",
 "url": "https://www.kcue.or.kr/_upload/high/2026/07/29/application_362f67e1ef42db2530a067aff8995253.pdf",
 "host": "kcue.or.kr",
@@ -6742,7 +6767,8 @@
 "q-mock",
 "q-susi-reg",
 "q-univ-2029-basics",
-"q-univ-plan-when"
+"q-univ-plan-when",
+"q-univ-voc-hs-4yr"
 ],
 "dated": "2025-08-28",
 "cycle": "w"
@@ -6839,6 +6865,7 @@
 "q-univ-jungsi-only",
 "q-univ-local-hs",
 "q-univ-rural",
+"q-univ-susi-type-choose",
 "r-capital-ldoc",
 "r-med-seoul"
 ],

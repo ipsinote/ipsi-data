@@ -1,7 +1,7 @@
 {
  "note": "자동으로 만든 공식 공고 읽기 대상(tools/build_targets.py, ipsi-site). 페이지를 게시할 때마다 다시 만든다. 손으로 적은 watch/targets.json이 같은 id보다 우선.",
- "made": "2026-12-02",
- "ver": "v28.314",
+ "made": "2026-12-03",
+ "ver": "v28.319",
  "horizonDays": 120,
  "targets": [
   {
@@ -46,63 +46,26 @@
    "auto": true
   },
   {
-   "id": "n01",
-   "org": "한성과학고",
+   "id": "n02",
+   "org": "세종과학고(서울)",
    "what": "앞으로 120일 안 일정 1단계",
    "pages": [
     {
-     "kind": "board",
-     "url": "https://jinhak.sen.go.kr/subList/20000000430"
-    },
-    {
-     "kind": "post",
-     "url": "https://hansungsh.sen.hs.kr/2238/subMenu.do"
-    },
-    {
-     "kind": "board",
-     "url": "https://jinhak.sen.go.kr/subList/20000000421"
-    }
-   ],
-   "title": [
-    "2027"
-   ],
-   "near": [
-    "발표"
-   ],
-   "expect": [
-    [
-     "2026-12-02",
-     "2026-12-02"
-    ]
-   ],
-   "auto": true
-  },
-  {
-   "id": "n02",
-   "org": "세종과학고(서울)",
-   "what": "앞으로 120일 안 일정 2단계",
-   "pages": [
-    {
-     "kind": "board",
-     "url": "https://jinhak.sen.go.kr/subList/20000000430"
-    },
-    {
      "kind": "post",
      "url": "https://sjsh.sen.hs.kr/109553/subMenu.do"
+    },
+    {
+     "kind": "board",
+     "url": "https://jinhak.sen.go.kr/subList/20000000430"
     }
    ],
    "title": [
     "2027"
    ],
    "near": [
-    "등록",
-    "발표"
+    "등록"
    ],
    "expect": [
-    [
-     "2026-12-02",
-     "2026-12-02"
-    ],
     [
      "2026-12-03",
      "2026-12-03"
@@ -598,7 +561,7 @@
   {
    "id": "n29",
    "org": "대전동신과학고",
-   "what": "앞으로 120일 안 일정 2단계",
+   "what": "앞으로 120일 안 일정 1단계",
    "pages": [
     {
      "kind": "post",
@@ -609,13 +572,15 @@
     "2027"
    ],
    "near": [
+    "원서",
+    "접수",
+    "지원",
+    "모집",
+    "선발",
+    "면접",
     "발표"
    ],
    "expect": [
-    [
-     "2026-12-02",
-     "2026-12-02"
-    ],
     [
      "2026-12-16",
      "2026-12-16"
@@ -626,15 +591,15 @@
   {
    "id": "n30",
    "org": "대전 고입",
-   "what": "앞으로 120일 안 일정 19단계",
+   "what": "앞으로 120일 안 일정 18단계",
    "pages": [
-    {
-     "kind": "post",
-     "url": "https://daeseong.hs.kr/catalog/7"
-    },
     {
      "kind": "board",
      "url": "https://djflhs.djsch.kr/boardCnts/list.do?boardID=98882&m=0506&s=djflhs"
+    },
+    {
+     "kind": "post",
+     "url": "https://daeseong.hs.kr/catalog/7"
     }
    ],
    "title": [
@@ -649,10 +614,6 @@
     "접수"
    ],
    "expect": [
-    [
-     "2026-11-23",
-     "2026-12-02"
-    ],
     [
      "2026-12-07",
      "2026-12-08"
@@ -833,42 +794,6 @@
    "auto": true
   },
   {
-   "id": "n36",
-   "org": "충북과학고",
-   "what": "앞으로 120일 안 일정 1단계",
-   "pages": [
-    {
-     "kind": "post",
-     "url": "https://school.cbe.go.kr/daeje-m/M01030401/"
-    },
-    {
-     "kind": "post",
-     "url": "https://school.cbe.go.kr/cbs-h/M010301/"
-    },
-    {
-     "kind": "post",
-     "url": "https://school.cbe.go.kr/cbs-h/M010302/view/5828250"
-    },
-    {
-     "kind": "post",
-     "url": "https://school.cbe.go.kr/cbs-h/M010302/view/5848443"
-    }
-   ],
-   "title": [
-    "2027"
-   ],
-   "near": [
-    "발표"
-   ],
-   "expect": [
-    [
-     "2026-12-02",
-     "2026-12-02"
-    ]
-   ],
-   "auto": true
-  },
-  {
    "id": "n37",
    "org": "충북 고입",
    "what": "앞으로 120일 안 일정 7단계",
@@ -1023,30 +948,6 @@
     [
      "2026-12-30",
      "2027-01-06"
-    ]
-   ],
-   "auto": true
-  },
-  {
-   "id": "n41",
-   "org": "충남과학고",
-   "what": "앞으로 120일 안 일정 1단계",
-   "pages": [
-    {
-     "kind": "post",
-     "url": "http://www.cnsh.cnehs.kr/sub/info.do?m=0206&s=cnsh"
-    }
-   ],
-   "title": [
-    "2027"
-   ],
-   "near": [
-    "발표"
-   ],
-   "expect": [
-    [
-     "2026-12-02",
-     "2026-12-02"
     ]
    ],
    "auto": true
@@ -1625,42 +1526,6 @@
    "auto": true
   },
   {
-   "id": "n55",
-   "org": "전북과학고",
-   "what": "앞으로 120일 안 일정 1단계",
-   "pages": [
-    {
-     "kind": "post",
-     "url": "https://school.jbedu.kr/ejbs/M010402/"
-    },
-    {
-     "kind": "post",
-     "url": "https://school.jbedu.kr/ejbs/M010402/view/6892790"
-    },
-    {
-     "kind": "post",
-     "url": "https://school.jbedu.kr/ejbs/M010402/view/6780389"
-    },
-    {
-     "kind": "post",
-     "url": "https://school.jbedu.kr/ejbs/M010402/view/6459411"
-    }
-   ],
-   "title": [
-    "2027"
-   ],
-   "near": [
-    "발표"
-   ],
-   "expect": [
-    [
-     "2026-12-02",
-     "2026-12-02"
-    ]
-   ],
-   "auto": true
-  },
-  {
    "id": "n56",
    "org": "전북 고입",
    "what": "앞으로 120일 안 일정 6단계",
@@ -2030,7 +1895,7 @@
   {
    "id": "n72",
    "org": "부산과학고",
-   "what": "앞으로 120일 안 일정 2단계",
+   "what": "앞으로 120일 안 일정 1단계",
    "pages": [
     {
      "kind": "post",
@@ -2049,14 +1914,9 @@
     "2027"
    ],
    "near": [
-    "등록",
-    "발표"
+    "등록"
    ],
    "expect": [
-    [
-     "2026-12-02",
-     "2026-12-02"
-    ],
     [
      "2026-12-09",
      "2026-12-09"
@@ -2067,7 +1927,7 @@
   {
    "id": "n73",
    "org": "부산일과학고",
-   "what": "앞으로 120일 안 일정 2단계",
+   "what": "앞으로 120일 안 일정 1단계",
    "pages": [
     {
      "kind": "post",
@@ -2082,14 +1942,9 @@
     "2027"
    ],
    "near": [
-    "등록",
-    "발표"
+    "등록"
    ],
    "expect": [
-    [
-     "2026-12-02",
-     "2026-12-02"
-    ],
     [
      "2026-12-09",
      "2026-12-09"

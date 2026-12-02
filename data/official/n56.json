@@ -2,7 +2,7 @@
  "id": "n56",
  "org": "전북 고입",
  "what": "앞으로 120일 안 일정 6단계",
- "checkedAt": "2026-12-02T08:13:32+09:00",
+ "checkedAt": "2026-12-02T12:53:30+09:00",
  "opened": [
   {
    "url": "https://www.jbe.go.kr/jinro/index.jbe?menuCd=DOM_000001104000000000",
@@ -43,7 +43,7 @@
  ],
  "files": [
   {
-   "url": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1186835&command=update&fileSid=734827",
+   "url": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1186835&command=update&fileSid=734827&token=b117eca25b614ac3b2361883ca7421bb",
    "name": "[책자] 2027학년도 전북특별자치도 고등학교 신입학 전형요강 안내.pdf (5873 kb)",
    "status": "ok",
    "type": "pdf",
@@ -51,7 +51,7 @@
    "sha1": "8187f102e2f0"
   },
   {
-   "url": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1172773&command=update&fileSid=728477",
+   "url": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1172773&command=update&fileSid=728477&token=76c59230098c435abc941eec013eb6ac",
    "name": "2027학년도 전북특별자치도 평준화지역 일반고·자율형 공립고 신입학 전형요강(공고용).pdf (1333 kb)",
    "status": "ok",
    "type": "pdf",
@@ -59,7 +59,7 @@
    "sha1": "c6786590abf2"
   },
   {
-   "url": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1172773&command=update&fileSid=728478",
+   "url": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1172773&command=update&fileSid=728478&token=1828ab6eb82143da99b6bf53c3bad003",
    "name": "2027학년도 전북특별자치도 평준화지역 일반고·자율형 공립고 신입학 전형요강(공고용).hwpx (487 kb)",
    "status": "ok",
    "type": "hwpx",
@@ -67,7 +67,7 @@
    "sha1": "3c0035bba920"
   },
   {
-   "url": "https://www.jbe.go.kr/board/download.jbe?boardId=BBS_0000004&menuCd=DOM_000000103002000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1026755&command=update&fileSid=701107",
+   "url": "https://www.jbe.go.kr/board/download.jbe?boardId=BBS_0000004&menuCd=DOM_000000103002000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1026755&command=update&fileSid=701107&token=8baecfe647bf4153a69cd66d88ab9b73",
    "name": "2027학년도 전북특별자치도 고등학교 입학전형 기본계획(공고 제2026-119호).hwpx (285 kb)",
    "status": "ok",
    "type": "hwpx",
@@ -130,7 +130,7 @@
    "words": [
     "발표"
    ],
-   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1186835&command=update&fileSid=734827"
+   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1186835&command=update&fileSid=734827&token=b117eca25b614ac3b2361883ca7421bb"
   },
   {
    "text": "면접 시간 발표 | 11.30.(월)",
@@ -141,7 +141,7 @@
     "면접",
     "발표"
    ],
-   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1186835&command=update&fileSid=734827"
+   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1186835&command=update&fileSid=734827&token=b117eca25b614ac3b2361883ca7421bb"
   },
   {
    "text": "면접 시간 발표 | 11.23.(월) -",
@@ -152,7 +152,7 @@
     "면접",
     "발표"
    ],
-   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1186835&command=update&fileSid=734827"
+   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1186835&command=update&fileSid=734827&token=b117eca25b614ac3b2361883ca7421bb"
   },
   {
    "text": "발표일 | 10.27.(화)",
@@ -162,7 +162,7 @@
    "words": [
     "발표"
    ],
-   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1186835&command=update&fileSid=734827"
+   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1186835&command=update&fileSid=734827&token=b117eca25b614ac3b2361883ca7421bb"
   },
   {
    "text": "발표일 | 12.23.(수)",
@@ -172,7 +172,7 @@
    "words": [
     "발표"
    ],
-   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1186835&command=update&fileSid=734827"
+   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1186835&command=update&fileSid=734827&token=b117eca25b614ac3b2361883ca7421bb"
   },
   {
    "text": "발표일 | 11.4.(수)",
@@ -182,7 +182,7 @@
    "words": [
     "발표"
    ],
-   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1186835&command=update&fileSid=734827"
+   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1186835&command=update&fileSid=734827&token=b117eca25b614ac3b2361883ca7421bb"
   },
   {
    "text": "발표일 | 12.30.(수)",
@@ -192,7 +192,7 @@
    "words": [
     "발표"
    ],
-   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1186835&command=update&fileSid=734827"
+   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1186835&command=update&fileSid=734827&token=b117eca25b614ac3b2361883ca7421bb"
   },
   {
    "text": "원서접수기간 | 12.2.(수) -",
@@ -203,7 +203,7 @@
     "원서",
     "접수"
    ],
-   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1186835&command=update&fileSid=734827"
+   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1186835&command=update&fileSid=734827&token=b117eca25b614ac3b2361883ca7421bb"
   },
   {
    "text": "발표일 | 12.11.(금)",
@@ -213,7 +213,7 @@
    "words": [
     "발표"
    ],
-   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1186835&command=update&fileSid=734827"
+   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1186835&command=update&fileSid=734827&token=b117eca25b614ac3b2361883ca7421bb"
   },
   {
    "text": "발표일 | 12.17.(목)-",
@@ -223,7 +223,7 @@
    "words": [
     "발표"
    ],
-   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1186835&command=update&fileSid=734827"
+   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1186835&command=update&fileSid=734827&token=b117eca25b614ac3b2361883ca7421bb"
   },
   {
    "text": "2. 원서교부 및 접수 기간 | 가. 특별전형: 2026. 11. 6.(금) ~ 11. 10.(화) 17:00까지(전기고 특별전형)",
@@ -235,7 +235,7 @@
     "원서",
     "접수"
    ],
-   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1186835&command=update&fileSid=734827"
+   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1186835&command=update&fileSid=734827&token=b117eca25b614ac3b2361883ca7421bb"
   },
   {
    "text": "2. 원서교부 및 접수 기간 | 나. 일반전형: 2026. 11. 23.(월) ~ 11. 25.(수) 17:00까지(전기고 일반전형)",
@@ -247,7 +247,7 @@
     "원서",
     "접수"
    ],
-   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1186835&command=update&fileSid=734827"
+   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1186835&command=update&fileSid=734827&token=b117eca25b614ac3b2361883ca7421bb"
   },
   {
    "text": "2. 원서작성 및 접수기간: 2027. 2. 1.(월) ~ 2027. 2. 2.(화) 17:00까지",
@@ -259,7 +259,7 @@
     "원서",
     "접수"
    ],
-   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1186835&command=update&fileSid=734827"
+   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1186835&command=update&fileSid=734827&token=b117eca25b614ac3b2361883ca7421bb"
   },
   {
    "text": "1. 원서작성 및 전형방법: 정시모집과 동일 | 3. 전형일시 및 장소: 2027. 2. 4.(목) ~ 2. 5.(금) 10:00, 본교 교무실",
@@ -270,7 +270,7 @@
    "words": [
     "원서"
    ],
-   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1186835&command=update&fileSid=734827"
+   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1186835&command=update&fileSid=734827&token=b117eca25b614ac3b2361883ca7421bb"
   },
   {
    "text": "4. 합격자 발표: 2027. 2. 11.(목) 10:00, 전북고입전형포털(https://satp.jbe.go.kr)",
@@ -280,7 +280,7 @@
    "words": [
     "발표"
    ],
-   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1186835&command=update&fileSid=734827"
+   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1186835&command=update&fileSid=734827&token=b117eca25b614ac3b2361883ca7421bb"
   },
   {
    "text": "원서접수 | 1. 전북특별자치도 소재 중학교 졸업예정자(2026. 10. 31.현재)",
@@ -291,7 +291,7 @@
     "원서",
     "접수"
    ],
-   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1186835&command=update&fileSid=734827"
+   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1186835&command=update&fileSid=734827&token=b117eca25b614ac3b2361883ca7421bb"
   },
   {
    "text": "2. 원서작성 및 접수 기간: 2026. 12. 21.(월) ~ 2026. 12. 23.(수) 17:00까지",
@@ -303,7 +303,7 @@
     "원서",
     "접수"
    ],
-   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1186835&command=update&fileSid=734827"
+   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1186835&command=update&fileSid=734827&token=b117eca25b614ac3b2361883ca7421bb"
   },
   {
    "text": "합격자발표 | 2026. 12. 31.(목) 10:00 (후기고 비평준화고) 전북고입전형포털(https://satp.jbe.go.kr)",
@@ -313,7 +313,7 @@
    "words": [
     "발표"
    ],
-   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1186835&command=update&fileSid=734827"
+   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1186835&command=update&fileSid=734827&token=b117eca25b614ac3b2361883ca7421bb"
   },
   {
    "text": "3. 합격자 발표: 2027. 2. 11.(목) 10:00, 전북고입전형포털(https://satp.jbe.go.kr)",
@@ -323,7 +323,7 @@
    "words": [
     "발표"
    ],
-   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1186835&command=update&fileSid=734827"
+   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1186835&command=update&fileSid=734827&token=b117eca25b614ac3b2361883ca7421bb"
   },
   {
    "text": "1. 면접전형일: 전형에 응시하지 않은 자는 불합격 처리함 | - 특별전형: 2026. 11. 13.(금) 10:00, 본교 3층 에이다실",
@@ -333,7 +333,7 @@
    "words": [
     "면접"
    ],
-   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1186835&command=update&fileSid=734827"
+   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1186835&command=update&fileSid=734827&token=b117eca25b614ac3b2361883ca7421bb"
   },
   {
    "text": "1. 면접전형일: 전형에 응시하지 않은 자는 불합격 처리함 | - 일반전형: 2026. 11. 27.(금) 10:00, 본교 3층 에이다실",
@@ -343,7 +343,7 @@
    "words": [
     "면접"
    ],
-   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1186835&command=update&fileSid=734827"
+   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1186835&command=update&fileSid=734827&token=b117eca25b614ac3b2361883ca7421bb"
   },
   {
    "text": "합격자발표 | 1. 특별전형: 2026. 11. 16.(월) 10:00",
@@ -353,7 +353,7 @@
    "words": [
     "발표"
    ],
-   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1186835&command=update&fileSid=734827"
+   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1186835&command=update&fileSid=734827&token=b117eca25b614ac3b2361883ca7421bb"
   },
   {
    "text": "합격자발표 | 2. 일반전형: 2026. 12. 1.(화) 10:00",
@@ -363,7 +363,7 @@
    "words": [
     "발표"
    ],
-   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1186835&command=update&fileSid=734827"
+   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1186835&command=update&fileSid=734827&token=b117eca25b614ac3b2361883ca7421bb"
   },
   {
    "text": "1. 원서작성 및 전형방법: 정시모집과 동일 | 3. 전형일시 및 장소: 2027. 2. 5.(금) 10:00, 본교 3층 에이다실",
@@ -373,7 +373,7 @@
    "words": [
     "원서"
    ],
-   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1186835&command=update&fileSid=734827"
+   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1186835&command=update&fileSid=734827&token=b117eca25b614ac3b2361883ca7421bb"
   },
   {
    "text": "2. 원서작성 및 접수 기간: 2026. 10. 19.(월) ~ 10. 22.(목) 17:00까지",
@@ -385,7 +385,7 @@
     "원서",
     "접수"
    ],
-   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1186835&command=update&fileSid=734827"
+   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1186835&command=update&fileSid=734827&token=b117eca25b614ac3b2361883ca7421bb"
   },
   {
    "text": "1. 1차 합격자 발표: 2026. 10. 27.(화) 전북고입전형포털 (https://satp.jbe.go.kr/)",
@@ -395,7 +395,7 @@
    "words": [
     "발표"
    ],
-   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1186835&command=update&fileSid=734827"
+   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1186835&command=update&fileSid=734827&token=b117eca25b614ac3b2361883ca7421bb"
   },
   {
    "text": "3. 심층면접 및 신체검사: 2026. 10. 30.(금) 08:30 본교 및 혜공관(강당)",
@@ -405,7 +405,7 @@
    "words": [
     "면접"
    ],
-   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1186835&command=update&fileSid=734827"
+   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1186835&command=update&fileSid=734827&token=b117eca25b614ac3b2361883ca7421bb"
   },
   {
    "text": "1. 원서작성 및 전형방법: 정시모집과 동일함. | 3. 전형일시 및 장소: 2027. 2. 4.(목) 10:00, 본교 혜공관(강당)",
@@ -415,7 +415,7 @@
    "words": [
     "원서"
    ],
-   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1186835&command=update&fileSid=734827"
+   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1186835&command=update&fileSid=734827&token=b117eca25b614ac3b2361883ca7421bb"
   },
   {
    "text": "4. 합격자 발표: 2027. 2. 11.(목) 10:00, 전북고입전형포털사이트 및 본교 홈페이지 또는 개별연락",
@@ -425,7 +425,7 @@
    "words": [
     "발표"
    ],
-   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1186835&command=update&fileSid=734827"
+   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1186835&command=update&fileSid=734827&token=b117eca25b614ac3b2361883ca7421bb"
   },
   {
    "text": "* 성적 순위에 의해 배정하며 제1지망학과가 초과될 때에는 제2지망, 제3지망, 제4지망 순으로 함. | 1. 전북특별자치도 소재 중학교 졸업예정자(2026. 10. 31.현재)",
@@ -435,7 +435,7 @@
    "words": [
     "배정"
    ],
-   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1186835&command=update&fileSid=734827"
+   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1186835&command=update&fileSid=734827&token=b117eca25b614ac3b2361883ca7421bb"
   },
   {
    "text": "- 특별전형: 2026. 11. 13.(금) 10:00, 본교 면접지도실(추후 변경 가능)",
@@ -445,7 +445,7 @@
    "words": [
     "면접"
    ],
-   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1186835&command=update&fileSid=734827"
+   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1186835&command=update&fileSid=734827&token=b117eca25b614ac3b2361883ca7421bb"
   },
   {
    "text": "3. 합격자 발표: 2027. 2. 11.(목) 10:00, 전북고입전형포털(https://satp.jbe.go.kr), 본교 홈",
@@ -455,7 +455,7 @@
    "words": [
     "발표"
    ],
-   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1186835&command=update&fileSid=734827"
+   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1186835&command=update&fileSid=734827&token=b117eca25b614ac3b2361883ca7421bb"
   },
   {
    "text": "원서 교부·접수 | 2026. 12 .15.(화)",
@@ -466,7 +466,7 @@
     "원서",
     "접수"
    ],
-   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1186835&command=update&fileSid=734827"
+   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1186835&command=update&fileSid=734827&token=b117eca25b614ac3b2361883ca7421bb"
   },
   {
    "text": "원서 교부·접수 | ~12. 17.(목) 17:00",
@@ -477,7 +477,7 @@
     "원서",
     "접수"
    ],
-   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1186835&command=update&fileSid=734827"
+   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1186835&command=update&fileSid=734827&token=b117eca25b614ac3b2361883ca7421bb"
   },
   {
    "text": "(2단계 면접대상자) | 2026. 12. 23.(수) 16:00",
@@ -487,7 +487,7 @@
    "words": [
     "면접"
    ],
-   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1186835&command=update&fileSid=734827"
+   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1186835&command=update&fileSid=734827&token=b117eca25b614ac3b2361883ca7421bb"
   },
   {
    "text": "면접 | 2026. 12. 28.(월) 09:00~ 전북외국어고등학교 교과교실동",
@@ -497,7 +497,7 @@
    "words": [
     "면접"
    ],
-   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1186835&command=update&fileSid=734827"
+   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1186835&command=update&fileSid=734827&token=b117eca25b614ac3b2361883ca7421bb"
   },
   {
    "text": "최종합격자 발표 2026. 12. 30.(수) 16:00",
@@ -507,7 +507,7 @@
    "words": [
     "발표"
    ],
-   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1186835&command=update&fileSid=734827"
+   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1186835&command=update&fileSid=734827&token=b117eca25b614ac3b2361883ca7421bb"
   },
   {
    "text": "3. 원서작성 및 접수기간: 2027. 2. 1.(월)~ 2. 2.(화) 17:00까지",
@@ -519,7 +519,7 @@
     "원서",
     "접수"
    ],
-   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1186835&command=update&fileSid=734827"
+   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1186835&command=update&fileSid=734827&token=b117eca25b614ac3b2361883ca7421bb"
   },
   {
    "text": "6. 합격자 발표: 2027. 2. 11.(목) 10:00 본교 홈페이지 및 전북고입전형포털시스템",
@@ -529,7 +529,7 @@
    "words": [
     "발표"
    ],
-   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1186835&command=update&fileSid=734827"
+   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1186835&command=update&fileSid=734827&token=b117eca25b614ac3b2361883ca7421bb"
   },
   {
    "text": "합격자발표 | 2026. 12. 31.(목) 10:00 (후기고 비평준화고) 전북고입전형포털(https://satp.jbe.go.kr)및 본",
@@ -539,7 +539,7 @@
    "words": [
     "발표"
    ],
-   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1186835&command=update&fileSid=734827"
+   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1186835&command=update&fileSid=734827&token=b117eca25b614ac3b2361883ca7421bb"
   },
   {
    "text": "원서교부·접수 ʼ26.10.19.(월)-10.22.(목)",
@@ -550,7 +550,7 @@
     "원서",
     "접수"
    ],
-   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1172773&command=update&fileSid=728477"
+   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1172773&command=update&fileSid=728477&token=76c59230098c435abc941eec013eb6ac"
   },
   {
    "text": "{2026. 10. 31.(토)} 후 거주지를 이전한 경우에도 원서작성 전에 거주지",
@@ -560,7 +560,7 @@
    "words": [
     "원서"
    ],
-   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1172773&command=update&fileSid=728477"
+   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1172773&command=update&fileSid=728477&token=76c59230098c435abc941eec013eb6ac"
   },
   {
    "text": "가. 접수 기간: 2026. 12. 21.(월) 09:00~2026. 12. 23.(수) 17:00",
@@ -571,7 +571,7 @@
    "words": [
     "접수"
    ],
-   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1172773&command=update&fileSid=728477"
+   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1172773&command=update&fileSid=728477&token=76c59230098c435abc941eec013eb6ac"
   },
   {
    "text": "원서접수는 접수 마감시한{2026. 12. 23.(수) 17:00}내에 제출된 것에 한함",
@@ -582,7 +582,7 @@
     "원서",
     "접수"
    ],
-   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1172773&command=update&fileSid=728477"
+   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1172773&command=update&fileSid=728477&token=76c59230098c435abc941eec013eb6ac"
   },
   {
    "text": "- 중학교에서 담임교사가 전북 고입 응시자격을 확인하여 원서 작성 | 우편으로 원본을 제출함{2026. 12. 23.(수) 17:00까지 소인 인정}",
@@ -592,7 +592,7 @@
    "words": [
     "원서"
    ],
-   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1172773&command=update&fileSid=728477"
+   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1172773&command=update&fileSid=728477&token=76c59230098c435abc941eec013eb6ac"
   },
   {
    "text": "- 원서제출 마감시한{2026. 12. 23.(수) 17:00} 전에 온라인 원서 제출",
@@ -602,7 +602,7 @@
    "words": [
     "원서"
    ],
-   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1172773&command=update&fileSid=728477"
+   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1172773&command=update&fileSid=728477&token=76c59230098c435abc941eec013eb6ac"
   },
   {
    "text": "2) 온라인 제출 원서는 원서접수 마감시한{2026. 12. 23.(수) 17:00}까지만",
@@ -613,7 +613,7 @@
     "원서",
     "접수"
    ],
-   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1172773&command=update&fileSid=728477"
+   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1172773&command=update&fileSid=728477&token=76c59230098c435abc941eec013eb6ac"
   },
   {
    "text": "6) 원서 작성 시 부모 교원과 자녀의 동일교 근무 제한 사항을 확인하여야 한다. | 공고 제2024-319호, 2024.7.11.)",
@@ -623,7 +623,7 @@
    "words": [
     "원서"
    ],
-   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1172773&command=update&fileSid=728477"
+   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1172773&command=update&fileSid=728477&token=76c59230098c435abc941eec013eb6ac"
   },
   {
    "text": "- 원서작성 시 [응시자격]의 [다자녀]에 표시하여 신청함 | 2) 다자녀대상자는 한 가정의 자녀가 2026. 10. 31.(토) 기준으로 영유아 및",
@@ -633,7 +633,7 @@
    "words": [
     "원서"
    ],
-   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1172773&command=update&fileSid=728477"
+   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1172773&command=update&fileSid=728477&token=76c59230098c435abc941eec013eb6ac"
   },
   {
    "text": "원서를 제출하려는 경우, 반드시 해당 학군 내 중학교로 전학처리가 되어(2026. 10. 31.이전), 재학",
@@ -643,7 +643,7 @@
    "words": [
     "원서"
    ],
-   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1172773&command=update&fileSid=728477"
+   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1172773&command=update&fileSid=728477&token=76c59230098c435abc941eec013eb6ac"
   },
   {
    "text": "배정교를 <1지망>에만 작성하여 제출한다. | - 전·편입 허용기준일{2026. 10. 31.(토)}을 기준으로 함",
@@ -653,7 +653,7 @@
    "words": [
     "배정"
    ],
-   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1172773&command=update&fileSid=728477"
+   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1172773&command=update&fileSid=728477&token=76c59230098c435abc941eec013eb6ac"
   },
   {
    "text": "다) 선배정자 판정 시행 일정 | - 적부심사 신청기간: 2026. 11. 2.(월) ~ 2026. 11. 5.(목)",
@@ -664,7 +664,7 @@
    "words": [
     "배정"
    ],
-   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1172773&command=update&fileSid=728477"
+   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1172773&command=update&fileSid=728477&token=76c59230098c435abc941eec013eb6ac"
   },
   {
    "text": "- 적부판정 및 선배정결과 통보(중학교, 도교육청): 2026. 11. 18.(수)",
@@ -674,7 +674,7 @@
    "words": [
     "배정"
    ],
-   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1172773&command=update&fileSid=728477"
+   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1172773&command=update&fileSid=728477&token=76c59230098c435abc941eec013eb6ac"
   },
   {
    "text": "6) 다생아 동일교 배정은 해당 다생아 모두가 지원하는 평준화지역 동일 학군 내에 재학 중학교와 | 거주지가 있어야 함(거주지 및 전입학 기준일(2026. 10. 31.) 준수).",
@@ -684,7 +684,7 @@
    "words": [
     "배정"
    ],
-   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1172773&command=update&fileSid=728477"
+   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1172773&command=update&fileSid=728477&token=76c59230098c435abc941eec013eb6ac"
   },
   {
    "text": "마) 다생아는 동일교 배정을 신청하고 합격한 지원자에 한해 대표 학생의 | 8) ‘지체장애인 및 희귀병 질환자(가습기살균제 피해구제 및 지원을 위한 특별법(법률 제2152호, 2026.4.7.",
@@ -694,7 +694,7 @@
    "words": [
     "배정"
    ],
-   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1172773&command=update&fileSid=728477"
+   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1172773&command=update&fileSid=728477&token=76c59230098c435abc941eec013eb6ac"
   },
   {
    "text": "배정대상자(합격자)에 한하여 선지원 후추첨 배정 방식을 적용한다. | -「국가유공자 등 예우 및 지원에 관한 법률」(제21362호, 2026. 8. 20.시행)",
@@ -704,7 +704,7 @@
    "words": [
     "배정"
    ],
-   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1172773&command=update&fileSid=728477"
+   "src": "https://www.jbe.go.kr/jinro/board/download.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1172773&command=update&fileSid=728477&token=76c59230098c435abc941eec013eb6ac"
   }
  ],
  "status": "dates",

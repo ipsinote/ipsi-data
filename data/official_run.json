@@ -1,5 +1,5 @@
 {
- "at": "2026-12-03T08:21:18+09:00",
+ "at": "2026-12-03T17:45:00+09:00",
  "targets": 86,
  "withDates": 41,
  "blockedAll": [
@@ -670,7 +670,7 @@
    "route": 1,
    "tried": null,
    "robotsWhy": [
-    "html"
+    "unreachable"
    ]
   },
   {
@@ -1116,10 +1116,6 @@
    "route": 2,
    "tried": [
     {
-     "rank": 1,
-     "status": "robots"
-    },
-    {
      "rank": 2,
      "status": "found-no-dates"
     }
@@ -1222,17 +1218,12 @@
    "blockAt": "2026-12-03"
   },
   "http://www.cnsh.cnehs.kr": {
-   "http": 200,
-   "bytes": 36,
-   "sha": "d8cfb862",
-   "rules": 1,
-   "disallow": 1,
-   "kind": "rules",
-   "blockAt": "2026-12-03"
+   "blockAt": "2026-12-03",
+   "kept": true
   },
   "http://www.dge.go.kr": {
    "http": "error",
-   "error": "HTTPConnectionPool(host='www.dge.go.kr', port=80): Read timed out. (read timeout=30)",
+   "error": "HTTPConnectionPool(host='www.dge.go.kr', port=80): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutE",
    "kind": "unreachable",
    "blockAt": "2026-11-23"
   },
@@ -1291,12 +1282,9 @@
    "kind": "denied"
   },
   "https://cucocr.cje.ac.kr": {
-   "http": 200,
-   "bytes": 743,
-   "sha": "ab008c45",
-   "rules": 0,
-   "disallow": 0,
-   "kind": "html"
+   "http": "error",
+   "error": "HTTPSConnectionPool(host='cucocr.cje.ac.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTim",
+   "kind": "unreachable"
   },
   "https://cwedu.gne.go.kr": {
    "http": 200,
@@ -1595,7 +1583,7 @@
   },
   "https://kred.jne.go.kr": {
    "http": "error",
-   "error": "HTTPSConnectionPool(host='kred.jne.go.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeo",
+   "error": "HTTPSConnectionPool(host='kred.jne.go.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResoluti",
    "kind": "unreachable",
    "blockAt": "2026-11-17"
   },
@@ -1607,7 +1595,7 @@
   },
   "https://mped.jne.go.kr": {
    "http": "error",
-   "error": "HTTPSConnectionPool(host='mped.jne.go.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResoluti",
+   "error": "HTTPSConnectionPool(host='mped.jne.go.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeo",
    "kind": "unreachable",
    "blockAt": "2026-11-17"
   },
@@ -1650,7 +1638,7 @@
   },
   "https://sced.jne.go.kr": {
    "http": "error",
-   "error": "HTTPSConnectionPool(host='sced.jne.go.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResoluti",
+   "error": "HTTPSConnectionPool(host='sced.jne.go.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeo",
    "kind": "unreachable"
   },
   "https://school.busanedu.net": {
@@ -1906,7 +1894,7 @@
   },
   "https://www.jne.go.kr": {
    "http": "error",
-   "error": "HTTPSConnectionPool(host='www.jne.go.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutio",
+   "error": "HTTPSConnectionPool(host='www.jne.go.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeou",
    "kind": "unreachable"
   },
   "https://www.minjok.hs.kr": {

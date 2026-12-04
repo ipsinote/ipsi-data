@@ -1,7 +1,7 @@
 {
- "at": "2026-12-04T10:29:24+09:00",
+ "at": "2026-12-04T20:32:54+09:00",
  "targets": 86,
- "withDates": 37,
+ "withDates": 36,
  "blockedAll": [
   "n10",
   "n11",
@@ -77,7 +77,8 @@
    "tried": null,
    "robotsWhy": [
     "ambiguous",
-    "html"
+    "html",
+    "unreachable"
    ]
   },
   {
@@ -169,15 +170,12 @@
   {
    "id": "n45",
    "org": "강원 교육지원청 영재원",
-   "status": "robots",
-   "lines": 0,
-   "files": 0,
-   "opened": 3,
+   "status": "dates",
+   "lines": 60,
+   "files": 8,
+   "opened": 9,
    "route": 1,
-   "tried": null,
-   "robotsWhy": [
-    "unreachable"
-   ]
+   "tried": null
   },
   {
    "id": "n46",
@@ -205,15 +203,12 @@
   {
    "id": "n76",
    "org": "대구일과학고",
-   "status": "robots",
-   "lines": 0,
+   "status": "dates",
+   "lines": 9,
    "files": 0,
    "opened": 1,
    "route": 1,
-   "tried": null,
-   "robotsWhy": [
-    "unreachable"
-   ]
+   "tried": null
   },
   {
    "id": "n01",
@@ -414,7 +409,7 @@
    "org": "민족사관고",
    "status": "dates",
    "lines": 1,
-   "files": 1,
+   "files": 2,
    "opened": 4,
    "route": 1,
    "tried": [
@@ -422,9 +417,6 @@
      "rank": 1,
      "status": "dates"
     }
-   ],
-   "robotsWhy": [
-    "unreachable"
    ]
   },
   {
@@ -443,24 +435,26 @@
   {
    "id": "n35",
    "org": "충북 교육청 영재원",
-   "status": "dates",
-   "lines": 28,
-   "files": 4,
-   "opened": 4,
+   "status": "robots",
+   "lines": 0,
+   "files": 0,
+   "opened": 1,
    "route": 1,
-   "tried": null
+   "tried": null,
+   "robotsWhy": [
+    "unreachable"
+   ]
   },
   {
    "id": "n61",
    "org": "전남 교육청 영재교육원",
-   "status": "found-no-dates",
+   "status": "robots",
    "lines": 0,
    "files": 0,
-   "opened": 8,
+   "opened": 6,
    "route": 1,
    "tried": null,
    "robotsWhy": [
-    "rules",
     "unreachable"
    ]
   },
@@ -478,7 +472,7 @@
    "id": "n99",
    "org": "영훈국제중",
    "status": "dates",
-   "lines": 30,
+   "lines": 31,
    "files": 3,
    "opened": 5,
    "route": 1,
@@ -505,23 +499,15 @@
   {
    "id": "n77",
    "org": "대구 고입",
-   "status": "not-found",
-   "lines": 0,
+   "status": "dates",
+   "lines": 1,
    "files": 0,
-   "opened": 3,
+   "opened": 2,
    "route": 1,
    "tried": [
     {
      "rank": 1,
-     "status": "not-found"
-    },
-    {
-     "rank": 2,
-     "status": "robots"
-    },
-    {
-     "rank": 3,
-     "status": "robots"
+     "status": "dates"
     }
    ]
   },
@@ -686,12 +672,15 @@
   {
    "id": "n37",
    "org": "충북 고입",
-   "status": "dates",
-   "lines": 8,
+   "status": "robots",
+   "lines": 0,
    "files": 0,
-   "opened": 6,
+   "opened": 3,
    "route": 1,
-   "tried": null
+   "tried": null,
+   "robotsWhy": [
+    "unreachable"
+   ]
   },
   {
    "id": "n38",
@@ -709,9 +698,9 @@
   {
    "id": "n39",
    "org": "충북대 영재원",
-   "status": "dates",
-   "lines": 1,
-   "files": 1,
+   "status": "robots",
+   "lines": 0,
+   "files": 0,
    "opened": 3,
    "route": 1,
    "tried": null,
@@ -736,9 +725,9 @@
   {
    "id": "n47",
    "org": "강원 고입",
-   "status": "robots",
-   "lines": 0,
-   "files": 0,
+   "status": "dates",
+   "lines": 20,
+   "files": 4,
    "opened": 4,
    "route": 1,
    "tried": null,
@@ -782,32 +771,41 @@
   {
    "id": "n54",
    "org": "전북 교육지원청 영재원",
-   "status": "dates",
-   "lines": 7,
-   "files": 5,
+   "status": "robots",
+   "lines": 0,
+   "files": 0,
    "opened": 3,
    "route": 1,
-   "tried": null
+   "tried": null,
+   "robotsWhy": [
+    "unreachable"
+   ]
   },
   {
    "id": "n56",
    "org": "전북 고입",
-   "status": "dates",
-   "lines": 60,
-   "files": 4,
+   "status": "robots",
+   "lines": 0,
+   "files": 0,
    "opened": 4,
    "route": 1,
-   "tried": null
+   "tried": null,
+   "robotsWhy": [
+    "unreachable"
+   ]
   },
   {
    "id": "n57",
    "org": "상산고",
-   "status": "dates",
-   "lines": 46,
-   "files": 1,
+   "status": "robots",
+   "lines": 0,
+   "files": 0,
    "opened": 2,
    "route": 1,
-   "tried": null
+   "tried": null,
+   "robotsWhy": [
+    "unreachable"
+   ]
   },
   {
    "id": "n58",
@@ -822,15 +820,23 @@
   {
    "id": "n64",
    "org": "광양제철고",
-   "status": "found-no-dates",
+   "status": "not-found",
    "lines": 0,
-   "files": 1,
-   "opened": 2,
-   "route": 1,
+   "files": 0,
+   "opened": 1,
+   "route": 3,
    "tried": [
     {
      "rank": 1,
-     "status": "found-no-dates"
+     "status": "robots"
+    },
+    {
+     "rank": 2,
+     "status": "robots"
+    },
+    {
+     "rank": 3,
+     "status": "not-found"
     }
    ]
   },
@@ -995,7 +1001,7 @@
    "route": 1,
    "tried": null,
    "robotsWhy": [
-    "unreachable"
+    "rules"
    ]
   },
   {
@@ -1008,7 +1014,7 @@
    "route": 1,
    "tried": null,
    "robotsWhy": [
-    "unreachable"
+    "rules"
    ]
   },
   {
@@ -1029,15 +1035,15 @@
   {
    "id": "n96",
    "org": "창원과학고",
-   "status": "found-no-dates",
-   "lines": 0,
-   "files": 0,
-   "opened": 4,
-   "route": 3,
+   "status": "dates",
+   "lines": 5,
+   "files": 8,
+   "opened": 8,
+   "route": 1,
    "tried": [
     {
-     "rank": 3,
-     "status": "found-no-dates"
+     "rank": 1,
+     "status": "dates"
     }
    ]
   },
@@ -1045,7 +1051,7 @@
    "id": "n97",
    "org": "경남 고입",
    "status": "dates",
-   "lines": 2,
+   "lines": 4,
    "files": 0,
    "opened": 5,
    "route": 1,
@@ -1125,14 +1131,14 @@
    "lines": 0,
    "files": 0,
    "opened": 1,
-   "route": 2,
+   "route": 1,
    "tried": [
     {
-     "rank": 2,
+     "rank": 1,
      "status": "robots"
     },
     {
-     "rank": 1,
+     "rank": 2,
      "status": "robots"
     },
     {
@@ -1153,6 +1159,10 @@
    "opened": 4,
    "route": 2,
    "tried": [
+    {
+     "rank": 1,
+     "status": "robots"
+    },
     {
      "rank": 2,
      "status": "found-no-dates"
@@ -1214,18 +1224,13 @@
  ],
  "robots": {
   "http://dhi.hs.kr": {
-   "http": "error",
-   "error": "HTTPConnectionPool(host='dhi.hs.kr', port=80): Read timed out. (read timeout=30)",
-   "kind": "unreachable",
-   "blockAt": "2026-11-27"
+   "blockAt": "2026-11-27",
+   "kept": true
   },
   "http://dongbu.ice.go.kr": {
-   "http": 200,
-   "bytes": 68,
-   "sha": "2a849da1",
-   "rules": 0,
-   "disallow": 0,
-   "kind": "ambiguous",
+   "http": "error",
+   "error": "HTTPConnectionPool(host='dongbu.ice.go.kr', port=80): Read timed out. (read timeout=30)",
+   "kind": "unreachable",
    "blockAt": "2026-12-04"
   },
   "http://gbgt.daegu.ac.kr": {
@@ -1256,8 +1261,13 @@
    "blockAt": "2026-12-04"
   },
   "http://www.cnsh.cnehs.kr": {
-   "blockAt": "2026-12-03",
-   "kept": true
+   "http": 200,
+   "bytes": 36,
+   "sha": "d8cfb862",
+   "rules": 1,
+   "disallow": 1,
+   "kind": "rules",
+   "blockAt": "2026-12-04"
   },
   "http://www.dge.go.kr": {
    "http": "error",
@@ -1279,9 +1289,8 @@
    "kind": "unreachable"
   },
   "https://admission.dg1s.hs.kr": {
-   "http": "error",
-   "error": "HTTPSConnectionPool(host='admission.dg1s.hs.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by Connec",
-   "kind": "unreachable"
+   "http": 404,
+   "kind": "none"
   },
   "https://admission.hafs.hs.kr": {
    "http": 200,
@@ -1315,6 +1324,15 @@
    "rules": 0,
    "disallow": 0,
    "kind": "html"
+  },
+  "https://csh-h.gne.go.kr": {
+   "http": 200,
+   "bytes": 702,
+   "sha": "5578767f",
+   "rules": 15,
+   "disallow": 15,
+   "kind": "rules",
+   "blockAt": "2026-12-04"
   },
   "https://cucocr.cje.ac.kr": {
    "http": "error",
@@ -1505,28 +1523,25 @@
    "blockAt": "2026-12-04"
   },
   "https://gwangcheol.hs.jne.kr": {
-   "http": 200,
-   "bytes": 56,
-   "sha": "3e3dfea4",
-   "rules": 2,
-   "disallow": 2,
-   "kind": "rules",
+   "http": "error",
+   "error": "HTTPSConnectionPool(host='gwangcheol.hs.jne.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by Connec",
+   "kind": "unreachable",
    "blockAt": "2026-12-04"
   },
   "https://gwangcheol.jge.hs.kr": {
-   "http": 200,
-   "bytes": 56,
-   "sha": "3e3dfea4",
-   "rules": 2,
-   "disallow": 2,
-   "kind": "rules",
+   "http": "error",
+   "error": "HTTPSConnectionPool(host='gwangcheol.jge.hs.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by Connec",
+   "kind": "unreachable",
    "blockAt": "2026-12-04"
   },
   "https://gwgned.gwe.go.kr": {
-   "http": "error",
-   "error": "HTTPSConnectionPool(host='gwgned.gwe.go.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(S",
-   "kind": "unreachable",
-   "blockAt": "2026-11-27"
+   "http": 200,
+   "bytes": 113,
+   "sha": "db895613",
+   "rules": 3,
+   "disallow": 2,
+   "kind": "rules",
+   "blockAt": "2026-12-04"
   },
   "https://haneul.icehs.kr": {
    "http": 200,
@@ -1653,29 +1668,29 @@
   },
   "https://kred.jne.go.kr": {
    "http": "error",
-   "error": "HTTPSConnectionPool(host='kred.jne.go.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResoluti",
+   "error": "HTTPSConnectionPool(host='kred.jne.go.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeo",
    "kind": "unreachable",
    "blockAt": "2026-11-17"
   },
   "https://kwthe.gwe.go.kr": {
-   "http": "error",
-   "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
-   "kind": "unreachable",
-   "blockAt": "2026-11-27"
+   "http": 200,
+   "bytes": 113,
+   "sha": "db895613",
+   "rules": 3,
+   "disallow": 2,
+   "kind": "rules",
+   "blockAt": "2026-12-04"
   },
   "https://mped.jne.go.kr": {
    "http": "error",
-   "error": "HTTPSConnectionPool(host='mped.jne.go.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResoluti",
+   "error": "HTTPSConnectionPool(host='mped.jne.go.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeo",
    "kind": "unreachable",
    "blockAt": "2026-11-17"
   },
   "https://office.jbedu.kr": {
-   "http": 200,
-   "bytes": 108,
-   "sha": "ea0ea286",
-   "rules": 2,
-   "disallow": 2,
-   "kind": "rules",
+   "http": "error",
+   "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+   "kind": "unreachable",
    "blockAt": "2026-12-04"
   },
   "https://plus.cnu.ac.kr": {
@@ -1701,17 +1716,14 @@
    "blockAt": "2026-12-04"
   },
   "https://sced.jge.go.kr": {
-   "http": 200,
-   "bytes": 56,
-   "sha": "3e3dfea4",
-   "rules": 2,
-   "disallow": 2,
-   "kind": "rules",
+   "http": "error",
+   "error": "HTTPSConnectionPool(host='sced.jge.go.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeo",
+   "kind": "unreachable",
    "blockAt": "2026-12-04"
   },
   "https://sced.jne.go.kr": {
    "http": "error",
-   "error": "HTTPSConnectionPool(host='sced.jne.go.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResoluti",
+   "error": "HTTPSConnectionPool(host='sced.jne.go.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeo",
    "kind": "unreachable"
   },
   "https://school.busanedu.net": {
@@ -1724,27 +1736,24 @@
    "blockAt": "2026-12-04"
   },
   "https://school.cbe.go.kr": {
-   "http": 200,
-   "bytes": 1421,
-   "sha": "330efb72",
-   "rules": 3,
-   "disallow": 3,
-   "kind": "rules",
-   "blockAt": "2026-12-04"
-  },
-  "https://school.gyo6.net": {
    "http": "error",
-   "error": "HTTPSConnectionPool(host='school.gyo6.net', port=443): Read timed out. (read timeout=30)",
+   "error": "HTTPSConnectionPool(host='school.cbe.go.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTim",
    "kind": "unreachable",
    "blockAt": "2026-12-04"
   },
-  "https://school.jbedu.kr": {
+  "https://school.gyo6.net": {
    "http": 200,
-   "bytes": 108,
-   "sha": "ea0ea286",
-   "rules": 2,
-   "disallow": 2,
+   "bytes": 282,
+   "sha": "6e8a5ae2",
+   "rules": 1,
+   "disallow": 1,
    "kind": "rules",
+   "blockAt": "2026-12-04"
+  },
+  "https://school.jbedu.kr": {
+   "http": "error",
+   "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+   "kind": "unreachable",
    "blockAt": "2026-12-04"
   },
   "https://school.jje.go.kr": {
@@ -1783,10 +1792,13 @@
    "kind": "unreachable"
   },
   "https://wjgift.gwe.go.kr": {
-   "http": "error",
-   "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
-   "kind": "unreachable",
-   "blockAt": "2026-11-27"
+   "http": 200,
+   "bytes": 113,
+   "sha": "db895613",
+   "rules": 3,
+   "disallow": 2,
+   "kind": "rules",
+   "blockAt": "2026-12-04"
   },
   "https://www.bugil.hs.kr": {
    "http": 200,
@@ -1798,12 +1810,9 @@
    "blockAt": "2026-12-04"
   },
   "https://www.cbe.go.kr": {
-   "http": 200,
-   "bytes": 457,
-   "sha": "7bc13474",
-   "rules": 19,
-   "disallow": 18,
-   "kind": "rules",
+   "http": "error",
+   "error": "HTTPSConnectionPool(host='www.cbe.go.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeou",
+   "kind": "unreachable",
    "blockAt": "2026-12-04"
   },
   "https://www.cncae.go.kr": {
@@ -1910,10 +1919,13 @@
    "kind": "rules"
   },
   "https://www.gwe.go.kr": {
-   "http": "error",
-   "error": "HTTPSConnectionPool(host='www.gwe.go.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLC",
-   "kind": "unreachable",
-   "blockAt": "2026-11-27"
+   "http": 200,
+   "bytes": 41,
+   "sha": "4681bb17",
+   "rules": 1,
+   "disallow": 1,
+   "kind": "rules",
+   "blockAt": "2026-12-04"
   },
   "https://www.hana.hs.kr": {
    "http": 404,
@@ -1938,12 +1950,9 @@
    "blockAt": "2026-12-04"
   },
   "https://www.jbe.go.kr": {
-   "http": 200,
-   "bytes": 132,
-   "sha": "09eddb07",
-   "rules": 1,
-   "disallow": 0,
-   "kind": "rules"
+   "http": "error",
+   "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+   "kind": "unreachable"
   },
   "https://www.jbnu.ac.kr": {
    "http": 200,
@@ -1964,7 +1973,7 @@
   },
   "https://www.jne.go.kr": {
    "http": "error",
-   "error": "HTTPSConnectionPool(host='www.jne.go.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutio",
+   "error": "HTTPSConnectionPool(host='www.jne.go.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeou",
    "kind": "unreachable"
   },
   "https://www.minjok.hs.kr": {
@@ -1983,6 +1992,10 @@
    "disallow": 39,
    "kind": "rules",
    "blockAt": "2026-12-04"
+  },
+  "https://www.posef.or.kr": {
+   "http": 400,
+   "kind": "none"
   },
   "https://www.scnu.ac.kr": {
    "http": 200,
@@ -2041,17 +2054,14 @@
   },
   "https://ysed.jge.go.kr": {
    "http": "error",
-   "error": "HTTPSConnectionPool(host='ysed.jge.go.kr', port=443): Read timed out. (read timeout=30)",
+   "error": "HTTPSConnectionPool(host='ysed.jge.go.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeo",
    "kind": "unreachable",
    "blockAt": "2026-11-17"
   },
   "https://ysed.jne.go.kr": {
-   "http": 200,
-   "bytes": 56,
-   "sha": "3e3dfea4",
-   "rules": 2,
-   "disallow": 2,
-   "kind": "rules",
+   "http": "error",
+   "error": "HTTPSConnectionPool(host='ysed.jne.go.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeo",
+   "kind": "unreachable",
    "blockAt": "2026-12-04"
   }
  }

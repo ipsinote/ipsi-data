@@ -2,141 +2,29 @@
  "id": "n54",
  "org": "전북 교육지원청 영재원",
  "what": "앞으로 120일 안 일정 6단계",
- "checkedAt": "2026-12-04T10:24:00+09:00",
+ "checkedAt": "2026-12-04T20:29:06+09:00",
  "opened": [
   {
    "url": "https://office.jbedu.kr/jbgse/M010601/view/6933158.do",
-   "status": "ok"
+   "status": "robots",
+   "why": "unreachable"
   },
   {
    "url": "https://office.jbedu.kr/gce/M01060802/view/6932713.do",
-   "status": "ok"
+   "status": "robots",
+   "why": "unreachable"
   },
   {
    "url": "https://school.jbedu.kr/jeonjuedu/M01030701/view/6937190.do",
-   "status": "ok"
+   "status": "robots",
+   "why": "unreachable"
   }
  ],
  "notices": [],
  "ged": [],
- "titles": [
-  {
-   "url": "https://office.jbedu.kr/jbgse/M010601/view/6933158.do",
-   "title": "공지사항<열린마당<전북특별자치도군산교육지원청"
-  },
-  {
-   "url": "https://office.jbedu.kr/gce/M01060802/view/6932713.do",
-   "title": "공지사항<영재교육원<전북특별자치도고창교육지원청"
-  },
-  {
-   "url": "https://school.jbedu.kr/jeonjuedu/M01030701/view/6937190.do",
-   "title": "알림마당<영재교육원<전주교육<전북특별자치도전주교육지원청"
-  }
- ],
- "files": [
-  {
-   "url": "https://office.jbedu.kr/_cmm/fileDownload/jbgse/M010601/af426edb1fddbf9695cbc201eefd0965.do",
-   "name": "2027학년도 군산교육지원청영재교육원 영재교육대상자 모집 요강.hwpx",
-   "status": "robots"
-  },
-  {
-   "url": "https://office.jbedu.kr/_cmm/fileDownload/gce/M01060802/fcbdf63177d125748e707d52cb66229a.do",
-   "name": "2027.영재교육대상자 선발 요강(공고문).hwpx",
-   "status": "robots"
-  },
-  {
-   "url": "https://school.jbedu.kr/_cmm/fileDownload/jeonjuedu/M01030701/4214b1a1974623b8e32078f4c0b7328b.do",
-   "name": "2027학년도 전주교육지원청영재교육원 영재교육대상자 선발 요강 요약(전주).pdf",
-   "status": "robots"
-  },
-  {
-   "url": "https://school.jbedu.kr/_cmm/fileDownload/jeonjuedu/M01030701/ed90f77501fe13ec6005618558bb5397.do",
-   "name": "2027학년도 전주교육지원청영재교육원 영재교육대상자 모집 요강.pdf",
-   "status": "robots"
-  },
-  {
-   "url": "https://school.jbedu.kr/v4/hosts/jeonjuedu/M01/jeonjuedu/images/web_accessibility_mark.png",
-   "name": "본문 그림",
-   "status": "ok",
-   "reader": "ocr",
-   "type": "image",
-   "bytes": 45427,
-   "sha1": "c87115bc4b02",
-   "lines": 0
-  }
- ],
- "lines": [
-  {
-   "text": "GED영재성검사 | 2026.12.5.(토)",
-   "dates": [
-    "2026-12-05"
-   ],
-   "words": [
-    "검사"
-   ],
-   "src": "https://office.jbedu.kr/jbgse/M010601/view/6933158.do"
-  },
-  {
-   "text": "발표 | 2026.12.9.(수)",
-   "dates": [
-    "2026-12-09"
-   ],
-   "words": [
-    "발표"
-   ],
-   "src": "https://office.jbedu.kr/jbgse/M010601/view/6933158.do"
-  },
-  {
-   "text": "심층면접 실시 | 2026.12.12.(토)",
-   "dates": [
-    "2026-12-12"
-   ],
-   "words": [
-    "면접"
-   ],
-   "src": "https://office.jbedu.kr/jbgse/M010601/view/6933158.do"
-  },
-  {
-   "text": "2027학년도 영재교육대상자 발표 | 2026.12.18.(금)",
-   "dates": [
-    "2026-12-18"
-   ],
-   "words": [
-    "발표"
-   ],
-   "src": "https://office.jbedu.kr/jbgse/M010601/view/6933158.do"
-  },
-  {
-   "text": "GED영재성검사 | 2026.12.5.(토)",
-   "dates": [
-    "2026-12-05"
-   ],
-   "words": [
-    "검사"
-   ],
-   "src": "https://office.jbedu.kr/gce/M01060802/view/6932713.do"
-  },
-  {
-   "text": "심층면접 실시 | 2026.12.5.(토)",
-   "dates": [
-    "2026-12-05"
-   ],
-   "words": [
-    "면접"
-   ],
-   "src": "https://office.jbedu.kr/gce/M01060802/view/6932713.do"
-  },
-  {
-   "text": "2027학년도 영재교육대상자 발표 | 2026.12.8.(화)",
-   "dates": [
-    "2026-12-08"
-   ],
-   "words": [
-    "발표"
-   ],
-   "src": "https://office.jbedu.kr/gce/M01060802/view/6932713.do"
-  }
- ],
- "status": "dates",
+ "titles": [],
+ "files": [],
+ "lines": [],
+ "status": "robots",
  "route": 1
 }

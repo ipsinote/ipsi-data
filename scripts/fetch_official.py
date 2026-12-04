@@ -1112,7 +1112,9 @@ def read_target(F, cfg, tgt, today, out_dir):
     last = None
     try:
         prev = json.load(open(os.path.join(out_dir, tgt['id'] + '.json'), encoding='utf-8'))
-        if prev.get('status') in GOOD: last = prev.get('route')
+        # 2026-12-04 실행 1 창: 지난번에 날짜를 찾은 순위(status 'dates')만 먼저 읽는다. 'found-no-dates'(공고는 찾았으나 날짜 없음)를 기억하면
+        #  그 순위에서 또 '찾음'으로 멈춰 1순위(학교 글)를 다시 보지 않았다 — 창원과학고 n96이 11/15부터 3순위(경남 고입포털 안내)에 묶임.
+        if prev.get('status') == 'dates': last = prev.get('route')
     except Exception:
         pass
     order = sorted(routes, key=lambda x: (0 if x['rank'] == last else 1, x['rank']))

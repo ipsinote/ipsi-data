@@ -543,6 +543,12 @@ def dates_in(line, today, window=None):
 META_DATE = re.compile(r'^(등록일|작성일|게시일|수정일|최종\s*수정일|등록\s*일자|작성\s*일자)\s*[|:：]?\s*\S')   # 게시판 글의 머리 정보 줄(2026-12-04)
 
 
+def is_meta(line, ds, today):
+    """게시판 글의 머리 정보 줄인가 — 이름이 등록일·작성일 등이고, 날짜가 하나이며 오늘이나 그 앞(글 올린 날은 늘 지난 날).
+    날짜가 앞으로면 합격자 '등록일' 같은 일정일 수 있어 남긴다(2026-12-04 21:5x)."""
+    return bool(META_DATE.match(line)) and len(ds) == 1 and ds[0] <= today.isoformat()
+
+
 def date_lines(text, near, today, src, limit=40):
     out, seen, prev = [], set(), []
     win = cycle_window(text)
@@ -551,7 +557,7 @@ def date_lines(text, near, today, src, limit=40):
         if not line:
             continue
         ds = dates_in(line, today, win) if len(line) >= 5 else []
-        if ds and META_DATE.match(line):   # 2026-12-04: 글의 등록일·작성일은 일정이 아님 — '등록'이 near 낱말이라 대구 고입 n77이 등록일 한 줄로 'dates'가 됨
+        if ds and is_meta(line, ds, today):   # 2026-12-04: 글의 등록일·작성일은 일정이 아님 — '등록'이 near 낱말이라 대구 고입 n77이 등록일 한 줄로 'dates'가 됨
             ds = []
         if not ds:
             prev = (prev + [line])[-2:]
@@ -561,6 +567,9 @@ def date_lines(text, near, today, src, limit=40):
         if near and not hit:   # a table cell with only the dates: take the label from the cell(s) just before
             ctx = [p for p in prev if any(w in p for w in near) and len(p) <= 60 and not dates_in(p, today)]
             if ctx:
+                if is_meta(ctx[-1] + ' | ' + line, ds, today):   # 2026-12-04 21:5x: 표 칸 '등록일' | '2026.07.15'로 나뉜 글 머리 정보도 뺌(20:35 고침은 한 줄 꼴만 봄 — 20:44 읽기에서 n77·n98이 그대로 dates)
+                    prev = (prev + [orig])[-2:]
+                    continue
                 line = ctx[-1] + ' | ' + line
                 hit = [w for w in near if w in line]
         prev = (prev + [orig])[-2:]

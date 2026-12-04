@@ -1,7 +1,7 @@
 {
- "at": "2026-12-04T20:32:54+09:00",
+ "at": "2026-12-04T20:56:13+09:00",
  "targets": 86,
- "withDates": 36,
+ "withDates": 40,
  "blockedAll": [
   "n10",
   "n11",
@@ -435,15 +435,12 @@
   {
    "id": "n35",
    "org": "충북 교육청 영재원",
-   "status": "robots",
-   "lines": 0,
-   "files": 0,
-   "opened": 1,
+   "status": "dates",
+   "lines": 28,
+   "files": 4,
+   "opened": 4,
    "route": 1,
-   "tried": null,
-   "robotsWhy": [
-    "unreachable"
-   ]
+   "tried": null
   },
   {
    "id": "n61",
@@ -672,15 +669,12 @@
   {
    "id": "n37",
    "org": "충북 고입",
-   "status": "robots",
-   "lines": 0,
+   "status": "dates",
+   "lines": 8,
    "files": 0,
-   "opened": 3,
+   "opened": 6,
    "route": 1,
-   "tried": null,
-   "robotsWhy": [
-    "unreachable"
-   ]
+   "tried": null
   },
   {
    "id": "n38",
@@ -698,9 +692,9 @@
   {
    "id": "n39",
    "org": "충북대 영재원",
-   "status": "robots",
-   "lines": 0,
-   "files": 0,
+   "status": "dates",
+   "lines": 1,
+   "files": 1,
    "opened": 3,
    "route": 1,
    "tried": null,
@@ -771,15 +765,12 @@
   {
    "id": "n54",
    "org": "전북 교육지원청 영재원",
-   "status": "robots",
-   "lines": 0,
-   "files": 0,
+   "status": "dates",
+   "lines": 7,
+   "files": 5,
    "opened": 3,
    "route": 1,
-   "tried": null,
-   "robotsWhy": [
-    "unreachable"
-   ]
+   "tried": null
   },
   {
    "id": "n56",
@@ -1688,9 +1679,12 @@
    "blockAt": "2026-11-17"
   },
   "https://office.jbedu.kr": {
-   "http": "error",
-   "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-   "kind": "unreachable",
+   "http": 200,
+   "bytes": 108,
+   "sha": "ea0ea286",
+   "rules": 2,
+   "disallow": 2,
+   "kind": "rules",
    "blockAt": "2026-12-04"
   },
   "https://plus.cnu.ac.kr": {
@@ -1736,9 +1730,12 @@
    "blockAt": "2026-12-04"
   },
   "https://school.cbe.go.kr": {
-   "http": "error",
-   "error": "HTTPSConnectionPool(host='school.cbe.go.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTim",
-   "kind": "unreachable",
+   "http": 200,
+   "bytes": 1421,
+   "sha": "330efb72",
+   "rules": 3,
+   "disallow": 3,
+   "kind": "rules",
    "blockAt": "2026-12-04"
   },
   "https://school.gyo6.net": {
@@ -1751,9 +1748,12 @@
    "blockAt": "2026-12-04"
   },
   "https://school.jbedu.kr": {
-   "http": "error",
-   "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-   "kind": "unreachable",
+   "http": 200,
+   "bytes": 108,
+   "sha": "ea0ea286",
+   "rules": 2,
+   "disallow": 2,
+   "kind": "rules",
    "blockAt": "2026-12-04"
   },
   "https://school.jje.go.kr": {
@@ -1810,9 +1810,12 @@
    "blockAt": "2026-12-04"
   },
   "https://www.cbe.go.kr": {
-   "http": "error",
-   "error": "HTTPSConnectionPool(host='www.cbe.go.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeou",
-   "kind": "unreachable",
+   "http": 200,
+   "bytes": 457,
+   "sha": "7bc13474",
+   "rules": 19,
+   "disallow": 18,
+   "kind": "rules",
    "blockAt": "2026-12-04"
   },
   "https://www.cncae.go.kr": {

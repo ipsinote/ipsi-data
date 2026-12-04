@@ -1,20 +1,220 @@
 {
  "id": "n44",
  "org": "공주대 영재원",
- "what": "일정 단계 날짜",
- "checkedAt": "2026-12-04T07:58:39+09:00",
+ "what": "일정 단계 날짜 — 2027 모집 공고 글(새 누리집 gifted1 · 옛 gifted 누리집은 연결 실패, 12/04 낮 작업)",
+ "checkedAt": "2026-12-04T10:11:19+09:00",
  "opened": [
   {
-   "url": "https://gifted.kongju.ac.kr/main/board/list.php?q=90f73afc767f94d4f754be1801c8fba0f923df45463f527de14cabc7d5011189",
-   "status": "robots",
-   "why": "unreachable"
+   "url": "https://gifted1.kongju.ac.kr/gifted/18650/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGZ2lmdGVkJTJGMjM2NCUyRjQzMzc1OSUyRmFydGNsVmlldy5kbyUzRg%3D%3D",
+   "status": "ok"
   }
  ],
  "notices": [],
  "ged": [],
- "titles": [],
- "files": [],
- "lines": [],
- "status": "robots",
+ "titles": [
+  {
+   "url": "https://gifted1.kongju.ac.kr/gifted/18650/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGZ2lmdGVkJTJGMjM2NCUyRjQzMzc1OSUyRmFydGNsVmlldy5kbyUzRg%3D%3D",
+   "title": "공지사항"
+  }
+ ],
+ "files": [
+  {
+   "url": "https://gifted1.kongju.ac.kr/bbs/gifted/2364/659609/download.do",
+   "name": "01. 2027학년도 초등심화 신입생 모집요강.pdf",
+   "status": "ok",
+   "type": "pdf",
+   "bytes": 260986,
+   "sha1": "b04dee628983"
+  },
+  {
+   "url": "https://gifted1.kongju.ac.kr/bbs/gifted/2364/659610/download.do",
+   "name": "02. 2027학년도 중등기초사사 신입생 모집요강.pdf",
+   "status": "ok",
+   "type": "pdf",
+   "bytes": 261417,
+   "sha1": "2754452c7254"
+  },
+  {
+   "url": "https://gifted1.kongju.ac.kr/bbs/gifted/2364/659611/download.do",
+   "name": "지원방법 세부안내(초등부).pdf",
+   "status": "ok",
+   "type": "pdf",
+   "bytes": 152898,
+   "sha1": "eeea84306f86"
+  },
+  {
+   "url": "https://gifted1.kongju.ac.kr/bbs/gifted/2364/659612/download.do",
+   "name": "지원방법 세부안내(중등부).pdf",
+   "status": "ok",
+   "type": "pdf",
+   "bytes": 153950,
+   "sha1": "6db7bdb37241"
+  }
+ ],
+ "lines": [
+  {
+   "text": "등록일 | 2026.11.04",
+   "dates": [
+    "2026-11-04"
+   ],
+   "words": [
+    "등록"
+   ],
+   "src": "https://gifted1.kongju.ac.kr/gifted/18650/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGZ2lmdGVkJTJGMjM2NCUyRjQzMzc1OSUyRmFydGNsVmlldy5kbyUzRg%3D%3D"
+  },
+  {
+   "text": "1단계 합격자 발표 | 2026. 12. 04.(금) 18:00 ~",
+   "dates": [
+    "2026-12-04"
+   ],
+   "words": [
+    "발표"
+   ],
+   "src": "https://gifted1.kongju.ac.kr/bbs/gifted/2364/659609/download.do"
+  },
+  {
+   "text": "2단계 접수(※ 전형Ⅰ·Ⅱ는 기간 내 전형료 납부 시 2단계 | 12. 09.(수) 18:00",
+   "dates": [
+    "2026-12-09"
+   ],
+   "words": [
+    "접수"
+   ],
+   "src": "https://gifted1.kongju.ac.kr/bbs/gifted/2364/659609/download.do"
+  },
+  {
+   "text": "2단계 면접 | 2026. 12. 31.(목) 18:00",
+   "dates": [
+    "2026-12-31"
+   ],
+   "words": [
+    "면접"
+   ],
+   "src": "https://gifted1.kongju.ac.kr/bbs/gifted/2364/659609/download.do"
+  },
+  {
+   "text": "우편 접수 시 11. 16.(월) 소인까지 인정함.",
+   "dates": [
+    "2026-11-16"
+   ],
+   "words": [
+    "접수"
+   ],
+   "src": "https://gifted1.kongju.ac.kr/bbs/gifted/2364/659609/download.do"
+  },
+  {
+   "text": "※ 면접 문항에 관한 문의는 받지 않습니다. | 다. 평가일시 : 2026년 12월 19일 예정(※ 세부일정 추후 공지)",
+   "dates": [
+    "2026-12-19"
+   ],
+   "words": [
+    "면접"
+   ],
+   "src": "https://gifted1.kongju.ac.kr/bbs/gifted/2364/659609/download.do"
+  },
+  {
+   "text": "가. 등록기간: 2026.12.31. ~ 2027.01.08",
+   "dates": [
+    "2026-12-31",
+    "2027-01-08"
+   ],
+   "words": [
+    "등록"
+   ],
+   "src": "https://gifted1.kongju.ac.kr/bbs/gifted/2364/659609/download.do"
+  },
+  {
+   "text": "1단계 합격자 발표 | 2026. 12. 04.(금) 18:00 ~",
+   "dates": [
+    "2026-12-04"
+   ],
+   "words": [
+    "발표"
+   ],
+   "src": "https://gifted1.kongju.ac.kr/bbs/gifted/2364/659610/download.do"
+  },
+  {
+   "text": "1단계 합격자 발표 | 12. 09.(수) 18:00",
+   "dates": [
+    "2026-12-09"
+   ],
+   "words": [
+    "발표"
+   ],
+   "src": "https://gifted1.kongju.ac.kr/bbs/gifted/2364/659610/download.do"
+  },
+  {
+   "text": "접수 완료. 사회통합대상자전형 1단계 합격자는 자동 접수됨) | 2026. 12. 19.(토)",
+   "dates": [
+    "2026-12-19"
+   ],
+   "words": [
+    "접수"
+   ],
+   "src": "https://gifted1.kongju.ac.kr/bbs/gifted/2364/659610/download.do"
+  },
+  {
+   "text": "2단계 면접 | 2026. 12. 31.(목) 18:00",
+   "dates": [
+    "2026-12-31"
+   ],
+   "words": [
+    "면접"
+   ],
+   "src": "https://gifted1.kongju.ac.kr/bbs/gifted/2364/659610/download.do"
+  },
+  {
+   "text": "최종 합격자 발표 | 2026. 12. 31.(목) 18:00 ~",
+   "dates": [
+    "2026-12-31"
+   ],
+   "words": [
+    "발표"
+   ],
+   "src": "https://gifted1.kongju.ac.kr/bbs/gifted/2364/659610/download.do"
+  },
+  {
+   "text": "최종 합격자 발표 | 2027. 01. 08.(금) 18:00",
+   "dates": [
+    "2027-01-08"
+   ],
+   "words": [
+    "발표"
+   ],
+   "src": "https://gifted1.kongju.ac.kr/bbs/gifted/2364/659610/download.do"
+  },
+  {
+   "text": "우편 접수 시 11. 16.(월) 소인까지 인정함.",
+   "dates": [
+    "2026-11-16"
+   ],
+   "words": [
+    "접수"
+   ],
+   "src": "https://gifted1.kongju.ac.kr/bbs/gifted/2364/659610/download.do"
+  },
+  {
+   "text": "※ 면접 문항에 관한 문의는 받지 않습니다. | 다. 평가일시 : 2026년 12월 19일 예정(※ 세부일정 추후 공지)",
+   "dates": [
+    "2026-12-19"
+   ],
+   "words": [
+    "면접"
+   ],
+   "src": "https://gifted1.kongju.ac.kr/bbs/gifted/2364/659610/download.do"
+  },
+  {
+   "text": "가. 등록기간: 2026.12.31. ~ 2027.01.08",
+   "dates": [
+    "2026-12-31",
+    "2027-01-08"
+   ],
+   "words": [
+    "등록"
+   ],
+   "src": "https://gifted1.kongju.ac.kr/bbs/gifted/2364/659610/download.do"
+  }
+ ],
+ "status": "dates",
  "route": 1
 }

@@ -2,7 +2,7 @@
  "id": "n66",
  "org": "순천대 영재원",
  "what": "앞으로 120일 안 일정 4단계",
- "checkedAt": "2026-12-04T08:17:19+09:00",
+ "checkedAt": "2026-12-04T10:26:55+09:00",
  "opened": [
   {
    "url": "https://www.scnu.ac.kr/secgy/na/ntt/selectNttInfo.do?nttSn=281320681&mi=4659&currPage=1",
@@ -17,11 +17,11 @@
    "status": "ok"
   },
   {
-   "url": "https://www.scnu.ac.kr/secgy/na/ntt/selectNttInfo.do?nttSn=281324974&mi=4659&currPage=1",
+   "url": "https://www.scnu.ac.kr/secgy/na/ntt/selectNttInfo.do?nttSn=281325719&mi=4659&currPage=1",
    "status": "ok"
   },
   {
-   "url": "https://www.scnu.ac.kr/secgy/na/ntt/selectNttInfo.do?nttSn=281324850&mi=4659&currPage=1",
+   "url": "https://www.scnu.ac.kr/secgy/na/ntt/selectNttInfo.do?nttSn=281324974&mi=4659&currPage=1",
    "status": "ok"
   }
  ],
@@ -31,12 +31,12 @@
    "url": "https://www.scnu.ac.kr/secgy/na/ntt/selectNttInfo.do?nttSn=281320681&mi=4659&currPage=1"
   },
   {
-   "title": "[공고] 2027학년도 국립순천대학교 과학영재키움 선교육전형 대상자 공고 (현재 과학영재키움 초5, 중등반 대상)",
-   "url": "https://www.scnu.ac.kr/secgy/na/ntt/selectNttInfo.do?nttSn=281324974&mi=4659&currPage=1"
+   "title": "[홍보] 2027 초등과학올림피아드(KPSO) 대회 모집 안내",
+   "url": "https://www.scnu.ac.kr/secgy/na/ntt/selectNttInfo.do?nttSn=281325719&mi=4659&currPage=1"
   },
   {
-   "title": "[선발] 2027학년도 국립순천대학교 과학영재교육원 신입생 추가 선발 공고(햔제 초6~중1) - 사사기초과정 정보 분야",
-   "url": "https://www.scnu.ac.kr/secgy/na/ntt/selectNttInfo.do?nttSn=281324850&mi=4659&currPage=1"
+   "title": "[공고] 2027학년도 국립순천대학교 과학영재키움 선교육전형 대상자 공고 (현재 과학영재키움 초5, 중등반 대상)",
+   "url": "https://www.scnu.ac.kr/secgy/na/ntt/selectNttInfo.do?nttSn=281324974&mi=4659&currPage=1"
   }
  ],
  "ged": [],
@@ -50,11 +50,11 @@
    "title": "공지사항 - 과학영재교육원"
   },
   {
-   "url": "https://www.scnu.ac.kr/secgy/na/ntt/selectNttInfo.do?nttSn=281324974&mi=4659&currPage=1",
+   "url": "https://www.scnu.ac.kr/secgy/na/ntt/selectNttInfo.do?nttSn=281325719&mi=4659&currPage=1",
    "title": "공지사항 - 과학영재교육원"
   },
   {
-   "url": "https://www.scnu.ac.kr/secgy/na/ntt/selectNttInfo.do?nttSn=281324850&mi=4659&currPage=1",
+   "url": "https://www.scnu.ac.kr/secgy/na/ntt/selectNttInfo.do?nttSn=281324974&mi=4659&currPage=1",
    "title": "공지사항 - 과학영재교육원"
   }
  ],
@@ -92,28 +92,28 @@
    "sha1": "e5ea38b9b32c"
   },
   {
+   "url": "https://www.scnu.ac.kr/common/nttFileDownload.do?fileKey=ce2dd35798686bca098240cfd8701463",
+   "name": "[붙임 1] 2027 초등과학올림피아드 대회공고.pdf",
+   "status": "ok",
+   "type": "pdf",
+   "bytes": 204870,
+   "sha1": "8e32d157628f"
+  },
+  {
+   "url": "https://www.scnu.ac.kr/common/nttFileDownload.do?fileKey=8ea5d590ab0c3343dd8d37fa2a0c68f8",
+   "name": "[붙임 2] 2027 초등과학올림피아드 포스터.pdf",
+   "status": "ok",
+   "type": "pdf",
+   "bytes": 1113666,
+   "sha1": "027ade3ec7bf"
+  },
+  {
    "url": "https://www.scnu.ac.kr/common/nttFileDownload.do?fileKey=1955a901435223dda515b5b3c90add42",
    "name": "입학지원서 서류.hwp",
    "status": "ok",
    "type": "hwp",
    "bytes": 98304,
    "sha1": "a78bf29d5f59"
-  },
-  {
-   "url": "https://www.scnu.ac.kr/common/nttFileDownload.do?fileKey=38aa7e5aaba60b4910d1ec0fb07440a6",
-   "name": "사사기초과정 선교육전형 서류.hwp",
-   "status": "ok",
-   "type": "hwp",
-   "bytes": 147456,
-   "sha1": "d06feeacae1c"
-  },
-  {
-   "url": "https://www.scnu.ac.kr/common/nttFileDownload.do?fileKey=ecf80825404c1b60c4ccdd8982611072",
-   "name": "2027학년도 국립순천대학교 과학영재교육원 신입생 추가 선발 모집공고 및 제출서류.hwp",
-   "status": "ok",
-   "type": "hwp",
-   "bytes": 229376,
-   "sha1": "a116b8dfe0ce"
   }
  ],
  "lines": [
@@ -324,6 +324,36 @@
    "src": "https://www.scnu.ac.kr/common/nttFileDownload.do?fileKey=b31ccbfe3fc7341a4fc04df74f45b228"
   },
   {
+   "text": "등록일 | 2026.12.04",
+   "dates": [
+    "2026-12-04"
+   ],
+   "words": [
+    "등록"
+   ],
+   "src": "https://www.scnu.ac.kr/secgy/na/ntt/selectNttInfo.do?nttSn=281325719&mi=4659&currPage=1"
+  },
+  {
+   "text": "성적·수상자 발표 | 2027. 2. 19.(금)",
+   "dates": [
+    "2027-02-19"
+   ],
+   "words": [
+    "발표"
+   ],
+   "src": "https://www.scnu.ac.kr/common/nttFileDownload.do?fileKey=ce2dd35798686bca098240cfd8701463"
+  },
+  {
+   "text": "개별 평가 보고서 제공 2027. 2. 26.(금)",
+   "dates": [
+    "2027-02-26"
+   ],
+   "words": [
+    "평가"
+   ],
+   "src": "https://www.scnu.ac.kr/common/nttFileDownload.do?fileKey=ce2dd35798686bca098240cfd8701463"
+  },
+  {
    "text": "등록일 | 2026.11.24",
    "dates": [
     "2026-11-24"
@@ -342,67 +372,6 @@
     "등록"
    ],
    "src": "https://www.scnu.ac.kr/secgy/na/ntt/selectNttInfo.do?nttSn=281324974&mi=4659&currPage=1"
-  },
-  {
-   "text": "등록일 | 2026.11.23",
-   "dates": [
-    "2026-11-23"
-   ],
-   "words": [
-    "등록"
-   ],
-   "src": "https://www.scnu.ac.kr/secgy/na/ntt/selectNttInfo.do?nttSn=281324850&mi=4659&currPage=1"
-  },
-  {
-   "text": "영재성 평가를 위한 관찰평가 | 2026. 12. 11(금)",
-   "dates": [
-    "2026-12-11"
-   ],
-   "words": [
-    "평가"
-   ],
-   "src": "https://www.scnu.ac.kr/common/nttFileDownload.do?fileKey=ecf80825404c1b60c4ccdd8982611072"
-  },
-  {
-   "text": "관찰평가 | 2026. 12. 19(토) ~ 20(일)",
-   "dates": [
-    "2026-12-19"
-   ],
-   "words": [
-    "평가"
-   ],
-   "src": "https://www.scnu.ac.kr/common/nttFileDownload.do?fileKey=ecf80825404c1b60c4ccdd8982611072"
-  },
-  {
-   "text": "최종합격자 발표 | 2027. 01. 06(수) 11:00",
-   "dates": [
-    "2027-01-06"
-   ],
-   "words": [
-    "발표"
-   ],
-   "src": "https://www.scnu.ac.kr/common/nttFileDownload.do?fileKey=ecf80825404c1b60c4ccdd8982611072"
-  },
-  {
-   "text": "최종합격자 등록 | 2027. 01. 06(수) ~ 01. 07(목)",
-   "dates": [
-    "2027-01-06",
-    "2027-01-07"
-   ],
-   "words": [
-    "등록"
-   ],
-   "src": "https://www.scnu.ac.kr/common/nttFileDownload.do?fileKey=ecf80825404c1b60c4ccdd8982611072"
-  },
-  {
-   "text": "관찰평가 | 2026. 12. 11(금)",
-   "dates": [
-    "2026-12-11"
-   ],
-   "words": [
-    "평가"
-   ],
-   "src": "https://www.scnu.ac.kr/common/nttFileDownload.do?fileKey=ecf80825404c1b60c4ccdd8982611072"
   }
  ],
  "status": "dates",

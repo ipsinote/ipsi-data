@@ -2,7 +2,7 @@
  "id": "n61",
  "org": "전남 교육청 영재교육원",
  "what": "2027 교육지원청 영재교육원 영재교육대상자 선발(목포·순천)",
- "checkedAt": "2026-12-04T08:02:19+09:00",
+ "checkedAt": "2026-12-04T10:14:59+09:00",
  "opened": [
   {
    "url": "https://mped.jne.go.kr/mped/main.do?sysId=mped",
@@ -17,7 +17,7 @@
   {
    "url": "https://ysed.jne.go.kr/",
    "status": "robots",
-   "why": "unreachable"
+   "why": "rules"
   },
   {
    "url": "https://kred.jne.go.kr/index.jne?menuCd=DOM_000000803003001000",
@@ -31,15 +31,33 @@
   },
   {
    "url": "https://sced.jge.go.kr/sced/main.do?sysId=sced",
+   "status": "ok"
+  },
+  {
+   "url": "https://sced.jge.go.kr/sced/na/ntt/selectNttInfo.do?mi=11520&nttSn=1801315238&bbsId=11520",
    "status": "robots",
-   "why": "unreachable"
+   "why": "rules"
+  },
+  {
+   "url": "https://sced.jge.go.kr/sced/na/ntt/selectNttInfo.do?mi=11520&nttSn=1801308710&bbsId=11520",
+   "status": "robots",
+   "why": "rules"
   }
  ],
- "notices": [],
+ "notices": [
+  {
+   "title": "공지사항 2027학년도 영재교육대상자 선발 전형 반입 금지 물품 및 부정행위 안내 등록일시 2026-12-03",
+   "url": "https://sced.jge.go.kr/sced/na/ntt/selectNttInfo.do?mi=11520&nttSn=1801315238&bbsId=11520"
+  },
+  {
+   "title": "공지사항 2027학년도 순천영재교육원 영재교육 대상자 선발 영재성검사 및 심층면접 안내 등록일시 2026-11-28",
+   "url": "https://sced.jge.go.kr/sced/na/ntt/selectNttInfo.do?mi=11520&nttSn=1801308710&bbsId=11520"
+  }
+ ],
  "ged": [],
  "titles": [],
  "files": [],
  "lines": [],
- "status": "robots",
+ "status": "found-no-dates",
  "route": 1
 }

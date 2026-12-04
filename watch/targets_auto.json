@@ -1,7 +1,7 @@
 {
  "note": "자동으로 만든 공식 공고 읽기 대상(tools/build_targets.py, ipsi-site). 페이지를 게시할 때마다 다시 만든다. 손으로 적은 watch/targets.json이 같은 id보다 우선.",
- "made": "2026-12-04",
- "ver": "v28.323",
+ "made": "2026-12-05",
+ "ver": "v28.330",
  "horizonDays": 120,
  "targets": [
   {
@@ -315,7 +315,7 @@
   {
    "id": "n14",
    "org": "인천대 영재원",
-   "what": "앞으로 120일 안 일정 4단계",
+   "what": "앞으로 120일 안 일정 3단계",
    "pages": [
     {
      "kind": "post",
@@ -331,10 +331,6 @@
     "발표"
    ],
    "expect": [
-    [
-     "2026-12-04",
-     "2026-12-04"
-    ],
     [
      "2026-12-12",
      "2026-12-12"
@@ -468,34 +464,6 @@
     [
      "2027-01-09",
      "2027-01-09"
-    ]
-   ],
-   "auto": true
-  },
-  {
-   "id": "n27",
-   "org": "한양대 ERICA 영재원",
-   "what": "앞으로 120일 안 일정 1단계",
-   "pages": [
-    {
-     "kind": "board",
-     "url": "https://www.ansan.go.kr/www/common/bbs/selectPageListBbs.do?bbs_code=B0214&sch_type=sj&sch_text=%EC%98%81%EC%9E%AC%EA%B5%90%EC%9C%A1%EC%9B%90"
-    },
-    {
-     "kind": "site",
-     "url": "https://www.ansan.go.kr/"
-    }
-   ],
-   "title": [
-    "2027"
-   ],
-   "near": [
-    "등록"
-   ],
-   "expect": [
-    [
-     "2026-12-04",
-     "2026-12-04"
     ]
    ],
    "auto": true
@@ -1061,7 +1029,7 @@
   {
    "id": "n44",
    "org": "공주대 영재원",
-   "what": "앞으로 120일 안 일정 5단계",
+   "what": "앞으로 120일 안 일정 4단계",
    "pages": [
     {
      "kind": "post",
@@ -1078,10 +1046,6 @@
     "접수"
    ],
    "expect": [
-    [
-     "2026-12-04",
-     "2026-12-04"
-    ],
     [
      "2026-12-04",
      "2026-12-09"
@@ -2764,24 +2728,26 @@
   {
    "id": "n99",
    "org": "영훈국제중",
-   "what": "앞으로 120일 안 일정 2단계",
+   "what": "앞으로 120일 안 일정 1단계",
    "pages": [
     {
      "kind": "post",
-     "url": "https://younghoon.ms.kr/younghoon_m/education-intro/admission-current-year.do"
+     "url": "https://www.younghoon.ms.kr/younghoon_m/education-intro/admission-current-year.do?mode=view&articleNo=64490&article.offset=0&articleLimit=10"
     }
    ],
    "title": [
     "2027"
    ],
    "near": [
-    "등록"
+    "원서",
+    "접수",
+    "지원",
+    "모집",
+    "선발",
+    "면접",
+    "발표"
    ],
    "expect": [
-    [
-     "2026-12-03",
-     "2026-12-04"
-    ],
     [
      "2026-12-15",
      "2026-12-15"

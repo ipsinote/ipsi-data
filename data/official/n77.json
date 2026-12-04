@@ -2,7 +2,7 @@
  "id": "n77",
  "org": "대구 고입",
  "what": "대구교육청 공지사항 글 '2027학년도 대구광역시 고등학교 입학전형 기본 계획(1차 수정) 공고'(2026-07-15 · 글 번호 2205908 — 2026-12-04 실행 1 창: 페이지 출처 글을 열어 제목·날짜 확인. 전에는 다른 게시판이라 못 찾음)",
- "checkedAt": "2026-12-04T20:44:52+09:00",
+ "checkedAt": "2026-12-04T22:04:22+09:00",
  "opened": [
   {
    "url": "https://www.dge.go.kr/main/na/ntt/selectNttInfo.do?mi=5053&bbsId=1045&nttSn=2205908",
@@ -21,25 +21,25 @@
    "title": "대구광역시교육청 > 알림마당 > 공지사항 상세"
   }
  ],
- "files": [],
- "lines": [
+ "files": [
   {
-   "text": "등록일 | 2026.07.15",
-   "dates": [
-    "2026-07-15"
-   ],
-   "words": [
-    "등록"
-   ],
-   "src": "https://www.dge.go.kr/main/na/ntt/selectNttInfo.do?mi=5053&bbsId=1045&nttSn=2205908"
+   "url": "https://www.dge.go.kr/images/dgedu/template/TA01/main/webmark.png",
+   "name": "본문 그림",
+   "status": "ok",
+   "reader": "ocr",
+   "type": "image",
+   "bytes": 45493,
+   "sha1": "8e57715584fc",
+   "lines": 0
   }
  ],
- "status": "dates",
+ "lines": [],
+ "status": "found-no-dates",
  "route": 1,
  "tried": [
   {
    "rank": 1,
-   "status": "dates"
+   "status": "found-no-dates"
   }
  ]
 }

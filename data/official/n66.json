@@ -2,7 +2,7 @@
  "id": "n66",
  "org": "순천대 영재원",
  "what": "앞으로 120일 안 일정 4단계",
- "checkedAt": "2026-12-04T20:54:06+09:00",
+ "checkedAt": "2026-12-04T22:14:03+09:00",
  "opened": [
   {
    "url": "https://www.scnu.ac.kr/secgy/na/ntt/selectNttInfo.do?nttSn=281320681&mi=4659&currPage=1",
@@ -114,20 +114,20 @@
    "type": "hwp",
    "bytes": 98304,
    "sha1": "a78bf29d5f59"
+  },
+  {
+   "url": "https://www.scnu.ac.kr/editor/x_free/upload/20261124/IMG_144732.png",
+   "name": "본문 그림",
+   "status": "ok",
+   "reader": "ocr",
+   "type": "image",
+   "bytes": 75561,
+   "sha1": "c25507d4c35b",
+   "lines": 0
   }
  ],
  "lines": [
   {
-   "text": "등록일 | 2026.09.15",
-   "dates": [
-    "2026-09-15"
-   ],
-   "words": [
-    "등록"
-   ],
-   "src": "https://www.scnu.ac.kr/secgy/na/ntt/selectNttInfo.do?nttSn=281320681&mi=4659&currPage=1"
-  },
-  {
    "text": "서류평가 | 2026. 11. 26(목) ~ 12. 03(목)",
    "dates": [
     "2026-11-26",
@@ -221,16 +221,6 @@
    "src": "https://www.scnu.ac.kr/common/nttFileDownload.do?fileKey=b31ccbfe3fc7341a4fc04df74f45b228"
   },
   {
-   "text": "등록일 | 2026.09.15",
-   "dates": [
-    "2026-09-15"
-   ],
-   "words": [
-    "등록"
-   ],
-   "src": "https://www.scnu.ac.kr/secgy/na/ntt/selectNttInfo.do?nttSn=281320681&mi=4659&currPage=1"
-  },
-  {
    "text": "서류평가 | 2026. 11. 26(목) ~ 12. 03(목)",
    "dates": [
     "2026-11-26",
@@ -322,16 +312,6 @@
     "평가"
    ],
    "src": "https://www.scnu.ac.kr/common/nttFileDownload.do?fileKey=b31ccbfe3fc7341a4fc04df74f45b228"
-  },
-  {
-   "text": "등록일 | 2026.12.04",
-   "dates": [
-    "2026-12-04"
-   ],
-   "words": [
-    "등록"
-   ],
-   "src": "https://www.scnu.ac.kr/secgy/na/ntt/selectNttInfo.do?nttSn=281325719&mi=4659&currPage=1"
   },
   {
    "text": "성적·수상자 발표 | 2027. 2. 19.(금)",
@@ -352,26 +332,6 @@
     "평가"
    ],
    "src": "https://www.scnu.ac.kr/common/nttFileDownload.do?fileKey=ce2dd35798686bca098240cfd8701463"
-  },
-  {
-   "text": "등록일 | 2026.11.24",
-   "dates": [
-    "2026-11-24"
-   ],
-   "words": [
-    "등록"
-   ],
-   "src": "https://www.scnu.ac.kr/secgy/na/ntt/selectNttInfo.do?nttSn=281324974&mi=4659&currPage=1"
-  },
-  {
-   "text": "등록일 | 아래 첨부파일을 확인하시고 입학지원서 서류를 11월 25일(수) 17:00 까지",
-   "dates": [
-    "2026-11-25"
-   ],
-   "words": [
-    "등록"
-   ],
-   "src": "https://www.scnu.ac.kr/secgy/na/ntt/selectNttInfo.do?nttSn=281324974&mi=4659&currPage=1"
   }
  ],
  "status": "dates",

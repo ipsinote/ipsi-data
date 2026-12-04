@@ -2,7 +2,7 @@
  "id": "n98",
  "org": "경상국립대 영재원",
  "what": "앞으로 120일 안 일정 3단계",
- "checkedAt": "2026-12-04T20:55:34+09:00",
+ "checkedAt": "2026-12-04T22:15:39+09:00",
  "opened": [
   {
    "url": "https://www.gnu.ac.kr/gifted/na/ntt/selectNttInfo.do?nttSn=8560962&mi=7217",
@@ -29,18 +29,7 @@
    "status": "robots"
   }
  ],
- "lines": [
-  {
-   "text": "등록일 | 2026.09.16",
-   "dates": [
-    "2026-09-16"
-   ],
-   "words": [
-    "등록"
-   ],
-   "src": "https://www.gnu.ac.kr/gifted/na/ntt/selectNttInfo.do?nttSn=8560962&mi=7217"
-  }
- ],
- "status": "dates",
+ "lines": [],
+ "status": "found-no-dates",
  "route": 1
 }

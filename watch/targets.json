@@ -272,24 +272,46 @@
   {
    "id": "n44",
    "org": "공주대 영재원",
-   "what": "일정 단계 날짜",
+   "what": "일정 단계 날짜 — 2027 모집 공고 글(새 누리집 gifted1 · 옛 gifted 누리집은 연결 실패, 12/04 낮 작업)",
    "pages": [
     {
-     "kind": "board",
-     "url": "https://gifted.kongju.ac.kr/main/board/list.php?q=90f73afc767f94d4f754be1801c8fba0f923df45463f527de14cabc7d5011189"
+     "kind": "post",
+     "url": "https://gifted1.kongju.ac.kr/gifted/18650/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGZ2lmdGVkJTJGMjM2NCUyRjQzMzc1OSUyRmFydGNsVmlldy5kbyUzRg%3D%3D"
     }
    ],
    "title": [
     "2027"
    ],
    "near": [
+    "검사",
+    "등록",
+    "면접",
+    "발표",
+    "선발",
     "원서",
     "접수",
-    "지원",
-    "선발",
+    "지원"
+   ]
+  },
+  {
+   "id": "n52",
+   "org": "전남대 영재원",
+   "what": "2027 초등·중등심화 일반전형 모집 요강 — 과학영재교육원 선발사이트(누리집 csge.jnu.ac.kr은 robots 막힘, 12/04 낮 작업)",
+   "pages": [
+    {
+     "kind": "post",
+     "url": "https://jnucsge.gidea.co.kr/main/ipsi/handbook.action?q=b0816eeda5709825d348003ddbfa83348d23b503d5159472250816bcee464e97"
+    }
+   ],
+   "title": [
+    "2027"
+   ],
+   "near": [
     "발표",
+    "전형료",
     "면접",
-    "검사"
+    "등록",
+    "합격"
    ]
   },
   {

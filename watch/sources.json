@@ -1,8 +1,8 @@
 {
-"note": "페이지(공개판 v28.330)가 근거로 쓰는 주소 목록. ipsi-site tools/build_sources.py가 만든다. 주소·이름만 있고 원문 내용은 없다.",
-"generated": "2026-12-05",
-"ver": "v28.330",
-"count": 559,
+"note": "페이지(공개판 v28.340)가 근거로 쓰는 주소 목록. ipsi-site tools/build_sources.py가 만든다. 주소·이름만 있고 원문 내용은 없다.",
+"generated": "2026-12-06",
+"ver": "v28.340",
+"count": 560,
 "sources": [
 {
 "id": "1084a42981",
@@ -1160,13 +1160,13 @@
 "id": "a819065bef",
 "url": "https://home.pen.go.kr/nambu/na/ntt/selectNttList.do?mi=13804&bbsId=3852",
 "host": "home.pen.go.kr",
-"name": "중학교 배정 공지사항(2027학년도 중학교 입학 배정 시행계획 게시), 부산광역시남부교육지원청",
+"name": "2027학년도 중학교 입학 배정 시행계획(2·15쪽 — 중학교 배정 공지사항 12번 글), 부산광역시남부교육지원청",
 "kind": "공식",
 "cat": "교육청",
 "used": [
 "q-sch-assign"
 ],
-"dated": "2026-10-15",
+"dated": "2026-12-05",
 "cycle": "w"
 },
 {
@@ -2355,16 +2355,29 @@
 "cycle": "w"
 },
 {
-"id": "126f9ba5e6",
-"url": "https://suningukje-m.gne.go.kr/suningukje-m/main.do",
+"id": "c0d9918054",
+"url": "https://suningukje-m.gne.go.kr/suningukje-m/cm/cntnts/cntntsView.do?mi=256570&cntntsId=6969",
 "host": "suningukje-m.gne.go.kr",
-"name": "2027학년도 선인국제중학교 신입생 입학전형 안내(학교 누리집) — 4·5쪽 모집 요강 안내",
+"name": "2027학년도 선인국제중학교 신입생 입학전형요강(학교 누리집 입학요강 화면) — 4·5쪽 모집 요강 안내",
 "kind": "공식",
 "cat": "교육청",
 "used": [
 "n103"
 ],
-"dated": "2026-11-07",
+"dated": "2026-12-05",
+"cycle": "w"
+},
+{
+"id": "126f9ba5e6",
+"url": "https://suningukje-m.gne.go.kr/suningukje-m/main.do",
+"host": "suningukje-m.gne.go.kr",
+"name": "선인국제중 누리집",
+"kind": "공식",
+"cat": "교육청",
+"used": [
+"n103"
+],
+"dated": "",
 "cycle": "w"
 },
 {
@@ -2982,7 +2995,7 @@
 "id": "7a67237342",
 "url": "https://mokpo.gidea.co.kr/main/ipsi/handbook.action?q=621b01bcf3940130b6413933d318f597ef9af6c13daf7925667e55342b2c0148",
 "host": "mokpo.gidea.co.kr",
-"name": "국립목포대 과학영재교육원 2027학년도 모집요강(특별전형, 2026-09-28 공고)",
+"name": "국립목포대 과학영재교육원 2027학년도 모집요강(일반전형, 2026-10-01 공고)",
 "kind": "공식",
 "cat": "기타",
 "used": [
@@ -6683,7 +6696,9 @@
 "kind": "공식",
 "cat": "입시 공식 기관",
 "used": [
+"kcue27gun",
 "kcue27rev",
+"q-gana",
 "q-reform",
 "q-susi-reg",
 "q-univ-2029-basics",
@@ -6800,7 +6815,6 @@
 "kcue28base",
 "q-g2-winter",
 "q-g3-after",
-"q-gana",
 "q-mock",
 "q-susi-reg",
 "q-univ-2029-basics",

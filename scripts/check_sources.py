@@ -148,6 +148,39 @@ def resolves(h):
 ALERT_RE = re.compile(r'alert\(\s*[\'"]([^\'"]{1,160})[\'"]\s*\)\s*;?\s*(?:(?:window\.|self\.|top\.|parent\.|document\.)?(?:history\.|location\b|close\())?')
 
 
+SCRIPT_RE = re.compile(r'<script\b[^>]*>(.*?)</script>', re.I | re.S)
+
+
+def _top_level_spans(data):
+    """<script> 안에서 중괄호 깊이 0(함수·블록 밖)인 구간들 [(시작, 끝)] — 따옴표 안 중괄호는 세지 않음."""
+    spans = []
+    for sm in SCRIPT_RE.finditer(data):
+        body, off = sm.group(1), sm.start(1)
+        depth, q, esc, start = 0, None, False, 0
+        for i, ch in enumerate(body):
+            if q:
+                if esc:
+                    esc = False
+                elif ch == '\\':
+                    esc = True
+                elif ch == q:
+                    q = None
+                continue
+            if ch in '\'"`':
+                q = ch
+            elif ch == '{':
+                if depth == 0:
+                    spans.append((off + start, off + i))
+                depth += 1
+            elif ch == '}':
+                depth = max(0, depth - 1)
+                if depth == 0:
+                    start = i + 1
+        if depth == 0:
+            spans.append((off + start, off + len(body)))
+    return spans
+
+
 def soft404_phrase(data, rules):
     """200으로 왔지만 안내 화면인지 — 찾은 글귀(없으면 ''). 제목에 있거나, 본문이 짧은데(maxTextLen 안) 본문 글에 있거나,
     알림창 글은 ① 알림 바로 뒤에 되돌아가기·다른 쪽으로 보내기(history.·location·close)가 있거나 ② 본문이 거의 빈 화면(alertMaxTextLen 안)일 때만.
@@ -159,9 +192,13 @@ def soft404_phrase(data, rules):
     soup = BeautifulSoup(data, 'lxml')
     title = (soup.title.get_text(' ', strip=True) if soup.title else '').lower()
     alerts, redir = [], []
+    top = _top_level_spans(data)
     for m in ALERT_RE.finditer(data):
         alerts.append(m.group(1).lower())
-        if m.group(0).rstrip().endswith(('history.', 'location', 'close(')):
+        # (2026-12-05 — 대표 '빨강 6줄 개선안 C') 되돌아가기가 붙은 알림도 <script> 맨 바깥(함수·블록 밖)에 있을 때만 — 글 화면이
+        #  수정·삭제 단추 함수 안에 넣어 둔 alert('권한이 없습니다.'); history.back();을 안내 화면으로 읽어 멀쩡한 글 14곳을 '끊김'으로 셈
+        #  (11/22·11/30 · 순천대 영재원 글을 12/05 대화 창이 열어 보니 2027 합격자 공고 그대로). 빈 화면 규칙(bare)은 그대로.
+        if m.group(0).rstrip().endswith(('history.', 'location', 'close(')) and any(a <= m.start() < b for a, b in top):
             redir.append(m.group(1).lower())
     alerts, redir = ' | '.join(alerts), ' | '.join(redir)
     for t in soup(['script', 'style', 'noscript', 'iframe', 'header', 'footer', 'nav', 'aside', 'form']):

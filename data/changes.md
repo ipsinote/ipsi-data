@@ -2,6 +2,186 @@
 
 나이스 학교기본정보를 매일 받아 지난번과 비교한 결과입니다. 최신이 위에 있습니다.
 
+## 2026-12-07
+
+- 새로 생김: 경기 평택시 고덕함박중학교 (중학교)
+- 새로 생김: 경기 성남시 금토초등학교 (초등학교)
+- 새로 생김: 경기 남양주시 다산한강고등학교 (고등학교)
+- 새로 생김: 경기 양주시 도둔고등학교 (고등학교)
+- 새로 생김: 경기 양주시 도둔중학교 (중학교)
+- 새로 생김: 경기 오산시 바른고등학교 (고등학교)
+- 새로 생김: 경기 안성시 승두중학교 (중학교)
+- 새로 생김: 경기 안성시 승두초등학교 (초등학교)
+- 새로 생김: 경기 시흥시 시흥빛가람초등학교 (초등학교)
+- 새로 생김: 경기 오산시 신백고등학교 (고등학교)
+- 새로 생김: 경기 용인시 용인반도체고등학교 (고등학교)
+- 새로 생김: 경기 파주시 운정중앙고등학교 (고등학교)
+- 새로 생김: 경기 광주시 청아고등학교 (고등학교)
+- 새로 생김: 경기 화성시 화남중학교 (중학교)
+- 새로 생김: 경기 화성시 화담초등학교 (초등학교)
+- 새로 생김: 경기 평택시 화양고등학교 (고등학교)
+- 새로 생김: 경기 의정부시 훈민고등학교 (고등학교)
+- 새로 생김: 충북 청주시 (가칭)내곡4초등학교 (초등학교)
+- 새로 생김: 경남 양산시 삼산중학교 (중학교)
+- 새로 생김: 경남 거제시 장평고등학교 (고등학교)
+- 새로 생김: 경남 창원시 진해나래울학교 (특수학교)
+- 새로 생김: 경남 창원시 진해신항고등학교 (고등학교)
+- 목록에서 빠짐: 경기 성남시 금토초등학교 (초등학교)
+- 목록에서 빠짐: 경기 시흥시 시흥빛가람초등학교 (초등학교)
+- 목록에서 빠짐: 경기 안성시 승두초등학교 (초등학교)
+- 목록에서 빠짐: 경기 안성시 승두중학교 (중학교)
+- 목록에서 빠짐: 경기 양주시 양주2고(개교예정) (고등학교)
+- 목록에서 빠짐: 경기 양주시 회천4중(개교예정) (중학교)
+- 목록에서 빠짐: 경기 의정부시 훈민고등학교 (고등학교)
+- 목록에서 빠짐: 경기 화성시 화담초등학교 (초등학교)
+- 목록에서 빠짐: 경남 거제시 장평고등학교 (고등학교)
+- 목록에서 빠짐: 경남 양산시 삼산중학교 (중학교)
+- 목록에서 빠짐: 경남 창원시 진해신항고등학교 (고등학교)
+- 목록에서 빠짐: 경남 창원시 진해나래울학교 (특수학교)
+- 바뀜: 전남광주 각화중학교 — home: http://gakhwa.gen.ms.kr → http://ngakhwa.jge.ms.kr
+- 바뀜: 전남광주 각화초등학교 — home: http://gakhwa.gen.es.kr → https://ngakhwa.jge.es.kr
+- 바뀜: 전남광주 고려고등학교 — home: http://korea.gen.hs.kr/ → http://nkorea.jge.hs.kr/
+- 바뀜: 전남광주 고실중학교 — home: http://gosil.gen.ms.kr → https://ngosil.jge.ms.kr
+- 바뀜: 전남광주 고실초등학교 — home: http://gosil.gen.es.kr → https://ngosil.jge.es.kr/gosil_es/main.do
+- 바뀜: 전남광주 광덕고등학교 — home: http://gwangdeok.jge.hs.kr → http://ngwangdeok.jge.hs.kr
+- 바뀜: 전남광주 광덕중학교 — home: http://gwangdeok.gen.ms.kr → http://ngwangdeok.gen.ms.kr
+- 바뀜: 전남광주 광림초등학교 — home: http://gwangrim.gen.es.kr → http://https;//ngwangrim.jge.es.kr
+- 바뀜: 전남광주 광주교육대학교광주부설초등학교 — home: http://busok.gnue.ac.kr/ → https://ngbuseol.jge.es.kr/
+- 바뀜: 전남광주 광주극락초등학교 — home: http://kukrak.gen.es.kr/ → https://nkukrak.jge.es.kr
+- 바뀜: 전남광주 광주남초등학교 — home: http://k-nam.gen.es.kr/ → https://nk-nam.jge.es.kr/
+- 바뀜: 전남광주 광주대동고등학교 — home: http://k-dd.gen.hs.kr → http://nk-dd.jge.hs.kr
+- 바뀜: 전남광주 광주대성초등학교 — home: http://k-daesung.gen.es.kr → http://k-daesung.jge.es.kr
+- 바뀜: 전남광주 광주동명중학교 — home: http://kdm.gen.ms.kr → http://kdm.jge.ms.kr
+- 바뀜: 전남광주 광주동성고등학교 — home: http://Gwangjudongsung.gen.hs.kr → https://ngwangjudongsung.jge.hs.kr
+- 바뀜: 전남광주 광주동성여자중학교 — home: http://dongsunggirls.gen.ms.kr/ → https://ndongsunggirls.jge.ms.kr/
+- 바뀜: 전남광주 광주동신여자중학교 — home: http://kdsg.gen.ms.kr → https://nkdsg.jge.ms.kr
+- 바뀜: 전남광주 광주동신중학교 — home: http://k-dongshin.gen.ms.kr/ → https://nk-dongshin.jge.ms.kr/
+- 바뀜: 전남광주 광주동운초등학교 — home: http://dongun.gen.es.kr → https://ndongun.jge.es.kr
+- 바뀜: 전남광주 광주동초등학교 — home: http://dong.jge.es.kr → https://ndong.jge.es.kr
+- 바뀜: 전남광주 광주동초등학교충효분교장 — home: http://dong.jge.es.kr → https://ndong.jge.es.kr
+- 바뀜: 전남광주 광주무진중학교 — home: http://mujin.gen.ms.kr/ → http://nmujin.jge.ms.kr/
+- 바뀜: 전남광주 광주백운초등학교 — home: https://baekun.gen.es.kr:451 → https://nbaekun.jge.es.kr/
+- 바뀜: 전남광주 광주산수초등학교 — home: http://sansu.gen.es.kr → https://nsansu.jge.es.kr/
+- 바뀜: 전남광주 광주상무초등학교 — home: http://sangmoo.gen.es.kr → http://nsangmoo.gen.es.kr
+- 바뀜: 전남광주 광주서광중학교 — home: http://seogwang.gen.ms.kr → http://seogwang.jge.ms.kr
+- 바뀜: 전남광주 광주석산고등학교 — home: http://seoksan.gen.hs.kr → http://nseoksan.jge.hs.kr
+- 바뀜: 전남광주 광주선우학교 — home: http://seonu.gen.sc.kr → https://nseonu.jge.sc.kr
+- 바뀜: 전남광주 광주송원중학교 — home: http://swon.gen.ms.kr → https://nswon.jge.ms.kr
+- 바뀜: 전남광주 광주송원초등학교 — home: http://k-songwon.jge.es.kr → https://nk-songwon.jge.es.kr/
+- 바뀜: 전남광주 광주수피아여자고등학교 — home: http://speer.jge.hs.kr → https://nspeer.jge.hs.kr
+- 바뀜: 전남광주 광주수피아여자중학교 — home: http://speer.gen.ms.kr/ → http://nspeer.jge.ms.kr/
+- 바뀜: 전남광주 광주숭일고등학교 — home: http://soongil.gen.hs.kr/ → http://nsoongil.jge.hs.kr/
+- 바뀜: 전남광주 광주양산초등학교 — home: http://k-yangsan.gen.es.kr → https://nk-yangsan.jge.es.kr
+- 바뀜: 전남광주 광주예술고등학교 — home: http://kj-art.gen.hs.kr → https://nkj-art.jge.hs.kr
+- 바뀜: 전남광주 광주용산초등학교 — home: http://k-yongsan.gen.es.kr → https://nk-yongsan.jge.es.kr/k-yongsan_es/main.do
+- 바뀜: 전남광주 광주운암초등학교 — home: http://k-unam.gen.es.kr → https://nk-unam.jge.es.kr
+- 바뀜: 전남광주 광주월산초등학교 — home: http://woulsan.gen.es.kr → https://nwoulsan.jge.es.kr/woulsan_es/main.do?
+- 바뀜: 전남광주 광주자연과학고등학교 — home: http://kns.gen.hs.kr → https://nkns.jge.hs.kr
+- 바뀜: 전남광주 광주장원초등학교 — home: http://k-jangwon.gen.es.kr → https://nk-jangwon.jge.es.kr/
+- 바뀜: 전남광주 광주제석초등학교 — home: http://jeseok.gen.es.kr → https://njeseok.jge.es.kr
+- 바뀜: 전남광주 광주제일고등학교 — home: http://ilgo.gen.hs.kr → http://nilgo.gen.hs.kr
+- 바뀜: 전남광주 광주중앙초등학교 — home: http://k-jungang.gen.es.kr → http://nk-jungang.gen.es.kr
+- 바뀜: 전남광주 광주중학교 — home: http://kwangju.gen.ms.kr → https://nkwangju.jge.ms.kr
+- 바뀜: 전남광주 광주중흥초등학교 — home: http://kjh.gen.es.kr → https://nkjh.jge.es.kr
+- 바뀜: 전남광주 광주지산초등학교 — home: https://k-jisan.gen.es.kr:451/ → http://nk-jisan.jge.es.kr
+- 바뀜: 전남광주 광주체육고등학교 — home: http://gwangju-p.gen.hs.kr/ → https://ngwangju-p.jge.hs.kr
+- 바뀜: 전남광주 광주풍향초등학교 — home: http://punghyang.jge.es.kr → https://npunghyang.jge.es.kr
+- 바뀜: 전남광주 광주학강초등학교 — home: http://hakkang.gen.es.kr → https://nhakkang.jge.es.kr/hakkang_es/main.do
+- 바뀜: 전남광주 광주학운초등학교 — home: http://hakwoon.gen.es.kr/ → https://nhakwoon.jge.es.kr/
+- 바뀜: 전남광주 광주효광중학교 — home: http://hyogwang.gen.ms.kr/ → https://nhyogwang.jge.ms.kr
+- 바뀜: 전남광주 광주효덕초등학교 — home: http://kjhd.gen.es.kr → https://nkjhd.jge.es.kr/
+- 바뀜: 전남광주 금구초등학교 — home: http://k-kumgu.gen.es.kr → http://nk-kumgu.jge.es.kr
+- 바뀜: 전남광주 대성여자고등학교 — home: http://daesung.gen.hs.kr → http://daesung.jge.hs.kr
+- 바뀜: 전남광주 대성여자중학교 — home: https://kds.gen.ms.kr:452 → https://nkds.jge.ms.kr/
+- 바뀜: 전남광주 대자초등학교 — home: http://daeja.gen.es.kr/ → https://ndaeja.jge.es.kr/
+- 바뀜: 전남광주 대촌중학교 — home: http://daechon.gen.ms.kr → http://ndaechon.gen.ms.kr
+- 바뀜: 전남광주 동아여자고등학교 — home: http://donga.gen.hs.kr → https://ndonga.jge.hs.kr
+- 바뀜: 전남광주 명진고등학교 — home: http://gmj.gen.hs.kr → http://ngmj.jge.hs.kr
+- 바뀜: 전남광주 무등초등학교 — home: http://mudeung.gen.es.kr → http://nmudeung.jge.es.kr
+- 바뀜: 전남광주 무학초등학교 — home: http://moohak.gen.es.kr/ → http://nmoohak.jge.es.kr
+- 바뀜: 전남광주 문산중학교 — home: http://kms.gen.ms.kr → https://nkms.jge.ms.kr
+- 바뀜: 전남광주 문산초등학교 — home: http://munsan.jge.es.kr/ → https://nmunsan.jge.es.kr/
+- 바뀜: 전남광주 문성고등학교 — home: http://munseong.gen.hs.kr → http://nmunseong.jge.hs.kr
+- 바뀜: 전남광주 문정여자고등학교 — home: http://munjeong.gen.hs.kr → https://nmunjeong.jge.hs.kr/
+- 바뀜: 전남광주 문정초등학교 — home: http://munjung.gen.es.kr/ → https://nmunjung.jge.es.kr/
+- 바뀜: 전남광주 문흥초등학교 — home: http://munhung.gen.es.kr → https://nmunhung.jge.es.kr
+- 바뀜: 전남광주 본량초등학교 — home: http://ponryang.gen.es.kr/ → http://nponryang.gen.es.kr/
+- 바뀜: 전남광주 봉산초등학교 — home: https://bs.jge.es.kr/ → https://nbs.jge.es.kr/
+- 바뀜: 전남광주 봉선초등학교 — home: https://bongsun.jge.es.kr → https://nbongsun.jge.es.kr
+- 바뀜: 전남광주 빛고을고등학교 — home: http://bitgoeul.gen.hs.kr → http://nbitgoeul.jge.hs.kr
+- 바뀜: 전남광주 빛고을온학교 — home: http://onschool.gen.hs.kr/ → http://onschool.jge.hs.kr/
+- 바뀜: 전남광주 빛여울초등학교 — home: http://bityeoul.gen.es.kr → https://nbityeoul.jge.es.kr
+- 바뀜: 전남광주 산정중학교 — home: http://sanjeong.gen.ms.kr → https://nsanjeong.jge.ms.kr
+- 바뀜: 전남광주 살레시오고등학교 — home: http://salesio.gen.hs.kr/ → https://nsalesio.jge.hs.kr
+- 바뀜: 전남광주 살레시오여자고등학교 — home: http://salesio-g.gen.hs.kr/main/ → https://nsalesio-g.jge.hs.kr/
+- 바뀜: 전남광주 살레시오여자중학교 — home: http://salesio-g.gen.ms.kr/ → https://nsalesio-g.jge.ms.kr
+- 바뀜: 전남광주 살레시오중학교 — home: http://salesio.gen.ms.kr → http://nsalesio.jge.ms.kr
+- 바뀜: 전남광주 상일여자고등학교 — home: http://sangil.gen.hs.kr → http://nsangil.jge.hs.kr
+- 바뀜: 전남광주 상일중학교 — home: https://sangil.jge.ms.kr → https://nsangil.jge.ms.kr
+- 바뀜: 전남광주 서일초등학교 — home: http://seoil.gen.es.kr/ → https://nseoil.jge.es.kr
+- 바뀜: 전남광주 선운중학교 — home: http://seonun.gen.ms.kr → http://nseonun.jge.ms.kr
+- 바뀜: 전남광주 설월여자고등학교 — home: https://seolwol.gen.hs.kr:453 → https://nseolwol.jge.hs.kr/
+- 바뀜: 전남광주 성덕고등학교 — home: http://seongdeok.gen.hs.kr → http://nseongdeok.gen.hs.kr
+- 바뀜: 전남광주 송광중학교 — home: http://songgwang.gen.ms.kr → http://nsonggwang.jge.ms.kr
+- 바뀜: 전남광주 송우초등학교 — home: http://songwoo.gen.es.kr → http://nsongwoo.jge.es.kr
+- 바뀜: 전남광주 송정중학교 — home: http://songjung.gen.ms.kr → https://nsongjung.jge.ms.kr
+- 바뀜: 전남광주 수문초등학교 — home: http://sm79.gen.es.kr → https://nsm79.jge.es.kr
+- 바뀜: 전남광주 수완고등학교 — home: http://suwan.gen.hs.kr → http://nsuwan.jge.hs.kr
+- 바뀜: 전남광주 수완초등학교 — home: http://suwan.gen.es.kr/ → https://nsuwan.jge.es.kr
+- 바뀜: 전남광주 수완하나중학교 — home: http://suwanhana.jge.ms.kr → http://nsuwanhana.jge.ms.kr
+- 바뀜: 전남광주 숭덕고등학교 — home: https://sdok.gen.hs.kr → https://nsdok.jge.hs.kr/
+- 바뀜: 전남광주 숭의중학교 — home: http://sungui.gen.ms.kr → https://nsungui.jge.ms.kr/
+- 바뀜: 전남광주 신암초등학교 — home: http://sinarm.gen.es.kr → http://nsinarm.gen.es.kr
+- 바뀜: 전남광주 신용초등학교 — home: http://hi-sinyong.gen.es.kr → http://nhi-sinyong.gen.es.kr
+- 바뀜: 전남광주 신창중학교 — home: http://shin-chang.gen.ms.kr → https://nshin-chang.jge.ms.kr
+- 바뀜: 전남광주 어등초등학교 — home: http://odung.gen.es.kr → http://nodung.jge.es.kr
+- 바뀜: 전남광주 오정초등학교 — home: http://k-ojeong.gen.es.kr/ → https://nk-ojeong.jge.es.kr/k-ojeong_es/main.do
+- 바뀜: 전남광주 오치초등학교 — home: http://ochi.gen.es.kr → https://nochi.jge.es.kr/ochi_es/main.do
+- 바뀜: 전남광주 우산중학교 — home: http://woosan.gen.ms.kr/ → https://nwoosan.jge.ms.kr
+- 바뀜: 전남광주 운남중학교 — home: http://unnam.gen.ms.kr/ → https://nunnam.jge.ms.kr/
+- 바뀜: 전남광주 운남초등학교 — home: http://wunnam.jge.es.kr → http://nwunnam.jge.es.kr
+- 바뀜: 전남광주 운리중학교 — home: http://unri.gen.ms.kr → http://nunri.jge.ms.kr
+- 바뀜: 전남광주 운암중학교 — home: http://unam.gen.ms.kr/ → https://nunam.jge.ms.kr/
+- 바뀜: 전남광주 운천초등학교 — home: http://woonchun.gen.es.kr → https://nwoonchun.jge.es.kr/
+- 바뀜: 전남광주 월계초등학교 — home: http://wolgye.gen.es.kr/ → https://nwolgye.jge.es.kr/
+- 바뀜: 전남광주 월봉중학교 — home: http://wolbong.gen.ms.kr → https://nwolbong.jge.ms.kr
+- 바뀜: 전남광주 월봉초등학교 — home: http://k-wolbong.gen.es.kr → https://nk-wolbong.jge.es.kr/
+- 바뀜: 전남광주 유덕중학교 — home: http://yudeok.jge.ms.kr → http://nyudeok.jge.ms.kr
+- 바뀜: 전남광주 유촌초등학교 — home: http://yuchon.gen.es.kr → https://nyuchon.jge.es.kr/yuchon_es/main.do
+- 바뀜: 전남광주 은혜학교 — home: http://eunhae.gen.sc.kr/ → https://neunhae.jge.sc.kr/
+- 바뀜: 전남광주 일신중학교 — home: http://gjilshin.gen.ms.kr → https://ngjilshin.jge.ms.kr
+- 바뀜: 전남광주 임곡중학교 — home: https://imgok.gen.ms.kr:452/2016/ → https://nimgok.jge.ms.kr
+- 바뀜: 전남광주 장덕고등학교 — home: http://jangdeok.gen.hs.kr → http://njangdeok.jge.hs.kr
+- 바뀜: 전남광주 전남공업고등학교 — home: http://kiram.gen.hs.kr → https://nkiram.jge.hs.kr/
+- 바뀜: 전남광주 전남대학교사범대학부설고등학교 — home: http://bugo.gen.hs.kr → http://nbugo.jge.hs.kr
+- 바뀜: 전남광주 전남대학교사범대학부설중학교 — home: http://chonnam-am.gen.ms.kr → https://nchonnam-am.jge.ms.kr
+- 바뀜: 전남광주 전남여자고등학교 — home: http://chonnam-g.gen.hs.kr → https://nchonnam-g.jge.hs.kr/
+- 바뀜: 전남광주 전남여자상업고등학교 — home: https://cgch.jge.hs.kr → https://ncgch.jge.hs.kr
+- 바뀜: 전남광주 정암초등학교 — home: http://jungam.gen.es.kr → https://www.njungam.jge.es.kr
+- 바뀜: 전남광주 조선대학교여자고등학교 — home: http://chosun-g.gen.hs.kr/ → http://nchosun-g.gen.hs.kr/
+- 바뀜: 전남광주 주월초등학교 — home: https://juwol.jge.es.kr/ → https://njuwol.jge.es.kr/
+- 바뀜: 전남광주 지한초등학교 — home: https://jihan.gen.es.kr:451/ → https://njihan.jge.es.kr/
+- 바뀜: 전남광주 진월초등학교 — home: http://jinwoul.gen.es.kr → https://njinwoul.jge.es.kr
+- 바뀜: 전남광주 진제초등학교 — home: http://jinje.jge.es.kr → http://njinje.jge.es.kr
+- 바뀜: 전남광주 천곡중학교 — home: http://chgok.gen.ms.kr/ → https://nchgok.jge.ms.kr/
+- 바뀜: 전남광주 첨단고등학교 — home: http://cheomdan.gen.hs.kr → http://ncheomdan.jge.hs.kr
+- 바뀜: 전남광주 첨단초등학교 — home: http://cheomdan.gen.es.kr → https://ncheomdan.jge.es.kr
+- 바뀜: 전남광주 풍암중학교 — home: http://pungam.gen.ms.kr → http://npungam.jge.ms.kr
+- 바뀜: 전남광주 하남중학교 — home: http://k-hanam.gen.ms.kr/ → https://nk-hanam.jge.ms.kr/
+- 바뀜: 전남광주 한울초등학교 — home: http://hanul.gen.es.kr → http://nhanul.gen.es.kr
+- 바뀜: 전남광주 호남삼육고등학교 — home: http://samyook.gen.hs.kr → https://nsamyook.jge.hs.kr/
+- 바뀜: 전남광주 호남삼육중학교 — home: http://samyook.gen.ms.kr → https://nsamyook.jge.ms.kr
+- 바뀜: 전남광주 화개초등학교 — home: http://hwakai.gen.es.kr/ → https://nhwakai.jge.es.kr
+- 바뀜: 전남광주 화정남초등학교 — home: http://hwajungnam.gen.es.kr → http://nhwajungnam.jge.es.kr
+- 바뀜: 울산 동부초등학교 — home: http://usdongbu.es.kr/ → https://school.use.go.kr/usdongbu-e
+- 바뀜: 경기 의왕부곡중학교 — home: https://uiwangbugokjung.goegu.kr/index.do → https://uiwangbugokjung.goegu.kr/uiwangbugokjung/main.do
+- 바뀜: 경기 이천매곡초등학교 — home: http://icmg.es.kr → https://icmg.goeic.kr/icmg/main.do
+- 바뀜: 충북 쌍봉초등학교 — home: http://www.ssang-bong.es.kr → https://school.cbe.go.kr/ssangbong-e
+- 바뀜: 충남 아산윤슬초등학교 — address: 충청남도 아산시 탕정면 선문로254번길 98 → 충청남도 아산시 탕정면 윤슬로 11
+- 바뀜: 충남 천안남산초등학교 — home: https://www.gov.kr → http://cnamsan.caees.kr/main.do
+- 바뀜: 전남광주 삼계부사관고등학교 — home: http://samgyenco.hs.jge.kr → http://samgyenco.jge.hs.kr
+- 바뀜: 전남광주 장흥용산중학교 — home: http://yongsan.ms.jne.kr → http://yongsan.jge.ms.kr
+
 ## 2026-11-30
 
 - 새로 생김: 전남광주 광양시 광양황금중학교 (중학교)

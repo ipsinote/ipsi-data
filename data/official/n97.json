@@ -2,32 +2,114 @@
  "id": "n97",
  "org": "경남 고입",
  "what": "앞으로 120일 안 일정 6단계",
- "checkedAt": "2026-12-07T01:23:58+09:00",
+ "checkedAt": "2026-12-07T08:23:47+09:00",
  "opened": [
   {
-   "url": "https://www.gne.go.kr/highschool/index.do",
+   "url": "https://highschool.gne.go.kr/s10/hsa/admission/processSchedule.do",
+   "status": "ok"
+  },
+  {
+   "url": "https://highschool.gne.go.kr/s10/hsa/archive/notice.do",
+   "status": "ok"
+  },
+  {
+   "url": "https://highschool.gne.go.kr/s10/hsa/archive/noticeDetail.do?boardSeq=62",
+   "status": "ok"
+  },
+  {
+   "url": "https://highschool.gne.go.kr/s10/hsa/archive/noticeDetail.do?boardSeq=45",
+   "status": "ok"
+  },
+  {
+   "url": "https://highschool.gne.go.kr/s10/hsa/archive/noticeDetail.do?boardSeq=44",
    "status": "ok"
   }
  ],
- "notices": [],
+ "notices": [
+  {
+   "title": "2027학년도 전기 고등학교 중 추가모집 실시 학교 안내",
+   "url": "https://highschool.gne.go.kr/s10/hsa/archive/noticeDetail.do?boardSeq=62"
+  },
+  {
+   "title": "2027학년도 타학군 거주이전(예정)자 입학 전 재배정 계획",
+   "url": "https://highschool.gne.go.kr/s10/hsa/archive/noticeDetail.do?boardSeq=45"
+  },
+  {
+   "title": "2027학년도 평준화지역 일반고 입학전형 요강",
+   "url": "https://highschool.gne.go.kr/s10/hsa/archive/noticeDetail.do?boardSeq=44"
+  }
+ ],
  "ged": [],
- "titles": [],
+ "titles": [
+  {
+   "url": "https://highschool.gne.go.kr/s10/hsa/admission/processSchedule.do",
+   "title": "입학전형 일정 - 경상남도교육청 고입포털"
+  },
+  {
+   "url": "https://highschool.gne.go.kr/s10/hsa/archive/noticeDetail.do?boardSeq=62",
+   "title": "공지사항 - 경상남도교육청 고입포털"
+  },
+  {
+   "url": "https://highschool.gne.go.kr/s10/hsa/archive/noticeDetail.do?boardSeq=45",
+   "title": "공지사항 - 경상남도교육청 고입포털"
+  },
+  {
+   "url": "https://highschool.gne.go.kr/s10/hsa/archive/noticeDetail.do?boardSeq=44",
+   "title": "공지사항 - 경상남도교육청 고입포털"
+  }
+ ],
  "files": [],
- "lines": [],
- "status": "not-found",
- "route": 3,
+ "lines": [
+  {
+   "text": "합격자 발표 | 2027. 1. 8.(금)",
+   "dates": [
+    "2027-01-08"
+   ],
+   "words": [
+    "발표"
+   ],
+   "src": "https://highschool.gne.go.kr/s10/hsa/admission/processSchedule.do"
+  },
+  {
+   "text": "합격자 배정 발표 | 2027. 1. 15.(금)",
+   "dates": [
+    "2027-01-15"
+   ],
+   "words": [
+    "발표",
+    "배정"
+   ],
+   "src": "https://highschool.gne.go.kr/s10/hsa/admission/processSchedule.do"
+  },
+  {
+   "text": "3. 원서 접수 기간: 2026. 12. 7.(월) 10:00 ~ 12. 9.(수) 14:00",
+   "dates": [
+    "2026-12-07",
+    "2026-12-09"
+   ],
+   "words": [
+    "원서",
+    "접수"
+   ],
+   "src": "https://highschool.gne.go.kr/s10/hsa/archive/noticeDetail.do?boardSeq=62"
+  },
+  {
+   "text": "5. 합격자 발표: 2026. 12 11.(금) 09:00(고입포털-합격자조회) | ※ 전기 추가모집에 지원한 경우 불합격이 확정되면 지원자격을 부여하므로, 전기 추가모집 불합격자는 12월 11일 11:00 이후 후기 고등학교 지원 가능",
+   "dates": [
+    "2026-12-11"
+   ],
+   "words": [
+    "발표"
+   ],
+   "src": "https://highschool.gne.go.kr/s10/hsa/archive/noticeDetail.do?boardSeq=62"
+  }
+ ],
+ "status": "dates",
+ "route": 1,
  "tried": [
   {
    "rank": 1,
-   "status": "error"
-  },
-  {
-   "rank": 2,
-   "status": "error"
-  },
-  {
-   "rank": 3,
-   "status": "not-found"
+   "status": "dates"
   }
  ]
 }

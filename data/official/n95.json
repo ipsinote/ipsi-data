@@ -2,7 +2,7 @@
  "id": "n95",
  "org": "경남과학고",
  "what": "앞으로 120일 안 일정 1단계",
- "checkedAt": "2026-12-07T01:23:12+09:00",
+ "checkedAt": "2026-12-07T08:23:34+09:00",
  "opened": [
   {
    "url": "https://highschool.gne.go.kr/s10/hsa/archive/notice.do",
@@ -91,14 +91,6 @@
  "status": "dates",
  "route": 3,
  "tried": [
-  {
-   "rank": 1,
-   "status": "robots"
-  },
-  {
-   "rank": 2,
-   "status": "not-found"
-  },
   {
    "rank": 3,
    "status": "dates"

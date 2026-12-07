@@ -714,10 +714,11 @@
    "id": "n13",
    "org": "인천하늘고",
    "what": "원서 접수·1단계 발표 — 학교 입학공지 게시판",
+   "fixNote": "2026-12-07 낮 작업: 목록 주소에 s=haneulhs가 없어 읽기가 만든 글 주소(s 빈칸)가 모두 404 — 학교가 쓰는 목록 주소(s=haneulhs)로 고침",
    "pages": [
     {
      "kind": "board",
-     "url": "https://haneul.icehs.kr/boardCnts/list.do?boardID=317332&m=0302"
+     "url": "https://haneul.icehs.kr/boardCnts/list.do?boardID=317332&m=0302&s=haneulhs"
     }
    ],
    "title": [

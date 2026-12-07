@@ -1,7 +1,7 @@
 {
  "note": "자동으로 만든 공식 공고 읽기 대상(tools/build_targets.py, ipsi-site). 페이지를 게시할 때마다 다시 만든다. 손으로 적은 watch/targets.json이 같은 id보다 우선.",
- "made": "2026-12-07",
- "ver": "v28.347",
+ "made": "2026-12-08",
+ "ver": "v28.351",
  "horizonDays": 120,
  "targets": [
   {
@@ -43,7 +43,7 @@
   {
    "id": "n03",
    "org": "서울 고입",
-   "what": "앞으로 120일 안 일정 32단계",
+   "what": "앞으로 120일 안 일정 29단계",
    "pages": [
     {
      "kind": "board",
@@ -71,15 +71,10 @@
     "모집",
     "발표",
     "배정",
-    "선발",
     "원서",
     "접수"
    ],
    "expect": [
-    [
-     "2026-12-03",
-     "2026-12-07"
-    ],
     [
      "2026-12-09",
      "2026-12-09"
@@ -126,15 +121,15 @@
   {
    "id": "n04",
    "org": "하나고",
-   "what": "앞으로 120일 안 일정 5단계",
+   "what": "앞으로 120일 안 일정 4단계",
    "pages": [
-    {
-     "kind": "board",
-     "url": "https://jinhak.sen.go.kr/subList/20000000430"
-    },
     {
      "kind": "post",
      "url": "https://www.hana.hs.kr/admission/freshmen.do"
+    },
+    {
+     "kind": "board",
+     "url": "https://jinhak.sen.go.kr/subList/20000000430"
     },
     {
      "kind": "board",
@@ -147,15 +142,9 @@
    "near": [
     "검사",
     "면접",
-    "발표",
-    "원서",
-    "접수"
+    "발표"
    ],
    "expect": [
-    [
-     "2026-12-03",
-     "2026-12-07"
-    ],
     [
      "2026-12-10",
      "2026-12-10"
@@ -1451,15 +1440,15 @@
   {
    "id": "n57",
    "org": "상산고",
-   "what": "앞으로 120일 안 일정 5단계",
+   "what": "앞으로 120일 안 일정 4단계",
    "pages": [
     {
      "kind": "post",
-     "url": "https://www.jbe.go.kr/jinro/index.jbe?menuCd=DOM_000001104000000000"
+     "url": "https://www.jbe.go.kr/board/view.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1186835"
     },
     {
      "kind": "post",
-     "url": "https://www.jbe.go.kr/board/view.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1186835"
+     "url": "https://www.jbe.go.kr/jinro/index.jbe?menuCd=DOM_000001104000000000"
     }
    ],
    "title": [
@@ -1467,15 +1456,9 @@
    ],
    "near": [
     "등록",
-    "발표",
-    "원서",
-    "접수"
+    "발표"
    ],
    "expect": [
-    [
-     "2026-12-02",
-     "2026-12-07"
-    ],
     [
      "2026-12-11",
      "2026-12-11"
@@ -2107,36 +2090,6 @@
     [
      "2026-12-16",
      "2026-12-16"
-    ]
-   ],
-   "auto": true
-  },
-  {
-   "id": "n82",
-   "org": "울산과학고",
-   "what": "앞으로 120일 안 일정 1단계",
-   "pages": [
-    {
-     "kind": "post",
-     "url": "https://school.use.go.kr/ushs-h/M010301/"
-    }
-   ],
-   "title": [
-    "2027"
-   ],
-   "near": [
-    "원서",
-    "접수",
-    "지원",
-    "모집",
-    "선발",
-    "면접",
-    "발표"
-   ],
-   "expect": [
-    [
-     "2026-12-07",
-     "2026-12-07"
     ]
    ],
    "auto": true

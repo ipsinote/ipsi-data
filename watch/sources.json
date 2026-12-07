@@ -1,8 +1,8 @@
 {
-"note": "페이지(공개판 v28.347)가 근거로 쓰는 주소 목록. ipsi-site tools/build_sources.py가 만든다. 주소·이름만 있고 원문 내용은 없다.",
-"generated": "2026-12-07",
-"ver": "v28.347",
-"count": 560,
+"note": "페이지(공개판 v28.351)가 근거로 쓰는 주소 목록. ipsi-site tools/build_sources.py가 만든다. 주소·이름만 있고 원문 내용은 없다.",
+"generated": "2026-12-08",
+"ver": "v28.351",
+"count": 561,
 "sources": [
 {
 "id": "1084a42981",
@@ -1060,7 +1060,7 @@
 "id": "6b547020e6",
 "url": "https://home.pen.go.kr/hischool/cm/cntnts/cntntsView.do?mi=12723&cntntsId=1844",
 "host": "home.pen.go.kr",
-"name": "고교입학 안내 - 공통사항, 부산광역시교육청 고입포털",
+"name": "고교입학 안내 — 공통사항, 부산광역시교육청 고입포털",
 "kind": "공식",
 "cat": "교육청",
 "used": [
@@ -2995,7 +2995,7 @@
 "id": "7a67237342",
 "url": "https://mokpo.gidea.co.kr/main/ipsi/handbook.action?q=621b01bcf3940130b6413933d318f597ef9af6c13daf7925667e55342b2c0148",
 "host": "mokpo.gidea.co.kr",
-"name": "국립목포대 과학영재교육원 2027학년도 모집요강(특별전형, 2026-09-28 공고)",
+"name": "국립목포대 과학영재교육원 2027학년도 모집요강(일반전형, 2026-10-01 공고)",
 "kind": "공식",
 "cat": "기타",
 "used": [
@@ -6788,7 +6788,7 @@
 "id": "b106edfc43",
 "url": "https://www.kcue.or.kr/_upload/news/2025/04/30/application_25d9ccd90388d6ba316a2c7d398ff944.pdf",
 "host": "kcue.or.kr",
-"name": "대교협 2027학년도 대학입학전형시행계획 주요사항(전형 일정)",
+"name": "한국대학교육협의회 「2027학년도 대학입학전형시행계획 주요사항」",
 "kind": "공식",
 "cat": "입시 공식 기관",
 "used": [
@@ -6799,6 +6799,7 @@
 "q-g3-after",
 "q-gana",
 "q-univ-chungwon-call",
+"q-univ-jungsi-apply",
 "q-univ-jungsi-chungwon"
 ],
 "dated": "2025-04-30",
@@ -6951,6 +6952,19 @@
 "q-univ-fair"
 ],
 "dated": "2026-07-09",
+"cycle": "w"
+},
+{
+"id": "66849a0038",
+"url": "https://www.kcue.or.kr/_upload/news/2026/07/31/application_8366fe4b41bdfd2721e0b5596d3a265d.pdf",
+"host": "kcue.or.kr",
+"name": "한국대학교육협의회 「2027학년도 대학입학전형기본사항」(2026-07 개정본)",
+"kind": "공식",
+"cat": "입시 공식 기관",
+"used": [
+"q-univ-jungsi-apply"
+],
+"dated": "2026-07-31",
 "cycle": "w"
 },
 {

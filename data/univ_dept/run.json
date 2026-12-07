@@ -1,7 +1,7 @@
 {
  "workflow": "univ_dept",
- "finishedAt": "2026-11-14T09:27:33Z",
- "secs": 798.7,
+ "finishedAt": "2026-12-07T02:13:38Z",
+ "secs": 648.7,
  "pages": 318,
  "perPage": 1000,
  "totalRows": 317154,
@@ -28,5 +28,5 @@
   2025
  ],
  "keptRows": 54458,
- "changed": true
+ "changed": false
 }

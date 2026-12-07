@@ -1,16 +1,16 @@
 {
  "id": "n57",
  "org": "상산고",
- "what": "앞으로 120일 안 일정 5단계",
- "checkedAt": "2026-12-08T05:34:22+09:00",
+ "what": "앞으로 120일 안 일정 4단계",
+ "checkedAt": "2026-12-08T08:20:25+09:00",
  "opened": [
   {
-   "url": "https://www.jbe.go.kr/jinro/index.jbe?menuCd=DOM_000001104000000000",
+   "url": "https://www.jbe.go.kr/board/view.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1186835",
    "status": "robots",
    "why": "unreachable"
   },
   {
-   "url": "https://www.jbe.go.kr/board/view.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1186835",
+   "url": "https://www.jbe.go.kr/jinro/index.jbe?menuCd=DOM_000001104000000000",
    "status": "robots",
    "why": "unreachable"
   }

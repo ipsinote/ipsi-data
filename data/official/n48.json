@@ -2,7 +2,7 @@
  "id": "n48",
  "org": "민족사관고",
  "what": "원서 접수 — 강원교육청 2027 고입 기본계획(HWP 첨부, 다른 기관의 공식 글 · 학교 누리집은 robots로 막힘)",
- "checkedAt": "2026-12-07T09:56:41+09:00",
+ "checkedAt": "2026-12-08T05:20:44+09:00",
  "opened": [
   {
    "url": "https://www.gwe.go.kr/main/bbs/view.do?bbsSn=50617&key=m2307210603513",
@@ -10,6 +10,10 @@
   },
   {
    "url": "https://www.minjok.hs.kr/",
+   "status": "ok"
+  },
+  {
+   "url": "https://www.minjok.hs.kr/apply/admission/2027/",
    "status": "ok"
   },
   {
@@ -22,6 +26,10 @@
   }
  ],
  "notices": [
+  {
+   "title": "2027신입학",
+   "url": "https://www.minjok.hs.kr/apply/admission/2027/"
+  },
   {
    "title": "26 2026.11 2027학년도 1학기 전·편입생 선발 안내 2027학년도 1학기 민족사관고등학교 전·편입생 선발계획을 다음과 같이 공고합니다. 자세한 내용은 첨부된 모집 요강을 참고하시기를 바랍니다. 1. 모집 ",
    "url": "https://www.minjok.hs.kr/board/bbs513/1446"
@@ -36,6 +44,10 @@
   {
    "url": "https://www.gwe.go.kr/main/bbs/view.do?bbsSn=50617&key=m2307210603513",
    "title": "강원특별자치도교육청 - 고입자료실"
+  },
+  {
+   "url": "https://www.minjok.hs.kr/apply/admission/2027/",
+   "title": ":::민족사관고등학교 2027학년도 신입생 모집 :::"
   },
   {
    "url": "https://www.minjok.hs.kr/board/bbs513/1446",

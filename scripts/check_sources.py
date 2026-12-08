@@ -194,6 +194,11 @@ def soft404_phrase(data, rules):
     alerts, redir = [], []
     top = _top_level_spans(data)
     for m in ALERT_RE.finditer(data):
+        # (2026-12-09 — 실행 1 창 '출처 끊김 판정 확인') 쪽을 열 때 바로 뜨는 알림만 센다 = <script> 맨 바깥(함수·블록 밖).
+        #  메뉴 링크(href="javascript:alert('메뉴접근권한이 없습니다.')")·단추 함수 안의 알림은 빈 화면 규칙(bare)에서도 세지 않음 —
+        #  12/7 주간 점검 '권한이 없습니다' 19줄 중 창원과학고·경남과학고·대전동신과학고 글을 브라우저로 열어 보니 모두 정상 글(12/09).
+        if not any(a <= m.start() < b for a, b in top):
+            continue
         alerts.append(m.group(1).lower())
         # (2026-12-05 — 대표 '빨강 6줄 개선안 C') 되돌아가기가 붙은 알림도 <script> 맨 바깥(함수·블록 밖)에 있을 때만 — 글 화면이
         #  수정·삭제 단추 함수 안에 넣어 둔 alert('권한이 없습니다.'); history.back();을 안내 화면으로 읽어 멀쩡한 글 14곳을 '끊김'으로 셈
@@ -201,10 +206,16 @@ def soft404_phrase(data, rules):
         if m.group(0).rstrip().endswith(('history.', 'location', 'close(')) and any(a <= m.start() < b for a, b in top):
             redir.append(m.group(1).lower())
     alerts, redir = ' | '.join(alerts), ' | '.join(redir)
-    for t in soup(['script', 'style', 'noscript', 'iframe', 'header', 'footer', 'nav', 'aside', 'form']):
+    # (2026-12-09) form은 빼지 않음 — 전자정부 게시판은 글 본문 표를 <form>으로 감싸, 빼면 멀쩡한 글이 '빈 화면'이 됨.
+    #  <article>·<main>이 글 본문을 담지 않은 작은 칸이면(본문 전체 글의 절반 미만) 본문 전체 글로 잰다.
+    for t in soup(['script', 'style', 'noscript', 'iframe', 'header', 'footer', 'nav', 'aside']):
         t.decompose()
-    main = soup.find('article') or soup.find('main') or soup.body or soup
+    body = soup.body or soup
+    btext = re.sub(r'\s+', ' ', body.get_text(' ', strip=True)).lower()
+    main = soup.find('article') or soup.find('main') or body
     text = re.sub(r'\s+', ' ', main.get_text(' ', strip=True)).lower()
+    if len(text) * 2 < len(btext):
+        text = btext
     for ph in phrases:
         if ph in title:
             return ph

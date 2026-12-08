@@ -85,6 +85,21 @@ def main_offline():
     alertpage = "<html><head><title>학교</title><script>alert('존재하지 않는 게시물입니다.'); history.back();</script></head><body></body></html>"
     it, _, _ = run_case('https://example.go.kr/c', '시험', [{'st': 'ok', 'html': alertpage}], rules)
     check('짧은 쪽의 알림창 글(존재하지 않는 게시물)은 소프트 404', (it['status'], it.get('soft404')), ('soft404', '존재하지 않는 게시물'))
+    # (2026-12-09) 12/7 주간 점검 '권한이 없습니다' 19줄 — 브라우저로 열면 정상 글(창원과학고·경남과학고·대전동신과학고)
+    nttpage = ("<html><head><title>입학관련공지 | ○○과학고등학교</title></head><body><header><nav>"
+               "<a href=\"javascript:alert('권한이 없습니다.');\">교직원</a></nav></header><article class=\"pop\">알림</article>"
+               "<form name=\"nttForm\"><table><tr><th>2027학년도 신입생 입학전형 요강</th></tr><tr><td>등록일 2026.05.18</td></tr>"
+               "<tr><td>" + ('입학전형 일정은 바뀔 수 있습니다. ' * 12) + "</td></tr></table></form>"
+               "<script>function fnScrap(){ alert('권한이 없습니다.'); history.back(); }</script></body></html>")
+    it, _, _ = run_case('https://example.go.kr/na/ntt/selectNttInfo.do?nttSn=1', '시험', [{'st': 'ok', 'html': nttpage}], rules)
+    check('게시판 글: 본문이 form 안 · 작은 article · 메뉴·함수 안 알림은 소프트 404가 아님', (it['status'], it['verdict']), ('ok', 'ok'))
+    imgpage = ("<html><head><title>○○과학고등학교 홈페이지</title></head><body><nav><a href=\"javascript:alert('메뉴접근권한이 없습니다.');\">학생마당</a></nav>"
+               "<div id=\"container\"><h2>전형요강</h2><a href=\"/f.do\">전형요강 다운로드</a><img alt=\"IMG_1.jpg\"></div></body></html>")
+    it, _, _ = run_case('https://example.kr/sub/info.do?m=0202', '시험', [{'st': 'ok', 'html': imgpage}], rules)
+    check('그림만 있는 쪽 + 메뉴 링크 알림(메뉴접근권한이 없습니다)은 소프트 404가 아님', (it['status'], it['verdict']), ('ok', 'ok'))
+    barepage = "<html><head><title>학교</title></head><body><script>alert('삭제된 게시물입니다.');</script></body></html>"
+    it, _, _ = run_case('https://example.go.kr/d', '시험', [{'st': 'ok', 'html': barepage}], rules)
+    check('빈 화면 + 쪽을 열 때 뜨는 알림(되돌아가기 없음)은 소프트 404', (it['status'], it.get('soft404')), ('soft404', '삭제된 게시물'))
     it, _, _ = run_case('https://example.ac.kr/notice?md=down&bbsidx=1&fileidx=2', '시험', [{'st': 'ok', 'html': '<html><head><title>x</title></head><body>파일</body></html>'}], rules)
     check('열리는 내려받기 주소는 caution(알림만)', (it['verdict'], 'file-url' in it['why']), ('caution', True))
     it, _, _ = run_case('https://www.example.go.kr', '시험', [{'st': 'robots', 'robots': 'unreachable', 'resolve': {'www.example.go.kr': True}}] * 2, rules)

@@ -1,7 +1,7 @@
 {
  "note": "자동으로 만든 공식 공고 읽기 대상(tools/build_targets.py, ipsi-site). 페이지를 게시할 때마다 다시 만든다. 손으로 적은 watch/targets.json이 같은 id보다 우선.",
- "made": "2026-12-08",
- "ver": "v28.351",
+ "made": "2026-12-09",
+ "ver": "v28.356",
  "horizonDays": 120,
  "targets": [
   {
@@ -203,7 +203,7 @@
   {
    "id": "n12",
    "org": "인천 고입",
-   "what": "앞으로 120일 안 일정 7단계",
+   "what": "앞으로 120일 안 일정 6단계",
    "pages": [
     {
      "kind": "post",
@@ -221,10 +221,6 @@
     "접수"
    ],
    "expect": [
-    [
-     "2026-12-04",
-     "2026-12-08"
-    ],
     [
      "2026-12-07",
      "2026-12-09"
@@ -504,15 +500,15 @@
   {
    "id": "n30",
    "org": "대전 고입",
-   "what": "앞으로 120일 안 일정 18단계",
+   "what": "앞으로 120일 안 일정 15단계",
    "pages": [
-    {
-     "kind": "board",
-     "url": "https://djflhs.djsch.kr/boardCnts/list.do?boardID=98882&m=0506&s=djflhs"
-    },
     {
      "kind": "post",
      "url": "https://daeseong.hs.kr/catalog/7"
+    },
+    {
+     "kind": "board",
+     "url": "https://djflhs.djsch.kr/boardCnts/list.do?boardID=98882&m=0506&s=djflhs"
     }
    ],
    "title": [
@@ -527,10 +523,6 @@
     "접수"
    ],
    "expect": [
-    [
-     "2026-12-07",
-     "2026-12-08"
-    ],
     [
      "2026-12-08",
      "2026-12-11"
@@ -1250,7 +1242,7 @@
   {
    "id": "n52",
    "org": "전남대 영재원",
-   "what": "앞으로 120일 안 일정 5단계",
+   "what": "앞으로 120일 안 일정 4단계",
    "pages": [
     {
      "kind": "post",
@@ -1266,10 +1258,6 @@
     "발표"
    ],
    "expect": [
-    [
-     "2026-12-08",
-     "2026-12-08"
-    ],
     [
      "2026-12-09",
      "2026-12-10"
@@ -1335,15 +1323,15 @@
   {
    "id": "n54",
    "org": "전북 교육지원청 영재원",
-   "what": "앞으로 120일 안 일정 5단계",
+   "what": "앞으로 120일 안 일정 3단계",
    "pages": [
     {
      "kind": "post",
-     "url": "https://office.jbedu.kr/gce/M01060802/view/6932713.do"
+     "url": "https://office.jbedu.kr/jbgse/M010601/view/6933158.do"
     },
     {
      "kind": "post",
-     "url": "https://office.jbedu.kr/jbgse/M010601/view/6933158.do"
+     "url": "https://office.jbedu.kr/gce/M01060802/view/6932713.do"
     },
     {
      "kind": "post",
@@ -1358,10 +1346,6 @@
     "발표"
    ],
    "expect": [
-    [
-     "2026-12-08",
-     "2026-12-08"
-    ],
     [
      "2026-12-09",
      "2026-12-09"
@@ -1590,7 +1574,7 @@
   {
    "id": "n66",
    "org": "순천대 영재원",
-   "what": "앞으로 120일 안 일정 4단계",
+   "what": "앞으로 120일 안 일정 3단계",
    "pages": [
     {
      "kind": "post",
@@ -1610,10 +1594,6 @@
     "평가"
    ],
    "expect": [
-    [
-     "2026-12-08",
-     "2026-12-08"
-    ],
     [
      "2026-12-19",
      "2026-12-20"
@@ -2359,35 +2339,6 @@
     [
      "2026-12-24",
      "2026-12-29"
-    ]
-   ],
-   "auto": true
-  },
-  {
-   "id": "n92",
-   "org": "경국대 영재원",
-   "what": "앞으로 120일 안 일정 1단계",
-   "pages": [
-    {
-     "kind": "post",
-     "url": "https://gifted.gknu.ac.kr/module/bbs/view.php?mid=/admission/recruitment&bdno=1270&rdno=172553"
-    },
-    {
-     "kind": "board",
-     "url": "https://gifted.gknu.ac.kr/module/bbs/list.php?mid=/admission/recruitment"
-    }
-   ],
-   "title": [
-    "2027"
-   ],
-   "near": [
-    "등록",
-    "추천"
-   ],
-   "expect": [
-    [
-     "2026-12-02",
-     "2026-12-08"
     ]
    ],
    "auto": true

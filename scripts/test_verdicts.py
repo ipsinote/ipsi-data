@@ -120,6 +120,18 @@ def main_offline():
     it, _, _ = run_case('https://example.go.kr/a', '시험', [{'st': 'http-404'}, {'st': 'ok', 'html': '<html><head><title>새 글</title></head><body><main>' + '본문 ' * 800 + '</main></body></html>'}], rules)
     check('다시 열리면 failStreak 0 · ok', (it['failStreak'], it['verdict']), (0, 'ok'))
 
+    # (2026-12-09) 다시 열기 스위치 — until 안이면 지정한 상태의 줄만 주기를 기다리지 않음 · until이 지나면 꺼짐
+    with tempfile.NamedTemporaryFile('w', suffix='.json', delete=False, encoding='utf-8') as tf:
+        json.dump({'until': '2026-12-10', 'statuses': ['soft404']}, tf)
+    keep, cs.RECHECK_PATH = cs.RECHECK_PATH, tf.name
+    d0 = datetime.date(2026, 12, 9)
+    prev = {'a': {'checkedAt': '2026-12-07T00:55+09:00', 'status': 'soft404'}, 'b': {'checkedAt': '2026-12-07T00:55+09:00', 'status': 'ok'}}
+    check('다시 열기 스위치: soft404 줄만 바로 · ok 줄은 주기대로 · 기한 지나면 꺼짐',
+          (cs.due({'id': 'a', 'cycle': 'w'}, prev, d0), cs.due({'id': 'b', 'cycle': 'w'}, prev, d0), cs.due({'id': 'a', 'cycle': 'w'}, prev, datetime.date(2026, 12, 11))),
+          (True, False, False))
+    cs.RECHECK_PATH = keep
+    os.unlink(tf.name)
+
     print('\n③ 지난 실제 결과(data/sources_status.json)를 새 판정으로 다시 셈 — 이번에 다시 열지 않은 상태 그대로')
     sp, rp = os.path.join(ROOT, 'data', 'sources_status.json'), os.path.join(ROOT, 'watch', 'sources.json')
     if os.path.exists(sp) and os.path.exists(rp):

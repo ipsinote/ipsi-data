@@ -276,9 +276,29 @@ def judge(p, it, rules):
     return v, why
 
 
+RECHECK_PATH = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'watch', 'recheck_now.json')
+
+
+def recheck_now(item, p, today):
+    """(2026-12-09) 판정 규칙을 고친 뒤 실패 줄만 주기를 기다리지 않고 다시 열기 — watch/recheck_now.json
+    {"until": "YYYY-MM-DD", "statuses": ["soft404"], "ids": [...], "why": "..."} · until이 지나면 저절로 꺼짐(손으로 지우지 않아도 됨)."""
+    try:
+        r = json.load(open(RECHECK_PATH, encoding='utf-8'))
+    except (OSError, ValueError):
+        return False
+    try:
+        if today > datetime.date.fromisoformat(str(r.get('until') or '')[:10]):
+            return False
+    except ValueError:
+        return False
+    return item['id'] in (r.get('ids') or []) or (p or {}).get('status') in (r.get('statuses') or [])
+
+
 def due(item, prev, today):
     p = prev.get(item['id'])
     if not p or not p.get('checkedAt'):
+        return True
+    if recheck_now(item, p, today):
         return True
     last = datetime.date.fromisoformat(p['checkedAt'][:10])
     return (today - last).days >= (6 if item.get('cycle') == 'w' else 28)

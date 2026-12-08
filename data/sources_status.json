@@ -1,32 +1,32 @@
 {
-"checkedAt": "2026-12-09T08:27+09:00",
+"checkedAt": "2026-12-09T08:35+09:00",
 "registry": {
 "ver": "v28.356",
 "generated": "2026-12-09",
 "count": 561
 },
 "run": {
-"checked": 1,
-"ok": 1,
+"checked": 19,
+"ok": 18,
 "robots": 0,
-"failed": 0,
-"changed": 0,
-"skipped": 560,
+"failed": 1,
+"changed": 2,
+"skipped": 542,
 "limit": 0
 },
 "summary": {
-"broken": 17,
-"changedOfficial": 0,
+"broken": 4,
+"changedOfficial": 2,
 "changedDates": 0,
 "moved": 0,
 "robots": 123,
 "login": 1,
 "skipTerms": 1,
-"neverOk": 94,
+"neverOk": 91,
 "verdicts": {
-"broken": 17,
-"caution": 12,
-"ok": 404,
+"broken": 4,
+"caution": 7,
+"ok": 422,
 "restricted": 128
 },
 "why": {
@@ -36,10 +36,10 @@
 "login": 1,
 "robots": 123,
 "skip-terms": 1,
-"soft404": 19,
+"soft404": 1,
 "year": 1
 },
-"caution": 12,
+"caution": 7,
 "rulesVer": "2026-11-18"
 },
 "items": {
@@ -56,31 +56,6 @@
 "why": [
 "skip-terms"
 ]
-},
-"66849a0038": {
-"url": "https://www.kcue.or.kr/_upload/news/2026/07/31/application_8366fe4b41bdfd2721e0b5596d3a265d.pdf",
-"kind": "공식",
-"cat": "입시 공식 기관",
-"used": [
-"q-univ-jungsi-apply"
-],
-"cycle": "w",
-"checkedAt": "2026-12-09T08:27+09:00",
-"status": "ok",
-"changeStreak": 0,
-"quietStreak": 0,
-"noisy": false,
-"datesChanged": false,
-"hash": "dec9bf510359b2a7",
-"dhash": "dec9bf510359b2a7",
-"fpv": 2,
-"title": "",
-"final": "",
-"ctype": "application/pdf",
-"lastOk": "2026-12-09T08:27+09:00",
-"failStreak": 0,
-"verdict": "ok",
-"why": []
 },
 "6a28a47e05": {
 "url": "https://admission-sshs.info/24",
@@ -2539,22 +2514,23 @@
 "iasa"
 ],
 "cycle": "m",
-"checkedAt": "2026-11-22T23:51+09:00",
-"status": "soft404",
+"checkedAt": "2026-12-09T08:35+09:00",
+"status": "ok",
 "changeStreak": 0,
-"noisy": null,
+"noisy": false,
 "hash": "ae2a3041ac485ff4",
 "title": "입학자료실 ＜ 입학안내",
 "final": "",
 "ctype": "text/html",
-"lastOk": "2026-10-21T05:28+09:00",
-"failStreak": 1,
-"soft404": "권한이 없습니다",
+"lastOk": "2026-12-09T08:35+09:00",
+"failStreak": 0,
 "error": "soft404",
-"verdict": "caution",
-"why": [
-"soft404"
-]
+"verdict": "ok",
+"why": [],
+"quietStreak": 0,
+"datesChanged": false,
+"dhash": "e3b0c44298fc1c14",
+"fpv": 2
 },
 "ed165cb7f9": {
 "url": "https://sasa.sjeduhs.kr/sasa-s/na/ntt/selectNttList.do?mi=6365&bbsId=3662",
@@ -3529,26 +3505,24 @@
 "n96"
 ],
 "cycle": "w",
-"checkedAt": "2026-12-07T00:55+09:00",
-"status": "soft404",
-"changeStreak": 0,
+"checkedAt": "2026-12-09T08:35+09:00",
+"status": "ok",
+"changeStreak": 1,
 "noisy": false,
-"hash": "6758d46513f835d2",
+"hash": "61aabf070a83d44f",
 "title": "입학관련공지  | 창원과학고등학교",
 "final": "",
 "ctype": "text/html",
-"lastOk": "2026-11-15T23:15+09:00",
-"failStreak": 3,
-"quietStreak": 0,
+"lastOk": "2026-12-09T08:35+09:00",
+"failStreak": 0,
+"quietStreak": 1,
 "datesChanged": false,
 "dhash": "e3b0c44298fc1c14",
 "fpv": 2,
 "error": "soft404",
-"verdict": "broken",
-"why": [
-"soft404"
-],
-"soft404": "권한이 없습니다"
+"verdict": "ok",
+"why": [],
+"changedAt": "2026-12-09T08:35+09:00"
 },
 "05a071e0ab": {
 "url": "https://curri.gyo6.net/pageLink.do?link=%2Ffresemstrsys%2Fintrcn%2Finqr.do&menuNo=3010000",
@@ -3633,16 +3607,23 @@
 "n75"
 ],
 "cycle": "w",
-"checkedAt": "2026-12-07T00:55+09:00",
-"status": "soft404",
+"checkedAt": "2026-12-09T08:35+09:00",
+"status": "ok",
 "title": "대구창의융합교육원\n\t\t\n\t\t\t\n\t\t\t\n\t\t\t\t> 영재교육 > 대구과학영재교육원 > 공지사항\n\t\t\t\n\t\t\t\n\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t 상세",
-"failStreak": 3,
+"failStreak": 0,
 "error": "soft404",
-"verdict": "broken",
-"why": [
-"soft404"
-],
-"soft404": "잘못된 접근"
+"verdict": "ok",
+"why": [],
+"changeStreak": 0,
+"quietStreak": 0,
+"noisy": false,
+"datesChanged": false,
+"hash": "31d289a149ae6a90",
+"dhash": "e3b0c44298fc1c14",
+"fpv": 2,
+"final": "",
+"ctype": "text/html",
+"lastOk": "2026-12-09T08:35+09:00"
 },
 "eb65b9db92": {
 "url": "https://www.dge.go.kr/main/",
@@ -3833,26 +3814,23 @@
 "n86"
 ],
 "cycle": "w",
-"checkedAt": "2026-12-07T00:55+09:00",
-"status": "soft404",
+"checkedAt": "2026-12-09T08:35+09:00",
+"status": "ok",
 "changeStreak": 0,
 "noisy": false,
 "hash": "205edb6fe82fe784",
 "title": "경상북도안동교육지원청-공지사항",
 "final": "",
 "ctype": "text/html",
-"lastOk": "2026-11-15T23:15+09:00",
-"failStreak": 3,
+"lastOk": "2026-12-09T08:35+09:00",
+"failStreak": 0,
 "quietStreak": 0,
 "datesChanged": false,
 "dhash": "e3b0c44298fc1c14",
 "fpv": 2,
 "error": "soft404",
-"verdict": "broken",
-"why": [
-"soft404"
-],
-"soft404": "권한이 없습니다"
+"verdict": "ok",
+"why": []
 },
 "3f5dee7504": {
 "url": "https://www.gbe.kr/main/na/ntt/selectNttList.do?mi=3439&bbsId=1876",
@@ -4595,8 +4573,8 @@
 "n16"
 ],
 "cycle": "w",
-"checkedAt": "2026-12-07T00:55+09:00",
-"status": "soft404",
+"checkedAt": "2026-12-09T08:35+09:00",
+"status": "ok",
 "changeStreak": 0,
 "quietStreak": 0,
 "noisy": false,
@@ -4607,14 +4585,11 @@
 "title": "공지사항 < 영재교육원 | 경기도동두천양주교육지원청",
 "final": "",
 "ctype": "text/html",
-"lastOk": "2026-11-15T23:15+09:00",
-"failStreak": 3,
+"lastOk": "2026-12-09T08:35+09:00",
+"failStreak": 0,
 "error": "soft404",
-"verdict": "broken",
-"why": [
-"soft404"
-],
-"soft404": "권한이 없습니다"
+"verdict": "ok",
+"why": []
 },
 "59405d33cc": {
 "url": "https://www.goedy.kr/goedy/na/ntt/selectNttInfo.do?nttSn=1688584&mi=10312",
@@ -4624,26 +4599,23 @@
 "n16"
 ],
 "cycle": "w",
-"checkedAt": "2026-12-07T00:55+09:00",
-"status": "soft404",
+"checkedAt": "2026-12-09T08:35+09:00",
+"status": "ok",
 "changeStreak": 0,
 "noisy": false,
 "hash": "002436417c3dc01a",
 "title": "공지사항 < 영재교육원 | 경기도동두천양주교육지원청",
 "final": "",
 "ctype": "text/html",
-"lastOk": "2026-11-15T23:15+09:00",
-"failStreak": 3,
+"lastOk": "2026-12-09T08:35+09:00",
+"failStreak": 0,
 "quietStreak": 0,
 "datesChanged": false,
 "dhash": "e3b0c44298fc1c14",
 "fpv": 2,
 "error": "soft404",
-"verdict": "broken",
-"why": [
-"soft404"
-],
-"soft404": "권한이 없습니다"
+"verdict": "ok",
+"why": []
 },
 "09d6c51ef3": {
 "url": "https://www.goedy.kr/goedy/na/ntt/selectNttList.do?mi=10224&bbsId=10174",
@@ -4869,26 +4841,24 @@
 "n95"
 ],
 "cycle": "w",
-"checkedAt": "2026-12-07T00:55+09:00",
-"status": "soft404",
-"changeStreak": 0,
+"checkedAt": "2026-12-09T08:35+09:00",
+"status": "ok",
+"changeStreak": 1,
 "noisy": false,
-"hash": "ec38b91c12491551",
+"hash": "ad52aaf20f4b100c",
 "title": "공지사항  | 경남과학고등학교",
 "final": "",
 "ctype": "text/html",
-"lastOk": "2026-11-15T23:15+09:00",
-"failStreak": 3,
-"quietStreak": 0,
+"lastOk": "2026-12-09T08:35+09:00",
+"failStreak": 0,
+"quietStreak": 1,
 "datesChanged": false,
 "dhash": "e3b0c44298fc1c14",
 "fpv": 2,
 "error": "soft404",
-"verdict": "broken",
-"why": [
-"soft404"
-],
-"soft404": "권한이 없습니다"
+"verdict": "ok",
+"why": [],
+"changedAt": "2026-12-09T08:35+09:00"
 },
 "9ccbc15e68": {
 "url": "https://gwcce.gwe.go.kr/sub/info.do?m=051003&s=gwcce",
@@ -5024,26 +4994,23 @@
 "n45"
 ],
 "cycle": "w",
-"checkedAt": "2026-12-07T00:55+09:00",
-"status": "soft404",
+"checkedAt": "2026-12-09T08:35+09:00",
+"status": "ok",
 "changeStreak": 0,
 "noisy": false,
 "hash": "b995fd68e4b24b82",
 "title": "강원특별자치도강릉교육지원청 홈페이지",
 "final": "",
 "ctype": "text/html",
-"lastOk": "2026-11-15T23:15+09:00",
-"failStreak": 1,
+"lastOk": "2026-12-09T08:35+09:00",
+"failStreak": 0,
 "quietStreak": 0,
 "datesChanged": false,
 "dhash": "e3b0c44298fc1c14",
 "fpv": 2,
 "error": "soft404",
-"verdict": "caution",
-"why": [
-"soft404"
-],
-"soft404": "권한이 없습니다"
+"verdict": "ok",
+"why": []
 },
 "781cc82632": {
 "url": "https://highschool.gne.go.kr/s10/hsa/admission/processSchedule.do",
@@ -6215,8 +6182,8 @@
 "q-univ-last-year"
 ],
 "cycle": "w",
-"checkedAt": "2026-12-07T00:55+09:00",
-"status": "soft404",
+"checkedAt": "2026-12-09T08:35+09:00",
+"status": "ok",
 "changeStreak": 0,
 "quietStreak": 0,
 "noisy": false,
@@ -6227,14 +6194,11 @@
 "title": "보도자료 \n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t 상세\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t<\n\t\t\t\t\t\t\n",
 "final": "",
 "ctype": "text/html",
-"lastOk": "2026-11-15T23:15+09:00",
-"failStreak": 3,
+"lastOk": "2026-12-09T08:35+09:00",
+"failStreak": 0,
 "error": "soft404",
-"verdict": "broken",
-"why": [
-"soft404"
-],
-"soft404": "권한이 없습니다"
+"verdict": "ok",
+"why": []
 },
 "cf6ef23e6c": {
 "url": "https://www.pen.go.kr/upload/dep05/na/bbs_2542/ntt_1173360/doc_2404ve2f3=36v10=46v9c=9av24=0390ve37fvf207_v7851.pdf",
@@ -6997,16 +6961,23 @@
 "n67"
 ],
 "cycle": "w",
-"checkedAt": "2026-12-07T00:55+09:00",
-"status": "soft404",
+"checkedAt": "2026-12-09T08:35+09:00",
+"status": "ok",
 "title": "제주과학고등학교\n\t\n\t\t\n\t\t\t\n\t\t\t > 영재교육원 > 공지사항\n\t\t\t\n\t\t\t\n\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t 상세",
-"failStreak": 3,
+"failStreak": 0,
 "error": "soft404",
-"verdict": "broken",
-"why": [
-"soft404"
-],
-"soft404": "권한이 없습니다"
+"verdict": "ok",
+"why": [],
+"changeStreak": 0,
+"quietStreak": 0,
+"noisy": false,
+"datesChanged": false,
+"hash": "aed51621ea716333",
+"dhash": "e3b0c44298fc1c14",
+"fpv": 2,
+"final": "",
+"ctype": "text/html",
+"lastOk": "2026-12-09T08:35+09:00"
 },
 "57a15c2050": {
 "url": "https://school.jje.go.kr/jeju-s/na/ntt/selectNttList.do?mi=108100&bbsId=118541",
@@ -7558,26 +7529,23 @@
 "n45"
 ],
 "cycle": "w",
-"checkedAt": "2026-12-07T00:55+09:00",
-"status": "soft404",
+"checkedAt": "2026-12-09T08:35+09:00",
+"status": "ok",
 "changeStreak": 0,
 "noisy": false,
 "hash": "74554b3257b87b3f",
 "title": "강원특별자치도원주교육지원청 영재교육원 홈페이지",
 "final": "",
 "ctype": "text/html",
-"lastOk": "2026-11-15T23:15+09:00",
-"failStreak": 1,
+"lastOk": "2026-12-09T08:35+09:00",
+"failStreak": 0,
 "quietStreak": 0,
 "datesChanged": false,
 "dhash": "e3b0c44298fc1c14",
 "fpv": 2,
 "error": "soft404",
-"verdict": "caution",
-"why": [
-"soft404"
-],
-"soft404": "권한이 없습니다"
+"verdict": "ok",
+"why": []
 },
 "191c1aed07": {
 "url": "https://wjgift.gwe.go.kr/boardCnts/view.do?boardID=99694&boardSeq=7716897&lev=0&m=0201&s=kwwjegp",
@@ -7587,26 +7555,23 @@
 "n45"
 ],
 "cycle": "w",
-"checkedAt": "2026-12-07T00:55+09:00",
-"status": "soft404",
+"checkedAt": "2026-12-09T08:35+09:00",
+"status": "ok",
 "changeStreak": 0,
 "noisy": false,
 "hash": "90b924e98a9ac2ec",
 "title": "강원특별자치도원주교육지원청 영재교육원 홈페이지",
 "final": "",
 "ctype": "text/html",
-"lastOk": "2026-11-15T23:15+09:00",
-"failStreak": 1,
+"lastOk": "2026-12-09T08:35+09:00",
+"failStreak": 0,
 "quietStreak": 0,
 "datesChanged": false,
 "dhash": "e3b0c44298fc1c14",
 "fpv": 2,
 "error": "soft404",
-"verdict": "caution",
-"why": [
-"soft404"
-],
-"soft404": "권한이 없습니다"
+"verdict": "ok",
+"why": []
 },
 "9c52b879ed": {
 "url": "http://seit.kr/intro/orgran/organ2",
@@ -8317,26 +8282,23 @@
 "n98"
 ],
 "cycle": "w",
-"checkedAt": "2026-12-07T00:55+09:00",
-"status": "soft404",
+"checkedAt": "2026-12-09T08:35+09:00",
+"status": "ok",
 "changeStreak": 0,
 "noisy": false,
 "hash": "ca69850dbb8fba96",
 "title": "입학관련 공지사항<영재입학전형 | \n\t\t\t\n\t\t\t과학영재교육원",
 "final": "",
 "ctype": "text/html",
-"lastOk": "2026-11-15T23:15+09:00",
-"failStreak": 3,
+"lastOk": "2026-12-09T08:35+09:00",
+"failStreak": 0,
 "quietStreak": 0,
 "datesChanged": false,
 "dhash": "e3b0c44298fc1c14",
 "fpv": 2,
 "error": "soft404",
-"verdict": "broken",
-"why": [
-"soft404"
-],
-"soft404": "권한이 없습니다"
+"verdict": "ok",
+"why": []
 },
 "72bcd6c215": {
 "url": "https://www.gnu.ac.kr/gifted/na/ntt/selectNttInfo.do?nttSn=8585564&mi=7217",
@@ -8346,26 +8308,23 @@
 "n98"
 ],
 "cycle": "w",
-"checkedAt": "2026-12-07T00:55+09:00",
-"status": "soft404",
+"checkedAt": "2026-12-09T08:35+09:00",
+"status": "ok",
 "changeStreak": 0,
 "noisy": false,
 "hash": "ca69850dbb8fba96",
 "title": "입학관련 공지사항<영재입학전형 | \n\t\t\t\n\t\t\t과학영재교육원",
 "final": "",
 "ctype": "text/html",
-"lastOk": "2026-11-15T23:15+09:00",
-"failStreak": 3,
+"lastOk": "2026-12-09T08:35+09:00",
+"failStreak": 0,
 "quietStreak": 0,
 "datesChanged": false,
 "dhash": "e3b0c44298fc1c14",
 "fpv": 2,
 "error": "soft404",
-"verdict": "broken",
-"why": [
-"soft404"
-],
-"soft404": "권한이 없습니다"
+"verdict": "ok",
+"why": []
 },
 "7f9b6b09bd": {
 "url": "https://go.hanyang.ac.kr/resources/upload_data/mojib/20260818042807559_.pdf",
@@ -8738,26 +8697,23 @@
 "n66"
 ],
 "cycle": "w",
-"checkedAt": "2026-12-07T00:55+09:00",
-"status": "soft404",
+"checkedAt": "2026-12-09T08:35+09:00",
+"status": "ok",
 "changeStreak": 0,
 "noisy": false,
 "hash": "6357be8cb6e61609",
 "title": "공지사항 - 과학영재교육원",
 "final": "",
 "ctype": "text/html",
-"lastOk": "2026-11-15T23:15+09:00",
-"failStreak": 3,
+"lastOk": "2026-12-09T08:35+09:00",
+"failStreak": 0,
 "quietStreak": 0,
 "datesChanged": false,
 "dhash": "e3b0c44298fc1c14",
 "fpv": 2,
 "error": "soft404",
-"verdict": "broken",
-"why": [
-"soft404"
-],
-"soft404": "권한이 없습니다"
+"verdict": "ok",
+"why": []
 },
 "c1a61026b9": {
 "url": "https://www.scnu.ac.kr/secgy/na/ntt/selectNttInfo.do?nttSn=281320681&mi=4659&currPage=1",
@@ -8767,26 +8723,23 @@
 "n66"
 ],
 "cycle": "w",
-"checkedAt": "2026-12-07T00:55+09:00",
-"status": "soft404",
+"checkedAt": "2026-12-09T08:35+09:00",
+"status": "ok",
 "changeStreak": 0,
 "noisy": false,
 "hash": "6357be8cb6e61609",
 "title": "공지사항 - 과학영재교육원",
 "final": "",
 "ctype": "text/html",
-"lastOk": "2026-11-15T23:15+09:00",
-"failStreak": 3,
+"lastOk": "2026-12-09T08:35+09:00",
+"failStreak": 0,
 "quietStreak": 0,
 "datesChanged": false,
 "dhash": "e3b0c44298fc1c14",
 "fpv": 2,
 "error": "soft404",
-"verdict": "broken",
-"why": [
-"soft404"
-],
-"soft404": "권한이 없습니다"
+"verdict": "ok",
+"why": []
 },
 "817bfe3c0f": {
 "url": "https://www.scnu.ac.kr/secgy/na/ntt/selectNttList.do?mi=4659&bbsId=2380",
@@ -11158,26 +11111,23 @@
 "n29"
 ],
 "cycle": "w",
-"checkedAt": "2026-12-07T00:55+09:00",
-"status": "soft404",
+"checkedAt": "2026-12-09T08:35+09:00",
+"status": "ok",
 "changeStreak": 0,
 "noisy": false,
 "hash": "dcd07e2e3778f44c",
 "title": "대전동신과학고등학교 홈페이지",
 "final": "",
 "ctype": "text/html",
-"lastOk": "2026-11-15T23:15+09:00",
-"failStreak": 3,
+"lastOk": "2026-12-09T08:35+09:00",
+"failStreak": 0,
 "quietStreak": 0,
 "datesChanged": false,
 "dhash": "e3b0c44298fc1c14",
 "fpv": 2,
 "error": "soft404",
-"verdict": "broken",
-"why": [
-"soft404"
-],
-"soft404": "권한이 없습니다"
+"verdict": "ok",
+"why": []
 },
 "5f40daa0fd": {
 "url": "https://www.gifted.ac.kr/main/contents/handbook.action?q=818dc7f5562c279207e33664e418a79d1e632e07722a8e4f24224fb3ef873e05",
@@ -11858,16 +11808,23 @@
 "n10"
 ],
 "cycle": "w",
-"checkedAt": "2026-12-07T00:55+09:00",
-"status": "soft404",
+"checkedAt": "2026-12-09T08:35+09:00",
+"status": "ok",
 "title": "입학 공지사항 ＜ 입학안내",
-"failStreak": 3,
+"failStreak": 0,
 "error": "soft404",
-"verdict": "broken",
-"why": [
-"soft404"
-],
-"soft404": "권한이 없습니다"
+"verdict": "ok",
+"why": [],
+"changeStreak": 0,
+"quietStreak": 0,
+"noisy": false,
+"datesChanged": false,
+"hash": "634ba1afdaf66b03",
+"dhash": "e3b0c44298fc1c14",
+"fpv": 2,
+"final": "",
+"ctype": "text/html",
+"lastOk": "2026-12-09T08:35+09:00"
 },
 "398d1cac44": {
 "url": "https://koreascience.or.kr/article/JAKO202306447812818.pdf",
@@ -13762,7 +13719,7 @@
 "q-sch-assign"
 ],
 "cycle": "m",
-"checkedAt": "2026-12-07T00:55+09:00",
+"checkedAt": "2026-12-09T08:35+09:00",
 "status": "soft404",
 "changeStreak": 0,
 "noisy": null,
@@ -13771,13 +13728,13 @@
 "final": "",
 "ctype": "text/html",
 "lastOk": "2026-11-09T05:39+09:00",
-"failStreak": 1,
-"verdict": "caution",
+"failStreak": 2,
+"verdict": "broken",
 "why": [
 "soft404"
 ],
-"soft404": "시스템 점검",
-"error": "soft404"
+"error": "soft404",
+"soft404": "시스템 점검"
 },
 "0d8da26ede": {
 "url": "https://www.career.go.kr/cloud/w/guide/map",
@@ -13803,6 +13760,31 @@
 "datesChanged": false,
 "dhash": "e3b0c44298fc1c14",
 "fpv": 2
+},
+"66849a0038": {
+"url": "https://www.kcue.or.kr/_upload/news/2026/07/31/application_8366fe4b41bdfd2721e0b5596d3a265d.pdf",
+"kind": "공식",
+"cat": "입시 공식 기관",
+"used": [
+"q-univ-jungsi-apply"
+],
+"cycle": "w",
+"checkedAt": "2026-12-09T08:27+09:00",
+"status": "ok",
+"changeStreak": 0,
+"quietStreak": 0,
+"noisy": false,
+"datesChanged": false,
+"hash": "dec9bf510359b2a7",
+"dhash": "dec9bf510359b2a7",
+"fpv": 2,
+"title": "",
+"final": "",
+"ctype": "application/pdf",
+"lastOk": "2026-12-09T08:27+09:00",
+"failStreak": 0,
+"verdict": "ok",
+"why": []
 }
 }
 }

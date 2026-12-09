@@ -1,13 +1,13 @@
 {
  "note": "자동으로 만든 공식 공고 읽기 대상(tools/build_targets.py, ipsi-site). 페이지를 게시할 때마다 다시 만든다. 손으로 적은 watch/targets.json이 같은 id보다 우선.",
- "made": "2026-12-09",
- "ver": "v28.359",
+ "made": "2026-12-10",
+ "ver": "v28.363",
  "horizonDays": 120,
  "targets": [
   {
    "id": "n03",
    "org": "서울 고입",
-   "what": "앞으로 120일 안 일정 29단계",
+   "what": "앞으로 120일 안 일정 22단계",
    "pages": [
     {
      "kind": "board",
@@ -39,10 +39,6 @@
     "접수"
    ],
    "expect": [
-    [
-     "2026-12-09",
-     "2026-12-09"
-    ],
     [
      "2026-12-09",
      "2026-12-11"
@@ -131,7 +127,7 @@
   {
    "id": "n12",
    "org": "인천 고입",
-   "what": "앞으로 120일 안 일정 6단계",
+   "what": "앞으로 120일 안 일정 5단계",
    "pages": [
     {
      "kind": "post",
@@ -149,10 +145,6 @@
     "접수"
    ],
    "expect": [
-    [
-     "2026-12-07",
-     "2026-12-09"
-    ],
     [
      "2026-12-07",
      "2026-12-11"
@@ -971,69 +963,9 @@
    "auto": true
   },
   {
-   "id": "n72",
-   "org": "부산과학고",
-   "what": "앞으로 120일 안 일정 1단계",
-   "pages": [
-    {
-     "kind": "post",
-     "url": "https://school.busanedu.net/bss-h/cm/cntnts/cntntsView.do?mi=652752&cntntsId=5503"
-    },
-    {
-     "kind": "board",
-     "url": "https://school.busanedu.net/bss-h/na/ntt/selectNttList.do?mi=652753&bbsId=1041118"
-    },
-    {
-     "kind": "post",
-     "url": "https://home.pen.go.kr/hischool/cm/cntnts/cntntsView.do?mi=12453&cntntsId=1853"
-    }
-   ],
-   "title": [
-    "2027"
-   ],
-   "near": [
-    "등록"
-   ],
-   "expect": [
-    [
-     "2026-12-09",
-     "2026-12-09"
-    ]
-   ],
-   "auto": true
-  },
-  {
-   "id": "n73",
-   "org": "부산일과학고",
-   "what": "앞으로 120일 안 일정 1단계",
-   "pages": [
-    {
-     "kind": "post",
-     "url": "https://school.busanedu.net/bsis-h/cm/cntnts/cntntsView.do?mi=607023&cntntsId=5071"
-    },
-    {
-     "kind": "board",
-     "url": "https://school.busanedu.net/bsis-h/na/ntt/selectNttList.do?mi=607024&bbsId=1004853"
-    }
-   ],
-   "title": [
-    "2027"
-   ],
-   "near": [
-    "등록"
-   ],
-   "expect": [
-    [
-     "2026-12-09",
-     "2026-12-09"
-    ]
-   ],
-   "auto": true
-  },
-  {
    "id": "n74",
    "org": "부산 고입",
-   "what": "앞으로 120일 안 일정 8단계",
+   "what": "앞으로 120일 안 일정 6단계",
    "pages": [
     {
      "kind": "post",
@@ -1050,15 +982,9 @@
    "near": [
     "등록",
     "발표",
-    "배정",
-    "원서",
-    "접수"
+    "배정"
    ],
    "expect": [
-    [
-     "2026-12-07",
-     "2026-12-09"
-    ],
     [
      "2026-12-21",
      "2026-12-22"
@@ -1155,7 +1081,7 @@
   {
    "id": "n83",
    "org": "울산 고입",
-   "what": "앞으로 120일 안 일정 5단계",
+   "what": "앞으로 120일 안 일정 4단계",
    "pages": [
     {
      "kind": "post",
@@ -1172,10 +1098,6 @@
     "접수"
    ],
    "expect": [
-    [
-     "2026-12-07",
-     "2026-12-09"
-    ],
     [
      "2026-12-14",
      "2026-12-17"
@@ -1198,7 +1120,7 @@
   {
    "id": "n84",
    "org": "현대청운고",
-   "what": "앞으로 120일 안 일정 6단계",
+   "what": "앞으로 120일 안 일정 4단계",
    "pages": [
     {
      "kind": "post",
@@ -1214,16 +1136,9 @@
    ],
    "near": [
     "면접",
-    "발표",
-    "원서",
-    "접수",
-    "지원"
+    "발표"
    ],
    "expect": [
-    [
-     "2026-12-07",
-     "2026-12-09"
-    ],
     [
      "2026-12-11",
      "2026-12-11"

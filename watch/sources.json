@@ -1,8 +1,8 @@
 {
-"note": "페이지(공개판 v28.356)가 근거로 쓰는 주소 목록. ipsi-site tools/build_sources.py가 만든다. 주소·이름만 있고 원문 내용은 없다.",
+"note": "페이지(공개판 v28.359)가 근거로 쓰는 주소 목록. ipsi-site tools/build_sources.py가 만든다. 주소·이름만 있고 원문 내용은 없다.",
 "generated": "2026-12-09",
-"ver": "v28.356",
-"count": 561,
+"ver": "v28.359",
+"count": 332,
 "sources": [
 {
 "id": "1084a42981",
@@ -38,13 +38,10 @@
 "kind": "공식",
 "cat": "공공 데이터·API",
 "used": [
-"OFFICIAL_LINKS",
-"hagwonData",
-"q-hagwon",
-"q-refund"
+"OFFICIAL_LINKS"
 ],
 "dated": "2026-10-18",
-"cycle": "w"
+"cycle": "m"
 },
 {
 "id": "1134a57ee6",
@@ -143,58 +140,6 @@
 "cycle": "w"
 },
 {
-"id": "05a071e0ab",
-"url": "https://curri.gyo6.net/pageLink.do?link=%2Ffresemstrsys%2Fintrcn%2Finqr.do&menuNo=3010000",
-"host": "curri.gyo6.net",
-"name": "자유학기제 소개, 경상북도교육청 고교학점제지원센터",
-"kind": "공식",
-"cat": "교육청",
-"used": [
-"q-dir-free"
-],
-"dated": "",
-"cycle": "w"
-},
-{
-"id": "4375639158",
-"url": "https://cwedu.gne.go.kr/cwgifted/cm/cntnts/cntntsView.do?mi=802&cntntsId=5812",
-"host": "cwedu.gne.go.kr",
-"name": "창원영재교육원 영재선발 — 전형방법(2027학년도, 창원교육지원청 영재교육원 누리집)",
-"kind": "공식",
-"cat": "교육청",
-"used": [
-"n94"
-],
-"dated": "2026-11-13",
-"cycle": "w"
-},
-{
-"id": "968c74b56c",
-"url": "https://www.dge.go.kr/dgsbe/",
-"host": "dge.go.kr",
-"name": "대구서부교육지원청 누리집(2027 영재교육원 모집 요강)",
-"kind": "공식",
-"cat": "교육청",
-"used": [
-"n75"
-],
-"dated": "",
-"cycle": "w"
-},
-{
-"id": "e35116a79f",
-"url": "https://www.dge.go.kr/dicce/na/ntt/selectNttInfo.do?mi=3252&nttSn=2211601",
-"host": "dge.go.kr",
-"name": "2027. 대구과학영재교육원 영재교육대상자 선발 전형 공고(대구창의융합교육원 공고 제2026-21호, 2026-09-01) — Ⅵ 전형 일정",
-"kind": "공식",
-"cat": "교육청",
-"used": [
-"n75"
-],
-"dated": "2026-11-14",
-"cycle": "w"
-},
-{
 "id": "eb65b9db92",
 "url": "https://www.dge.go.kr/main/",
 "host": "dge.go.kr",
@@ -218,19 +163,6 @@
 "n77"
 ],
 "dated": "2026-07-15",
-"cycle": "w"
-},
-{
-"id": "a7b6ed140e",
-"url": "https://enews.sen.go.kr/news/view.do?bbsSn=190138&step1=3&step2=1",
-"host": "enews.sen.go.kr",
-"name": "서울시교육청 서울 38개 사립초 2026학년도 신입생 원서접수 실시",
-"kind": "공식",
-"cat": "교육청",
-"used": [
-"q-sch-private-elem"
-],
-"dated": "2025-11-06",
 "cycle": "w"
 },
 {
@@ -260,58 +192,6 @@
 "q-csat-day-rules"
 ],
 "dated": "2026-11-07",
-"cycle": "w"
-},
-{
-"id": "15e19e87e7",
-"url": "https://enews.sen.go.kr/news/view.do?bbsSn=192533&step1=3&step2=1",
-"host": "enews.sen.go.kr",
-"name": "서울시교육청 서울 38개 사립초 2027학년도 신입생 원서접수 실시",
-"kind": "공식",
-"cat": "교육청",
-"used": [
-"q-sch-private-elem"
-],
-"dated": "2026-11-10",
-"cycle": "w"
-},
-{
-"id": "4a0742cfee",
-"url": "https://friend.sen.go.kr/cop/bbs/selectArticleDetail.do?bbsId=BBSMSTR_000000000001&nttId=1676&menuNo=4010000&pageIndex=1",
-"host": "friend.sen.go.kr",
-"name": "친구랑 2026학년도 모집 안내(대상 학년)",
-"kind": "공식",
-"cat": "교육청",
-"used": [
-"n00"
-],
-"dated": "",
-"cycle": "w"
-},
-{
-"id": "bc10c4639b",
-"url": "https://www.gbe.kr/ad/na/ntt/selectNttInfo.do?mi=5690&nttSn=1656275",
-"host": "gbe.kr",
-"name": "[안내] 2027학년도 안동교육지원청부설영재교육원 영재교육대상자 선발 공고",
-"kind": "공식",
-"cat": "교육청",
-"used": [
-"n86"
-],
-"dated": "2026-10-19",
-"cycle": "w"
-},
-{
-"id": "3f5dee7504",
-"url": "https://www.gbe.kr/main/na/ntt/selectNttList.do?mi=3439&bbsId=1876",
-"host": "gbe.kr",
-"name": "경북교육청 공지사항",
-"kind": "공식",
-"cat": "교육청",
-"used": [
-"n86"
-],
-"dated": "",
 "cycle": "w"
 },
 {
@@ -377,60 +257,6 @@
 "cycle": "w"
 },
 {
-"id": "f9318325fb",
-"url": "https://gice.gen.go.kr/board.es?mid=a10403020000&bid=0022&act=view&list_no=17423&tag=&nPage=1",
-"host": "gice.gen.go.kr",
-"name": "광주창의융합교육원 영재선발 안내사항 '[공고] 2027학년도 전남광주통합특별시교육청 광주 영재교육원 교육대상자 선발 계획'",
-"kind": "공식",
-"cat": "교육청",
-"used": [
-"n50"
-],
-"dated": "2026-09-10",
-"cycle": "w"
-},
-{
-"id": "c9e173bb1e",
-"url": "https://gice.gen.go.kr/menu.es?mid=a10403010000",
-"host": "gice.gen.go.kr",
-"name": "광주창의융합교육원 '영재선발 소개'",
-"kind": "공식",
-"cat": "교육청",
-"used": [
-"n50",
-"n53"
-],
-"dated": "",
-"cycle": "w"
-},
-{
-"id": "594a21b795",
-"url": "https://www.gne.go.kr/user/bbs/BD_selectBbs.do?q_bbsSn=1464&q_bbsDocNo=1500285",
-"host": "gne.go.kr",
-"name": "경남교육청 2023학년도 소속 26개 영재교육원 안내",
-"kind": "공식",
-"cat": "교육청",
-"used": [
-"n94"
-],
-"dated": "",
-"cycle": "w"
-},
-{
-"id": "c75eddd2b8",
-"url": "https://www.gne.go.kr/www/chamyeo/hakwon/hakwon02/hakwon02_05.jsp",
-"host": "gne.go.kr",
-"name": "경남교육청 학원 교습비 반환 기준 안내(학원법 시행령 별표4)",
-"kind": "공식",
-"cat": "교육청",
-"used": [
-"gneRefund",
-"q-refund"
-],
-"dated": "2026-10-17",
-"cycle": "w"
-},
-{
 "id": "d515761e81",
 "url": "https://www.gne.go.kr/www/information/schoolopen/schoolopen01.jsp",
 "host": "gne.go.kr",
@@ -478,19 +304,6 @@
 "cycle": "w"
 },
 {
-"id": "c6fbb3b620",
-"url": "https://www.goe.go.kr/resource/goe/na/bbs_2675/2026/02/23c460f6-fbdd-443a-8adc-4468f91f55c3.pdf",
-"host": "goe.go.kr",
-"name": "경기도교육청 2026 초등학교 학적 문답집(조기입학·입학연기·취학유예)",
-"kind": "공식",
-"cat": "교육청",
-"used": [
-"q-sch-entry-delay"
-],
-"dated": "",
-"cycle": "w"
-},
-{
 "id": "434f81f202",
 "url": "https://www.goe.go.kr/resource/goe/na/bbs_2675/2026/02/410e7664-15c3-434c-82a0-b6a4ee78eec1.pdf",
 "host": "goe.go.kr",
@@ -510,32 +323,6 @@
 "q-univ-naesin-compare"
 ],
 "dated": "2026-03-01",
-"cycle": "w"
-},
-{
-"id": "b4861b6b21",
-"url": "https://www.goe.go.kr/resource/goe/na/bbs_2675/2026/02/78529f5a-80d1-4b84-bf5e-b6da96f09d30.pdf",
-"host": "goe.go.kr",
-"name": "2026학년도 학교생활기록부 기재요령(중학교)",
-"kind": "공식",
-"cat": "교육청",
-"used": [
-"r-record"
-],
-"dated": "",
-"cycle": "w"
-},
-{
-"id": "b503ae2688",
-"url": "https://www.goe.go.kr/resource/goe/na/bbs_2675/2026/02/cfa17cad-9007-4d4e-8f52-f104d1f651ce.pdf",
-"host": "goe.go.kr",
-"name": "2026학년도 학교생활기록부 기재요령(초등학교)",
-"kind": "공식",
-"cat": "교육청",
-"used": [
-"r-record"
-],
-"dated": "",
 "cycle": "w"
 },
 {
@@ -560,19 +347,6 @@
 "cat": "교육청",
 "used": [
 "q-hs-credit"
-],
-"dated": "",
-"cycle": "w"
-},
-{
-"id": "f80d77991d",
-"url": "https://www.goe.go.kr/resource/goe/na/bbs_2675/2026/05/1d4e385d-9b72-4d67-84b8-50ff8432fca7.pdf",
-"host": "goe.go.kr",
-"name": "2026학년도 교육급여 지원 계획, 경기도교육청",
-"kind": "공식",
-"cat": "교육청",
-"used": [
-"q-hw-edubenefit"
 ],
 "dated": "",
 "cycle": "w"
@@ -605,19 +379,6 @@
 "cycle": "w"
 },
 {
-"id": "2f462df1ff",
-"url": "https://www.goe.go.kr/resource/old/BBSMSTR_000000030136/BBS_202408220418082440.pdf",
-"host": "goe.go.kr",
-"name": "2022 개정 중학교 교육과정 편성·운영 도움자료 Q&A(2022 개정 교육과정 총론 인용), 경기도교육청",
-"kind": "공식",
-"cat": "교육청",
-"used": [
-"q-dir-free"
-],
-"dated": "",
-"cycle": "w"
-},
-{
 "id": "478f051c3e",
 "url": "https://www.goe.go.kr/resource/old/BBSMSTR_000000030136/BBS_202411010914152012.pdf",
 "host": "goe.go.kr",
@@ -628,58 +389,6 @@
 "q-hs-course-change"
 ],
 "dated": "2024-11-01",
-"cycle": "w"
-},
-{
-"id": "2db6f2fa67",
-"url": "https://www.goe.go.kr/resource/old/BBSMSTR_000000030136/BBS_202411281156104370.pdf",
-"host": "goe.go.kr",
-"name": "2025학년도 중학교 입학생 교육과정 이렇게 나아갑니다(경기형 자유학기제와 중학교 교육과정 이야기), 경기도교육청",
-"kind": "공식",
-"cat": "교육청",
-"used": [
-"q-dir-free"
-],
-"dated": "",
-"cycle": "w"
-},
-{
-"id": "c607faf15c",
-"url": "https://www.goe.go.kr/resource/old/BBSMSTR_000000030136/BBS_202501060143446932.pdf",
-"host": "goe.go.kr",
-"name": "경기도교육청 경기도 초등 학적 길라잡이(조기입학·입학연기·취학유예 절차)",
-"kind": "공식",
-"cat": "교육청",
-"used": [
-"q-sch-entry-delay"
-],
-"dated": "",
-"cycle": "w"
-},
-{
-"id": "24227c450d",
-"url": "https://www.goe.go.kr/resource/old/BBSMSTR_000000030137/BBS_202402210923451951.pdf",
-"host": "goe.go.kr",
-"name": "2024 경기영재교육 실무편람",
-"kind": "공식",
-"cat": "교육청",
-"used": [
-"r-record"
-],
-"dated": "",
-"cycle": "w"
-},
-{
-"id": "c901a52a7e",
-"url": "https://www.goe.go.kr/resource/old/BBSMSTR_000000030137/BBS_202502210147077510.pdf",
-"host": "goe.go.kr",
-"name": "경기도교육청 2025 학교장허가 교외체험학습 및 교환학습 운영 지침",
-"kind": "공식",
-"cat": "교육청",
-"used": [
-"q-g3-after-school"
-],
-"dated": "",
 "cycle": "w"
 },
 {
@@ -694,97 +403,6 @@
 "r-20sci"
 ],
 "dated": "2026-11-07",
-"cycle": "w"
-},
-{
-"id": "2c7d66c281",
-"url": "https://www.goedy.kr/goedy/na/ntt/selectNttInfo.do?mi=10312&bbsId=10220&nttSn=1684510",
-"host": "goedy.kr",
-"name": "동두천양주교육지원청 2027 영재교육원 영재교육대상자 선발 공고(PDF)",
-"kind": "공식",
-"cat": "교육청",
-"used": [
-"n16"
-],
-"dated": "2026-09-14",
-"cycle": "w"
-},
-{
-"id": "b2833ad08f",
-"url": "https://www.goedy.kr/goedy/na/ntt/selectNttInfo.do?mi=10312&bbsId=10220&nttSn=1688584",
-"host": "goedy.kr",
-"name": "동두천양주교육지원청 영재교육원 공지 '선교육 후선발 과정평가 진행 알림'",
-"kind": "공식",
-"cat": "교육청",
-"used": [
-"n16"
-],
-"dated": "2026-10-26",
-"cycle": "w"
-},
-{
-"id": "59405d33cc",
-"url": "https://www.goedy.kr/goedy/na/ntt/selectNttInfo.do?nttSn=1688584&mi=10312",
-"host": "goedy.kr",
-"name": "과정평가 진행 알림(2026-10-26)",
-"kind": "공식",
-"cat": "교육청",
-"used": [
-"n16"
-],
-"dated": "",
-"cycle": "w"
-},
-{
-"id": "09d6c51ef3",
-"url": "https://www.goedy.kr/goedy/na/ntt/selectNttList.do?mi=10224&bbsId=10174",
-"host": "goedy.kr",
-"name": "동두천양주교육지원청 공지사항",
-"kind": "공식",
-"cat": "교육청",
-"used": [
-"n16"
-],
-"dated": "",
-"cycle": "w"
-},
-{
-"id": "6d9935d65c",
-"url": "https://www.goegm.kr/goegm/na/ntt/selectNttList.do?mi=6012&bbsId=4317",
-"host": "goegm.kr",
-"name": "광명교육지원청 부설영재교육원 공지사항",
-"kind": "공식",
-"cat": "교육청",
-"used": [
-"n17"
-],
-"dated": "2026-09-14",
-"cycle": "w"
-},
-{
-"id": "1f6309dcac",
-"url": "https://www.goesn.kr/goesn/cm/cntnts/cntntsView.do?mi=23588&cntntsId=4376",
-"host": "goesn.kr",
-"name": "성남교육지원청 영재교육원 소개",
-"kind": "공식",
-"cat": "교육청",
-"used": [
-"n17"
-],
-"dated": "",
-"cycle": "w"
-},
-{
-"id": "6f1f977cfb",
-"url": "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?mi=23589&bbsId=17863&nttSn=1955054",
-"host": "goesn.kr",
-"name": "성남교육지원청 영재교육원 공지사항(2026-09-11 게시 — 2027학년도 선발 요강)",
-"kind": "공식",
-"cat": "교육청",
-"used": [
-"n17"
-],
-"dated": "2026-11-13",
 "cycle": "w"
 },
 {
@@ -862,19 +480,6 @@
 "cycle": "w"
 },
 {
-"id": "9ccbc15e68",
-"url": "https://gwcce.gwe.go.kr/sub/info.do?m=051003&s=gwcce",
-"host": "gwcce.gwe.go.kr",
-"name": "춘천교육지원청 영재교육원 학칙",
-"kind": "공식",
-"cat": "교육청",
-"used": [
-"n45"
-],
-"dated": "",
-"cycle": "w"
-},
-{
 "id": "fe61b08117",
 "url": "https://www.gwe.go.kr/main/bbs/list.do?key=m2307210583685",
 "host": "gwe.go.kr",
@@ -941,19 +546,6 @@
 "cycle": "w"
 },
 {
-"id": "49ce3d4360",
-"url": "https://gwgned.gwe.go.kr/boardCnts/list.do?boardID=100599&m=100802&s=gwgned",
-"host": "gwgned.gwe.go.kr",
-"name": "강릉교육지원청 부설 영재교육원 공지사항",
-"kind": "공식",
-"cat": "교육청",
-"used": [
-"n45"
-],
-"dated": "2026-10-09",
-"cycle": "w"
-},
-{
 "id": "781cc82632",
 "url": "https://highschool.gne.go.kr/s10/hsa/admission/processSchedule.do",
 "host": "highschool.gne.go.kr",
@@ -1002,25 +594,10 @@
 "kind": "공식",
 "cat": "교육청",
 "used": [
-"eo",
-"pen27e",
-"r-once"
+"pen27e"
 ],
 "dated": "2026-09-01",
-"cycle": "w"
-},
-{
-"id": "21f93f5955",
-"url": "https://home.pen.go.kr/haeundae/na/ntt/selectNttList.do?mi=11419&bbsId=3550",
-"host": "home.pen.go.kr",
-"name": "중입 배정 공지사항, 부산광역시해운대교육지원청",
-"kind": "공식",
-"cat": "교육청",
-"used": [
-"q-sch-assign"
-],
-"dated": "2026-01-19",
-"cycle": "w"
+"cycle": "m"
 },
 {
 "id": "4b9a92788a",
@@ -1078,7 +655,7 @@
 "id": "997cb8ad04",
 "url": "https://home.pen.go.kr/hischool/cm/cntnts/cntntsView.do?mi=12734&cntntsId=1847",
 "host": "home.pen.go.kr",
-"name": "후기고(특목고, 자사고, 학교장전형고), 부산광역시교육청 고입포털",
+"name": "부산광역시교육청 고입포털 후기고(특목고·자사고·학교장전형고) 안내",
 "kind": "공식",
 "cat": "교육청",
 "used": [
@@ -1157,35 +734,6 @@
 "cycle": "w"
 },
 {
-"id": "a819065bef",
-"url": "https://home.pen.go.kr/nambu/na/ntt/selectNttList.do?mi=13804&bbsId=3852",
-"host": "home.pen.go.kr",
-"name": "2027학년도 중학교 입학 배정 시행계획(2·15쪽 — 중학교 배정 공지사항 12번 글), 부산광역시남부교육지원청",
-"kind": "공식",
-"cat": "교육청",
-"used": [
-"q-sch-assign"
-],
-"dated": "2026-12-05",
-"cycle": "w"
-},
-{
-"id": "727b4fd92b",
-"url": "https://home.pen.go.kr/talent/cm/cntnts/cntntsView.do?mi=11299&cntntsId=412",
-"host": "home.pen.go.kr",
-"name": "부산교육청 AI정보영재교육원 2027학년도 선발 안내 — 부산교육청 소속 영재교육기관 지원 유의사항",
-"kind": "공식",
-"cat": "교육청",
-"used": [
-"q-eo-class",
-"q-eo-quit",
-"q-eo-sw",
-"r-one-center"
-],
-"dated": "2026-12-04",
-"cycle": "w"
-},
-{
 "id": "4bcbda4b22",
 "url": "https://home.pen.go.kr/talent/main.do",
 "host": "home.pen.go.kr",
@@ -1197,46 +745,6 @@
 ],
 "dated": "2026-09-01",
 "cycle": "m"
-},
-{
-"id": "0d866a1696",
-"url": "https://home.pen.go.kr/talent/na/ntt/selectNttList.do?mi=11308&bbsId=3182",
-"host": "home.pen.go.kr",
-"name": "AI정보영재교육원 공지(2027학년도 전형요강)",
-"kind": "공식",
-"cat": "교육청",
-"used": [
-"eo"
-],
-"dated": "",
-"cycle": "m"
-},
-{
-"id": "4fd1668e1d",
-"url": "https://home.pen.go.kr/upload/bukbu/na/bbs_3742/ntt_872805/doc_f4a5v286f-eav76-4ev6e-bfv30-c1a1vefeav9dce_v2909.pdf",
-"host": "home.pen.go.kr",
-"name": "2025학년도 부산광역시교육청 영재교육원 영재교육대상자 선발전형 요강(북부영재교육원 게시본)",
-"kind": "공식",
-"cat": "교육청",
-"used": [
-"q-eo-class",
-"q-eo-recommend"
-],
-"dated": "2024-09-02",
-"cycle": "w"
-},
-{
-"id": "0ea68d0eda",
-"url": "https://home.pen.go.kr/upload/haeundae/na/bbs_3550/ntt_801859/doc_cbb6v2733-38vab-49v03-b0v14-be12vdfe8vd9cd_v8571.pdf",
-"host": "home.pen.go.kr",
-"name": "2024학년도 중학교 입학배정 시행 계획, 부산광역시해운대교육지원청",
-"kind": "공식",
-"cat": "교육청",
-"used": [
-"q-sch-assign"
-],
-"dated": "",
-"cycle": "w"
 },
 {
 "id": "2837cbcbe6",
@@ -1255,35 +763,15 @@
 "id": "848974ae6d",
 "url": "https://home.pen.go.kr/upload/talent/na/bbs_3182/ntt_940918/doc_5c42v59e9-0dv61-40v8b-84ve1-c82ev4797vb8f4_v7674.pdf",
 "host": "home.pen.go.kr",
-"name": "2026학년도 부산광역시교육청 영재교육원 영재교육대상자 선발 추진 계획(요약본), 부산광역시교육청 디지털미래교육과",
+"name": "부산교육청 2026학년도 영재교육대상자 선발 계획",
 "kind": "공식",
 "cat": "교육청",
 "used": [
-"eo",
-"pen-gifted",
 "pen26",
-"penEo",
-"q-eo-class",
-"q-eo-prep",
-"q-eo-recommend",
-"q-eo-sw",
-"q-eo-when"
+"penEo"
 ],
 "dated": "2025-09-01",
-"cycle": "w"
-},
-{
-"id": "f75405a0fd",
-"url": "https://ice.go.kr/ice/na/ntt/selectNttList.do?mi=11765&bbsId=1680",
-"host": "ice.go.kr",
-"name": "'2027학년도 인천광역시교육청 영재교육대상자 선발 학부모 설명회 안내자료(GED)'(인천광역시교육청 창의융합교육 알림방, 2026-10-29) — 선교육후선발 외 과정 선발 일정",
-"kind": "공식",
-"cat": "교육청",
-"used": [
-"n09"
-],
-"dated": "2026-11-14",
-"cycle": "w"
+"cycle": "m"
 },
 {
 "id": "9597a8e753",
@@ -1313,19 +801,6 @@
 ],
 "dated": "",
 "cycle": "m"
-},
-{
-"id": "735311d063",
-"url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=12775&bbsId=1482",
-"host": "ice.go.kr",
-"name": "인천광역시교육청 공지 7511 '2027학년도 인천광역시교육청 영재교육대상자 선발 안내'(융합인재교육과, 2026-10-14)",
-"kind": "공식",
-"cat": "교육청",
-"used": [
-"n09"
-],
-"dated": "2026-11-14",
-"cycle": "w"
 },
 {
 "id": "351e0b5b99",
@@ -1525,32 +1000,6 @@
 "cycle": "w"
 },
 {
-"id": "018941d198",
-"url": "https://kwthe.gwe.go.kr/boardCnts/list.do?boardID=2519&m=100801&s=kwthe",
-"host": "kwthe.gwe.go.kr",
-"name": "동해교육지원청 영재교육 교육자료실",
-"kind": "공식",
-"cat": "교육청",
-"used": [
-"n45"
-],
-"dated": "2026-10-12",
-"cycle": "w"
-},
-{
-"id": "2de6bc244e",
-"url": "https://majeong-e.goepj.kr/majeong-e/na/ntt/selectNttList.do?mi=8035&bbsId=5550",
-"host": "majeong-e.goepj.kr",
-"name": "2027 모집요강 안내(파주 마정초 게시판, 2026-07-23)",
-"kind": "공식",
-"cat": "교육청",
-"used": [
-"n08"
-],
-"dated": "",
-"cycle": "w"
-},
-{
 "id": "3a14dd88a5",
 "url": "https://mped.jne.go.kr/data/attach_data/muan/mped/k2board/na/bbs_10379/ntt_1800756706/doc_78d0v4bea=87vbc=47v1e=a8v5d=b230v0802v8074_v9813.pdf",
 "host": "mped.jne.go.kr",
@@ -1564,85 +1013,18 @@
 "cycle": "w"
 },
 {
-"id": "c9be99aafd",
-"url": "https://office.jbedu.kr/gce/M01060802/view/6932713.do",
-"host": "office.jbedu.kr",
-"name": "고창교육지원청영재교육원 '2027학년도 영재교육대상자 선발공고 안내'",
-"kind": "공식",
-"cat": "교육청",
-"used": [
-"n54"
-],
-"dated": "2026-10-06",
-"cycle": "w"
-},
-{
-"id": "91b9d9ddac",
-"url": "https://office.jbedu.kr/jbgse/M010601/view/6933158.do",
-"host": "office.jbedu.kr",
-"name": "군산교육지원청영재교육원 '2027학년도 영재교육대상자 모집 요강'",
-"kind": "공식",
-"cat": "교육청",
-"used": [
-"n54"
-],
-"dated": "2026-10-06",
-"cycle": "w"
-},
-{
-"id": "198bdbd844",
-"url": "https://org.jje.go.kr/cisec/index.jje",
-"host": "org.jje.go.kr",
-"name": "2027학년도 제주융합과학연구원 영재교육원 영재교육대상자 전형 계획 공고(공고 제2026-10호) — 3. 추진 일정",
-"kind": "공식",
-"cat": "교육청",
-"used": [
-"n67"
-],
-"dated": "2026-11-14",
-"cycle": "w"
-},
-{
-"id": "2dc917f95d",
-"url": "https://www.pen.go.kr/dep08/na/ntt/selectNttInfo.do?mi=31184&bbsId=2555&nttSn=1179617",
-"host": "pen.go.kr",
-"name": "부산광역시교육청 2027학년도 영재교육원 영재교육대상자 선발 전형 요강(통합본)",
-"kind": "공식",
-"cat": "교육청",
-"used": [
-"eo",
-"q-eo-quit"
-],
-"dated": "2026-09-07",
-"cycle": "w"
-},
-{
 "id": "77d70310b1",
 "url": "https://www.pen.go.kr/dep08/na/ntt/selectNttList.do?mi=31184&bbsId=2555",
 "host": "pen.go.kr",
-"name": "부산광역시교육청 디지털미래교육과 영재교육 공지사항(2027학년도 선발 모집 요강 게시 2026.9.7.)",
+"name": "부산교육청 영재교육 공지(2027학년도 요강 게시)",
 "kind": "공식",
 "cat": "교육청",
 "used": [
 "OFFICIAL_LINKS",
-"pen27",
-"q-eo-class"
+"pen27"
 ],
 "dated": "2026-10-18",
-"cycle": "w"
-},
-{
-"id": "f3affffaed",
-"url": "https://www.pen.go.kr/main/cm/cntnts/cntntsView.do?mi=31768&cntntsId=549",
-"host": "pen.go.kr",
-"name": "부산광역시교육청 불법사교육 신고 안내",
-"kind": "공식",
-"cat": "교육청",
-"used": [
-"q-hw-overcharge"
-],
-"dated": "",
-"cycle": "w"
+"cycle": "m"
 },
 {
 "id": "a6b2044e0c",
@@ -1680,7 +1062,6 @@
 "kind": "공식",
 "cat": "교육청",
 "used": [
-"q-dir-free",
 "q-hs-attend",
 "q-sch-grade",
 "q-sch-test-ratio"
@@ -1699,7 +1080,6 @@
 "fl",
 "penHs",
 "penhs26",
-"q-dir-free",
 "q-hs-attend",
 "q-hs-autonomous",
 "q-hs-when",
@@ -1783,32 +1163,6 @@
 "cycle": "w"
 },
 {
-"id": "472be2f984",
-"url": "https://school.busanedu.net/upload/contents/cntnts/1781763162796_87279655141025903.hwp",
-"host": "school.busanedu.net",
-"name": "2027학년도 부산국제중학교 신입생 입학전형요강(학교 누리집 한글 파일) — Ⅳ 전형 일정",
-"kind": "공식",
-"cat": "교육청",
-"used": [
-"n102"
-],
-"dated": "2026-11-07",
-"cycle": "w"
-},
-{
-"id": "5b4bd2d4c3",
-"url": "https://school.cbe.go.kr/_cmm/fileDownload/sangjincho-e/M010302/96dfd8ce5520b4e5f454db1787c4c688",
-"host": "school.cbe.go.kr",
-"name": "2027. 충북교육연구정보원부설영재교육원 영재교육대상자 모집 안내 가정통신문(상진초등학교 공지 재게시)",
-"kind": "공식",
-"cat": "교육청",
-"used": [
-"n35"
-],
-"dated": "2026-11-13",
-"cycle": "w"
-},
-{
 "id": "366e7b7d3f",
 "url": "https://school.cbe.go.kr/cbs-h/M0103/",
 "host": "school.cbe.go.kr",
@@ -1885,32 +1239,6 @@
 "n37"
 ],
 "dated": "",
-"cycle": "w"
-},
-{
-"id": "b3a59eef51",
-"url": "https://school.cbe.go.kr/dongseong-m/M010301/view/5847323",
-"host": "school.cbe.go.kr",
-"name": "충북대 과학영재교육원 2027 상반기 선교육대상자 선발 안내(충북 중학교 게시, 2026-09-30)",
-"kind": "공식",
-"cat": "교육청",
-"used": [
-"n39"
-],
-"dated": "2026-11-14",
-"cycle": "w"
-},
-{
-"id": "da91e06a44",
-"url": "https://school.cbe.go.kr/sangjincho-e/M010302/list",
-"host": "school.cbe.go.kr",
-"name": "상진초 공지사항(2027 영재교육원 공고문 재게시)",
-"kind": "공식",
-"cat": "교육청",
-"used": [
-"n35"
-],
-"dated": "2026-10-07",
 "cycle": "w"
 },
 {
@@ -2044,19 +1372,6 @@
 "cycle": "w"
 },
 {
-"id": "c7198f5055",
-"url": "https://school.jbedu.kr/jeonjuedu/M01030701/view/6937190.do",
-"host": "school.jbedu.kr",
-"name": "전주교육지원청영재교육원 2027 선발 안내",
-"kind": "공식",
-"cat": "교육청",
-"used": [
-"n54"
-],
-"dated": "",
-"cycle": "w"
-},
-{
 "id": "a1cf27864f",
 "url": "https://school.jbedu.kr/sangsan/M010405/",
 "host": "school.jbedu.kr",
@@ -2067,19 +1382,6 @@
 "n57"
 ],
 "dated": "2026-11-15",
-"cycle": "w"
-},
-{
-"id": "63dd1bc2ca",
-"url": "https://school.jje.go.kr/jeju-s/na/ntt/selectNttInfo.do?mi=108132&bbsId=120371&nttSn=40742940",
-"host": "school.jje.go.kr",
-"name": "2027학년도 제주과학고등학교 영재교육원 영재교육대상자 전형 계획 공고(공고 제2026-23호, 제주과학고 누리집 영재교육원 › 공지사항) — 7. 발표 및 등록",
-"kind": "공식",
-"cat": "교육청",
-"used": [
-"n67"
-],
-"dated": "2026-11-17",
 "cycle": "w"
 },
 {
@@ -2109,19 +1411,6 @@
 "cycle": "w"
 },
 {
-"id": "dec4a7ddfd",
-"url": "https://school.jje.go.kr/jeju-s/na/ntt/selectNttList.do?mi=108132&bbsId=120371",
-"host": "school.jje.go.kr",
-"name": "제주과학고 영재교육원 공지 목록",
-"kind": "공식",
-"cat": "교육청",
-"used": [
-"n67"
-],
-"dated": "",
-"cycle": "w"
-},
-{
 "id": "3235b8c694",
 "url": "https://school.use.go.kr/ushs-h/M010301/",
 "host": "school.use.go.kr",
@@ -2132,34 +1421,6 @@
 "n82"
 ],
 "dated": "2026-10-26",
-"cycle": "w"
-},
-{
-"id": "b33c39b487",
-"url": "https://www.seit.kr/sub01_06_02.html",
-"host": "seit.kr",
-"name": "과학영재교육원 공동누리집 명단(영남·제주권)",
-"kind": "공식",
-"cat": "교육청",
-"used": [
-"n80"
-],
-"dated": "",
-"cycle": "w"
-},
-{
-"id": "662a26f1d4",
-"url": "https://www.seit.kr/sub01_06_03.html",
-"host": "seit.kr",
-"name": "과학영재교육원 공동누리집 명단(충청·호남)",
-"kind": "공식",
-"cat": "교육청",
-"used": [
-"n31",
-"n34",
-"n39"
-],
-"dated": "",
 "cycle": "w"
 },
 {
@@ -2272,115 +1533,6 @@
 "cycle": "w"
 },
 {
-"id": "1179c975d3",
-"url": "https://ssei.sen.go.kr/sge/fus/MI000000000000000009/board/BO00000122/ctgynone/list0010v.do",
-"host": "ssei.sen.go.kr",
-"name": "서울영재교육 영재선발 요강(2027 요강 게시)",
-"kind": "공식",
-"cat": "교육청",
-"used": [
-"n00"
-],
-"dated": "",
-"cycle": "w"
-},
-{
-"id": "10f88ad88c",
-"url": "https://ssei.sen.go.kr/sge/fus/MI000000000000000022/board/BO00000124/ctgynone/view0010v.do?board_seq=987",
-"host": "ssei.sen.go.kr",
-"name": "서울영재교육 2027학년도 GED 지원 안내",
-"kind": "공식",
-"cat": "교육청",
-"used": [
-"n00"
-],
-"dated": "",
-"cycle": "w"
-},
-{
-"id": "a3fb5ec9b3",
-"url": "https://ssei.sen.go.kr/sge/fus/MI000000000000000047/html/cont0010v.do",
-"host": "ssei.sen.go.kr",
-"name": "서울시교육청 대학부설 영재교육원 안내",
-"kind": "공식",
-"cat": "교육청",
-"used": [
-"n05",
-"n06",
-"n07",
-"n08",
-"n23",
-"n24"
-],
-"dated": "",
-"cycle": "w"
-},
-{
-"id": "f1ba9ea3e9",
-"url": "https://ssei.sen.go.kr/sge/fus/MI000000000000000049/html/cont0010v.do",
-"host": "ssei.sen.go.kr",
-"name": "영재교육대상자 선발 방법(2027 선발 시기)",
-"kind": "공식",
-"cat": "교육청",
-"used": [
-"n00"
-],
-"dated": "",
-"cycle": "w"
-},
-{
-"id": "427494796a",
-"url": "https://ssei.sen.go.kr/sge/fus/file/down0010f.do?attach_file_id=4034&file_seq=1&alias_name=20260919045052465_1",
-"host": "ssei.sen.go.kr",
-"name": "(동부 초등)2027학년도 동부교육지원청영재교육원 영재교육대상자 모집요강(공고용) — 서울영재교육 영재선발 요강 게시판",
-"kind": "공식",
-"cat": "교육청",
-"used": [
-"n00"
-],
-"dated": "2026-11-14",
-"cycle": "w"
-},
-{
-"id": "a96aff872c",
-"url": "https://ssei.sen.go.kr/sge/fus/file/down0010f.do?attach_file_id=4035&file_seq=1&alias_name=20260919045136613_1",
-"host": "ssei.sen.go.kr",
-"name": "2027학년도 동부교육지원청영재교육원 초·중등 영재교육대상자 모집요강(2026-09-18 공고) — 선발 일정·날짜별 일정",
-"kind": "공식",
-"cat": "교육청",
-"used": [
-"n00"
-],
-"dated": "2026-11-14",
-"cycle": "w"
-},
-{
-"id": "c0d9918054",
-"url": "https://suningukje-m.gne.go.kr/suningukje-m/cm/cntnts/cntntsView.do?mi=256570&cntntsId=6969",
-"host": "suningukje-m.gne.go.kr",
-"name": "2027학년도 선인국제중학교 신입생 입학전형요강(학교 누리집 입학요강 화면) — 4·5쪽 모집 요강 안내",
-"kind": "공식",
-"cat": "교육청",
-"used": [
-"n103"
-],
-"dated": "2026-12-05",
-"cycle": "w"
-},
-{
-"id": "126f9ba5e6",
-"url": "https://suningukje-m.gne.go.kr/suningukje-m/main.do",
-"host": "suningukje-m.gne.go.kr",
-"name": "선인국제중 누리집",
-"kind": "공식",
-"cat": "교육청",
-"used": [
-"n103"
-],
-"dated": "",
-"cycle": "w"
-},
-{
 "id": "d2fffb2283",
 "url": "https://use.go.kr/jinhak/highSchool/highSchool_2.jsp",
 "host": "use.go.kr",
@@ -2392,71 +1544,6 @@
 "n84"
 ],
 "dated": "2026-11-05",
-"cycle": "w"
-},
-{
-"id": "26d8f252ee",
-"url": "https://use.go.kr/user/bbs/BD_selectBbsList.do?q_bbsSn=1566&q_searchKeyTy=ttl___1002&q_searchVal=%EC%98%81%EC%9E%AC",
-"host": "use.go.kr",
-"name": "울산교육청 공고 제2026-418호 '2027학년도 울산 영재교육대상자 1차 선발 공고'(2026-10-06) — Ⅱ. 선발 과정 2. 전형 일정(공식 스캔 PDF)",
-"kind": "공식",
-"cat": "교육청",
-"used": [
-"n81"
-],
-"dated": "2026-11-15",
-"cycle": "w"
-},
-{
-"id": "dd5c49d58c",
-"url": "https://www.use.go.kr/",
-"host": "use.go.kr",
-"name": "울산교육청 2027 영재교육대상자 1차 선발 공고(제2026-418호)",
-"kind": "공식",
-"cat": "교육청",
-"used": [
-"n81"
-],
-"dated": "",
-"cycle": "w"
-},
-{
-"id": "e166cbf7de",
-"url": "https://wded.jne.go.kr/yd-cheongsan_ms/main.do?sysId=yd-cheongsan_ms",
-"host": "wded.jne.go.kr",
-"name": "2027학년도 전남창의융합영재교육원 영재교육대상자 선발 공고(공고 제2026–28호, 2026-10-08) — 전형 방법 및 일정(학교 공지 재게시)",
-"kind": "공식",
-"cat": "교육청",
-"used": [
-"n61"
-],
-"dated": "2026-11-14",
-"cycle": "w"
-},
-{
-"id": "6e5899faa2",
-"url": "https://wjgift.gwe.go.kr/boardCnts/list.do?boardID=99694&m=0201&s=kwwjegp",
-"host": "wjgift.gwe.go.kr",
-"name": "원주교육지원청 영재교육원 공지사항",
-"kind": "공식",
-"cat": "교육청",
-"used": [
-"n45"
-],
-"dated": "2026-10-13",
-"cycle": "w"
-},
-{
-"id": "191c1aed07",
-"url": "https://wjgift.gwe.go.kr/boardCnts/view.do?boardID=99694&boardSeq=7716897&lev=0&m=0201&s=kwwjegp",
-"host": "wjgift.gwe.go.kr",
-"name": "2027학년도 원주교육지원청부설영재교육원 영재교육대상자 선발 전형 운영 계획(공식 HWP — 최종 선발 공고 글 첨부)",
-"kind": "공식",
-"cat": "교육청",
-"used": [
-"n45"
-],
-"dated": "2026-11-26",
 "cycle": "w"
 },
 {
@@ -2473,97 +1560,6 @@
 "cycle": "m"
 },
 {
-"id": "1bc6911120",
-"url": "https://www.ansan.go.kr/",
-"host": "ansan.go.kr",
-"name": "한양대ERICA 영재교육원 2027학년도 신입생 모집 요강 — 3. 선발 진행 과정(2026-09-16 공고, 공식 PDF · 글 자동 대조 통과)",
-"kind": "공식",
-"cat": "기타",
-"used": [
-"n27"
-],
-"dated": "2026-10-26",
-"cycle": "m"
-},
-{
-"id": "e87fc7f493",
-"url": "https://www.ansan.go.kr/www/common/bbs/selectPageListBbs.do?bbs_code=B0214&sch_type=sj&sch_text=%EC%98%81%EC%9E%AC%EA%B5%90%EC%9C%A1%EC%9B%90",
-"host": "ansan.go.kr",
-"name": "한양대ERICA 영재교육원 2027학년도 신입생 모집 요강 — 3. 선발 진행 과정(2026-09-16 공고, 공식 PDF · 글 자동 대조 통과)",
-"kind": "기타",
-"cat": "기타",
-"used": [
-"n27"
-],
-"dated": "2026-10-26",
-"cycle": "m"
-},
-{
-"id": "934153f8a8",
-"url": "https://apps.apple.com/us/app/%EC%BB%A4%EB%A6%AC%EC%96%B4%EB%84%B7/id590413285",
-"host": "apps.apple.com",
-"name": "커리어넷 공식 앱(App Store, 판매자 KRIVET·한국직업능력연구원)",
-"kind": "공식",
-"cat": "기타",
-"used": [
-"q-dir-test"
-],
-"dated": "2025-12-19",
-"cycle": "m"
-},
-{
-"id": "7a9e995c26",
-"url": "https://clik.nanet.go.kr/clikr-collection/policyinfo/202/1010/2025/CLIKC1971683520105534_attach_2.pdf",
-"host": "clik.nanet.go.kr",
-"name": "2025 초·중·고 학생 교육비 지원 안내, 교육부",
-"kind": "공식",
-"cat": "기타",
-"used": [
-"q-hw-edubenefit"
-],
-"dated": "",
-"cycle": "m"
-},
-{
-"id": "3bcc9fe0f8",
-"url": "https://www.cncae.go.kr/main/search.do?searchKeyword=%EC%98%81%EC%9E%AC",
-"host": "cncae.go.kr",
-"name": "2027년 천안교육지원청영재교육원 교육대상자 선발 요강(천안교육지원청 누리집 교육마당 › 영재교육원, 2026-10-02)",
-"kind": "기타",
-"cat": "기타",
-"used": [
-"n40"
-],
-"dated": "2026-11-15",
-"cycle": "m"
-},
-{
-"id": "7b3726f02f",
-"url": "https://ctysc.gidea.co.kr",
-"host": "ctysc.gidea.co.kr",
-"name": "국립창원대 과학영재교육원 선발 누리집(모집요강·공지)",
-"kind": "공식",
-"cat": "기타",
-"used": [
-"n105"
-],
-"dated": "",
-"cycle": "m"
-},
-{
-"id": "18b5b29b6d",
-"url": "https://ctysc.gidea.co.kr/main/ipsi/handbook.action?no=18",
-"host": "ctysc.gidea.co.kr",
-"name": "2027학년도 국립창원대학교 과학영재교육원 심화·전공사사·중등사사과정(영재이수자·일반학생전형) 신입생 모집 요강 — 선발 일정",
-"kind": "기타",
-"cat": "기타",
-"used": [
-"n105"
-],
-"dated": "2026-11-18",
-"cycle": "m"
-},
-{
 "id": "963c70cfb7",
 "url": "https://daeil.or.kr/hosts/daeil.or.kr/link_doc/2027_admission_guide.pdf",
 "host": "daeil.or.kr",
@@ -2574,45 +1570,6 @@
 "n03"
 ],
 "dated": "2026-11-15",
-"cycle": "m"
-},
-{
-"id": "313f4b5ad4",
-"url": "https://doi.org/10.1001/jamapediatrics.2019.3176",
-"host": "doi.org",
-"name": "Adelantado-Renau 외 2019, 화면 미디어 사용과 학업 성취 메타분석(JAMA Pediatrics, doi:10.1001/jamapediatrics.2019.3176)",
-"kind": "기타",
-"cat": "기타",
-"used": [
-"q-life-phone-grades"
-],
-"dated": "2026-10-27",
-"cycle": "m"
-},
-{
-"id": "167b4dfea6",
-"url": "https://doi.org/10.1136/bjsports-2017-098136",
-"host": "doi.org",
-"name": "Singh 외 2019, 신체활동 중재와 인지·학업 성취 체계적 검토(Br J Sports Med 53(10):640)",
-"kind": "기타",
-"cat": "기타",
-"used": [
-"q-life-exercise-study"
-],
-"dated": "2026-10-27",
-"cycle": "m"
-},
-{
-"id": "f60b93afe9",
-"url": "https://doi.org/10.3390/educsci14080906",
-"host": "doi.org",
-"name": "Böttger·Zierer 2024, To Ban or Not to Ban?(Education Sciences 14(8):906, doi:10.3390/educsci14080906)",
-"kind": "기타",
-"cat": "기타",
-"used": [
-"q-life-school-phone-ban"
-],
-"dated": "2026-10-27",
 "cycle": "m"
 },
 {
@@ -2629,19 +1586,6 @@
 "cycle": "m"
 },
 {
-"id": "4e956c4d44",
-"url": "https://educationendowmentfoundation.org.uk/projects-and-evaluation/projects/magic-breakfast",
-"host": "educationendowmentfoundation.org.uk",
-"name": "Education Endowment Foundation, Magic Breakfast 무작위 실험 평가(2016, 2019-12 수정)",
-"kind": "기타",
-"cat": "기타",
-"used": [
-"q-life-breakfast"
-],
-"dated": "2026-10-27",
-"cycle": "m"
-},
-{
 "id": "ce09bd7c8d",
 "url": "https://www.edurang.net/course/na/ntt/selectNttInfo.do?mi=41274&bbsId=1611&nttSn=1307337",
 "host": "edurang.net",
@@ -2652,32 +1596,6 @@
 "n30"
 ],
 "dated": "2026-11-05",
-"cycle": "m"
-},
-{
-"id": "54f52a2bd8",
-"url": "https://eprints.whiterose.ac.uk/id/eprint/85828/",
-"host": "eprints.whiterose.ac.uk",
-"name": "Adolphus·Lawton·Dye 2013, 아침식사와 아동·청소년 행동·학업 체계적 검토(Front Hum Neurosci 7:425)",
-"kind": "기타",
-"cat": "기타",
-"used": [
-"q-life-breakfast"
-],
-"dated": "2026-10-27",
-"cycle": "m"
-},
-{
-"id": "8de97bc4db",
-"url": "https://forrt.org/flora-replication-atlas/doi/10.1086/691462/",
-"host": "forrt.org",
-"name": "FLoRA 재현 기록: Ward 외 2017 'Brain Drain' — Ruiz Pardo·Minda 2022(Acta Psychologica, doi:10.1016/j.actpsy.2022.103717) 재현 실",
-"kind": "기타",
-"cat": "기타",
-"used": [
-"q-life-phone-grades"
-],
-"dated": "2026-10-27",
 "cycle": "m"
 },
 {
@@ -2720,71 +1638,6 @@
 "cycle": "m"
 },
 {
-"id": "19435813b6",
-"url": "https://ifn.se/en/publications/scientific-articles-in-english/2020/2020-56",
-"host": "ifn.se",
-"name": "Kessel 외 2020, 스웨덴 학교 휴대폰 금지 효과(Econ Educ Rev 77, doi:10.1016/j.econedurev.2020.102009)",
-"kind": "기타",
-"cat": "기타",
-"used": [
-"q-life-school-phone-ban"
-],
-"dated": "2026-10-27",
-"cycle": "m"
-},
-{
-"id": "1c2da34430",
-"url": "https://www.index.go.kr/unify/idx-info.do?idxCd=3061",
-"host": "index.go.kr",
-"name": "e-나라지표: 스마트폰 과의존위험군 비율(국가승인통계 제120019호)",
-"kind": "공식",
-"cat": "기타",
-"used": [
-"q-life-phone-grades"
-],
-"dated": "2026-10-27",
-"cycle": "m"
-},
-{
-"id": "6e68ef0381",
-"url": "https://www.isepclub.com/NEW/bbs/iusboard_data/new_notice/1791853952.pdf",
-"host": "isepclub.com",
-"name": "2027학년도 중3 사사과정 과학영재 선발 모집요강(2026-10-13 공고) 선발 일정",
-"kind": "공식",
-"cat": "기타",
-"used": [
-"n14"
-],
-"dated": "2026-11-15",
-"cycle": "m"
-},
-{
-"id": "f84b7a91c7",
-"url": "https://www.isepclub.com/isep/secon_A/files/2027_guideline_A.pdf",
-"host": "isepclub.com",
-"name": "2027 중등 심화 모집요강(PDF)",
-"kind": "공식",
-"cat": "기타",
-"used": [
-"n14"
-],
-"dated": "",
-"cycle": "m"
-},
-{
-"id": "ef1748fdb6",
-"url": "https://www.isepclub.com/selection/files/2027_guideline_C.pdf",
-"host": "isepclub.com",
-"name": "2027학년도 초등·중등 심화과정 과학영재 선발 모집요강(2026-07-21 공고) 4쪽 선발 일정",
-"kind": "공식",
-"cat": "기타",
-"used": [
-"n14"
-],
-"dated": "2026-11-15",
-"cycle": "m"
-},
-{
 "id": "aeef486ae3",
 "url": "https://www.jge.go.kr/jgemain/main.do",
 "host": "jge.go.kr",
@@ -2795,75 +1648,6 @@
 "q-csat-day-rules"
 ],
 "dated": "2026-11-07",
-"cycle": "m"
-},
-{
-"id": "5be8fb1aa7",
-"url": "https://jhr.uwpress.org/node/16076",
-"host": "jhr.uwpress.org",
-"name": "Abrahamsson 2026, Smartphone Bans, Student Outcomes and Mental Health(J Human Resources, doi:10.3368/jhr.0224-13403R2)",
-"kind": "기타",
-"cat": "기타",
-"used": [
-"q-life-school-phone-ban"
-],
-"dated": "2026-10-27",
-"cycle": "m"
-},
-{
-"id": "f03d3320bc",
-"url": "https://jnucsge.gidea.co.kr/main/ipsi/handbook.action?q=b0816eeda5709825d348003ddbfa83348d23b503d5159472250816bcee464e97",
-"host": "jnucsge.gidea.co.kr",
-"name": "전남대 과학영재교육원 2027학년도 초등·중등심화 일반전형 신입생 모집 요강 — 3. 선발절차 및 일정(2026-10-15 공고)",
-"kind": "공식",
-"cat": "기타",
-"used": [
-"n52"
-],
-"dated": "2026-10-15",
-"cycle": "m"
-},
-{
-"id": "36d9c07aec",
-"url": "https://www.jnue.kr/portal/gifted/bbs/view.do?menuId=M0103000400000000&boardSeq=16191",
-"host": "jnue.kr",
-"name": "2027학년도 전주교육대학교 영재교육원 영재교육대상자 모집요강(안)(영재교육원 공지 첨부, 2026-10-07 게시) — Ⅶ. 교육비 및 합격자 등록 안내",
-"kind": "공식",
-"cat": "기타",
-"used": [
-"n60"
-],
-"dated": "2026-11-15",
-"cycle": "m"
-},
-{
-"id": "f69a3e3b9c",
-"url": "https://kdca.go.kr/bbs/kdca/42/309411/download.do",
-"host": "kdca.go.kr",
-"name": "질병관리청 보도자료: 제7차연도(2025) 청소년건강패널조사 추적조사 결과(2026-08-03)",
-"kind": "공식",
-"cat": "기타",
-"used": [
-"q-life-breakfast",
-"q-life-exercise-study"
-],
-"dated": "2026-10-27",
-"cycle": "m"
-},
-{
-"id": "4ba8d14d47",
-"url": "https://www.kdca.go.kr/bbs/kdca/42/215505/artclView.do",
-"host": "kdca.go.kr",
-"name": "질병관리청 청소년건강행태조사 2025년 주요결과(2025-12-04 게시)",
-"kind": "공식",
-"cat": "기타",
-"used": [
-"q-life-breakfast",
-"q-life-cram-sleep",
-"q-life-exercise-study",
-"q-life-phone-grades"
-],
-"dated": "2026-10-27",
 "cycle": "m"
 },
 {
@@ -2940,32 +1724,6 @@
 "cycle": "m"
 },
 {
-"id": "64de8843ac",
-"url": "https://kunsan.gidea.co.kr/main/ipsi/handbook.action?q=92599b719ad77d9cf146b490608ec1ebeed21f1635b2ff51dc5edcdfff13629c",
-"host": "kunsan.gidea.co.kr",
-"name": "국립군산대 과학영재교육원 2027학년도 신입생 모집 요강(정시모집) — 3. 선발일정(대표가 연 영재원 입시 홈페이지 화면)",
-"kind": "공식",
-"cat": "기타",
-"used": [
-"n59"
-],
-"dated": "2026-11-14",
-"cycle": "m"
-},
-{
-"id": "54635e324d",
-"url": "https://www.mafra.go.kr/bbs/mafra/68/326885/artclView.do",
-"host": "mafra.go.kr",
-"name": "농림축산식품부 보도자료: 정부, 「한국인을 위한 식생활지침」 발표(2021-04-14)",
-"kind": "공식",
-"cat": "기타",
-"used": [
-"q-life-breakfast"
-],
-"dated": "2026-10-27",
-"cycle": "m"
-},
-{
 "id": "822dc60f86",
 "url": "https://mdfh.or.kr/?act=doc&mcode=1435",
 "host": "mdfh.or.kr",
@@ -2976,59 +1734,6 @@
 "n03"
 ],
 "dated": "2026-11-18",
-"cycle": "m"
-},
-{
-"id": "6b86d32b2c",
-"url": "https://mods.go.kr/board.es?mid=a10301010000&bid=245&act=view&list_no=443953",
-"host": "mods.go.kr",
-"name": "국가데이터처·교육부 「2025년 초중고사교육비조사 결과」",
-"kind": "공식",
-"cat": "기타",
-"used": [
-"q-cost"
-],
-"dated": "2026-03-12",
-"cycle": "m"
-},
-{
-"id": "7a67237342",
-"url": "https://mokpo.gidea.co.kr/main/ipsi/handbook.action?q=621b01bcf3940130b6413933d318f597ef9af6c13daf7925667e55342b2c0148",
-"host": "mokpo.gidea.co.kr",
-"name": "국립목포대 과학영재교육원 2027학년도 모집요강(특별전형, 2026-09-28 공고)",
-"kind": "공식",
-"cat": "기타",
-"used": [
-"n65"
-],
-"dated": "2026-11-14",
-"cycle": "m"
-},
-{
-"id": "caa8a73b50",
-"url": "https://nber.org/digest/202512/school-cell-phone-bans-and-student-achievement",
-"host": "nber.org",
-"name": "Figlio·Özek, NBER 워킹페이퍼 34388(2025, 심사 전) 요약",
-"kind": "기타",
-"cat": "기타",
-"used": [
-"q-life-school-phone-ban"
-],
-"dated": "2026-10-27",
-"cycle": "m"
-},
-{
-"id": "1b00acee53",
-"url": "https://www.ncbi.nlm.nih.gov/books/NBK566046/",
-"host": "ncbi.nlm.nih.gov",
-"name": "WHO Guidelines on Physical Activity and Sedentary Behaviour(2020), NCBI Bookshelf",
-"kind": "공식",
-"cat": "기타",
-"used": [
-"q-life-exercise-study",
-"q-life-phone-grades"
-],
-"dated": "2026-10-27",
 "cycle": "m"
 },
 {
@@ -3061,45 +1766,6 @@
 "cycle": "m"
 },
 {
-"id": "d7f12edf9c",
-"url": "https://nip.kdca.go.kr/irhp/infm/goVcntInfo.do?menuLv=1&menuCd=136",
-"host": "nip.kdca.go.kr",
-"name": "질병관리청 예방접종도우미 — 초·중학교 입학생 예방접종 확인사업",
-"kind": "공식",
-"cat": "기타",
-"used": [
-"q-sch-entry-vaccine"
-],
-"dated": "2026-11-24",
-"cycle": "m"
-},
-{
-"id": "248099ebde",
-"url": "https://openstax.org/books/introductory-business-statistics-2e/pages/10-2-cohens-standards-for-small-medium-and-large-effect-sizes",
-"host": "openstax.org",
-"name": "OpenStax, Introductory Business Statistics 2e 10.2 Cohen's Standards for Small, Medium, and Large Effect Sizes",
-"kind": "기타",
-"cat": "기타",
-"used": [
-"q-life-school-phone-ban"
-],
-"dated": "2026-10-29",
-"cycle": "m"
-},
-{
-"id": "a2aeb6c918",
-"url": "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2202777/detailRP",
-"host": "opinion.lawmaking.go.kr",
-"name": "국민참여입법센터: 초·중등교육법 일부개정법률안(의안 2202777) — 2025-08-27 본회의 대안반영",
-"kind": "공식",
-"cat": "기타",
-"used": [
-"q-life-school-phone-ban"
-],
-"dated": "2026-10-27",
-"cycle": "m"
-},
-{
 "id": "7c27ef12e7",
 "url": "https://opinion.lawmaking.go.kr/nl4li/lsItptEmp/445030",
 "host": "opinion.lawmaking.go.kr",
@@ -3117,71 +1783,6 @@
 "cycle": "m"
 },
 {
-"id": "f338e50de2",
-"url": "https://play.google.com/store/apps/details?id=com.KRIVET.exam&hl=ko",
-"host": "play.google.com",
-"name": "커리어넷 공식 앱 소개(Google Play, 개발자 커리어넷)",
-"kind": "공식",
-"cat": "기타",
-"used": [
-"q-dir-test"
-],
-"dated": "2026-08-18",
-"cycle": "m"
-},
-{
-"id": "58ae1c43a7",
-"url": "https://pubmed.ncbi.nlm.nih.gov/22906052/",
-"host": "pubmed.ncbi.nlm.nih.gov",
-"name": "Gillen-O'Neel·Huynh·Fuligni, To study or to sleep?(Child Development, PubMed 22906052)",
-"kind": "기타",
-"cat": "기타",
-"used": [
-"q-life-cram-sleep"
-],
-"dated": "2026-10-27",
-"cycle": "m"
-},
-{
-"id": "f2de86f682",
-"url": "https://pubmed.ncbi.nlm.nih.gov/26612392/",
-"host": "pubmed.ncbi.nlm.nih.gov",
-"name": "Lo 외 2016, The Need for Sleep Study(Sleep 39(3):687-98, doi:10.5665/sleep.5552)",
-"kind": "기타",
-"cat": "기타",
-"used": [
-"q-life-cram-sleep"
-],
-"dated": "2026-10-27",
-"cycle": "m"
-},
-{
-"id": "c32bf014c0",
-"url": "https://research.birmingham.ac.uk/en/publications/school-phone-policies-and-their-association-with-mental-wellbeing/",
-"host": "research.birmingham.ac.uk",
-"name": "Goodyear 외 2025, SMART Schools(Lancet Reg Health Eur, doi:10.1016/j.lanepe.2025.101211)",
-"kind": "기타",
-"cat": "기타",
-"used": [
-"q-life-school-phone-ban"
-],
-"dated": "2026-10-27",
-"cycle": "m"
-},
-{
-"id": "2104549044",
-"url": "https://schoolzone.emac.kr/gis/gis.do",
-"host": "schoolzone.emac.kr",
-"name": "학구도 안내 서비스(한국교육시설안전원) — 고지: 열람용 참고 자료·법적 효력 없음, 정확한 학구는 교육지원청 확인",
-"kind": "공식",
-"cat": "기타",
-"used": [
-"q-sch-assign"
-],
-"dated": "",
-"cycle": "m"
-},
-{
 "id": "8c4f6ebf86",
 "url": "https://www.sflhs.kr/file/freshman_file01.pdf",
 "host": "sflhs.kr",
@@ -3192,45 +1793,6 @@
 "n03"
 ],
 "dated": "2026-11-15",
-"cycle": "m"
-},
-{
-"id": "b93ca70a71",
-"url": "https://www.uclahealth.org/news/release/cramming-for-a-test-dont-do-it-say-ucla-researchers",
-"host": "uclahealth.org",
-"name": "UCLA Health 보도자료: Cramming for a test? Don't do it(2012-08-22)",
-"kind": "기타",
-"cat": "기타",
-"used": [
-"q-life-cram-sleep"
-],
-"dated": "2026-10-27",
-"cycle": "m"
-},
-{
-"id": "b77ac7765b",
-"url": "https://ulsan.gidea.co.kr/main/ipsi/handbook.action?q=a84049369d6677efe9e83fb712ebf2c174fe4a5443794c105231896fa548b0ec",
-"host": "ulsan.gidea.co.kr",
-"name": "2027학년도 울산대학교 과학영재교육원 과학영재(심화과정) 모집요강",
-"kind": "기타",
-"cat": "기타",
-"used": [
-"n85"
-],
-"dated": "2026-11-18",
-"cycle": "m"
-},
-{
-"id": "b36e743ea8",
-"url": "https://www.who.int/publications/i/item/9789240015128",
-"host": "who.int",
-"name": "WHO guidelines on physical activity and sedentary behaviour(2020-11-25, ISBN 9789240015128)",
-"kind": "공식",
-"cat": "기타",
-"used": [
-"q-life-exercise-study"
-],
-"dated": "2026-10-27",
 "cycle": "m"
 },
 {
@@ -3263,15 +1825,13 @@
 "id": "f8e7892c9f",
 "url": "https://www.seit.kr/sub01_06_01.html",
 "host": "seit.kr",
-"name": "과학영재교육원 공동 누리집 교육기관 안내(수도·강원)",
+"name": "과학영재교육원 공동 누리집 교육기관 안내 — 수도·강원권(10개)",
 "kind": "공식",
 "cat": "대학",
 "used": [
-"n106",
-"n49",
 "univ_gifted"
 ],
-"dated": "",
+"dated": "2026-11-15",
 "cycle": "w"
 },
 {
@@ -3633,150 +2193,6 @@
 "cycle": "m"
 },
 {
-"id": "33fe8c98ff",
-"url": "https://csge.jnu.ac.kr/main/intro.action",
-"host": "csge.jnu.ac.kr",
-"name": "전남대 과학영재교육원 누리집",
-"kind": "공식",
-"cat": "대학 입학처",
-"used": [
-"n52"
-],
-"dated": "",
-"cycle": "w"
-},
-{
-"id": "9e8fa60f79",
-"url": "https://cucocr.cje.ac.kr/files/handbook/472945001789348944.pdf",
-"host": "cucocr.cje.ac.kr",
-"name": "2027학년도 청주교육대학교 부설 과학영재교육원 영재교육대상자 모집요강(30기 초·중등부 기초·심화 및 사사과정, 2026-09-14 공고) — Ⅲ. 선발일정",
-"kind": "공식",
-"cat": "대학 입학처",
-"used": [
-"n38"
-],
-"dated": "2026-11-15",
-"cycle": "w"
-},
-{
-"id": "fdc239cac0",
-"url": "https://cucocr.cje.ac.kr/files/handbook/673040001789372523.pdf",
-"host": "cucocr.cje.ac.kr",
-"name": "2027학년도 충북교육청지원 중등부 수학과학통합 사사과정 모집요강",
-"kind": "공식",
-"cat": "대학 입학처",
-"used": [
-"n38"
-],
-"dated": "2026-09-14",
-"cycle": "w"
-},
-{
-"id": "92f35d16f0",
-"url": "https://cucocr.cje.ac.kr/main/board/list.action?q=b2f6de7a33c99b2d64f087fbd9088c6a15f51ea60a87c4ce426a61f2fcbf712c",
-"host": "cucocr.cje.ac.kr",
-"name": "청주교대 과학영재교육원 공지사항",
-"kind": "공식",
-"cat": "대학 입학처",
-"used": [
-"n34",
-"n38"
-],
-"dated": "",
-"cycle": "w"
-},
-{
-"id": "98f1776b0c",
-"url": "https://cucocr.cje.ac.kr/main/contents/handbook.action?q=3803d66a807060d334b8cc1e551bf3befae86f6b042072e8b9c3728b866c4cf2",
-"host": "cucocr.cje.ac.kr",
-"name": "청주교대 과학영재교육원 전형요강",
-"kind": "공식",
-"cat": "대학 입학처",
-"used": [
-"n38"
-],
-"dated": "",
-"cycle": "w"
-},
-{
-"id": "bef353d383",
-"url": "https://depts.washington.edu/dbpeds/pediatricsleepdurationconsensus.pdf",
-"host": "depts.washington.edu",
-"name": "미국수면의학회 소아·청소년 권장 수면시간 합의문(Paruthi 외, J Clin Sleep Med 2016;12(6):785-6, doi:10.5664/jcsm.5866)",
-"kind": "공식",
-"cat": "대학 입학처",
-"used": [
-"q-life-cram-sleep"
-],
-"dated": "2026-10-27",
-"cycle": "w"
-},
-{
-"id": "757490418b",
-"url": "https://dgist.ac.kr/bbs/BBSMSTR_000000000718/B000000112095Gy7bK4.do?mno=sub05_01",
-"host": "dgist.ac.kr",
-"name": "2027학년도 DGIST AI/SW SCHOOL 신입생 모집요강 — Ⅳ 선발 일정",
-"kind": "공식",
-"cat": "대학 입학처",
-"used": [
-"n80"
-],
-"dated": "2026-09-21",
-"cycle": "w"
-},
-{
-"id": "2fc30a393b",
-"url": "https://www.dgist.ac.kr/bbs/BBSMSTR_000000000712/list.do",
-"host": "dgist.ac.kr",
-"name": "DGIST AI/SW SCHOOL 모집요강 게시판",
-"kind": "공식",
-"cat": "대학 입학처",
-"used": [
-"n80"
-],
-"dated": "",
-"cycle": "w"
-},
-{
-"id": "10dd274591",
-"url": "https://www.dongguk.edu/article/SCHOOLNEWS/detail/26758588",
-"host": "dongguk.edu",
-"name": "동국대 학교소식(모집 지역 확대)",
-"kind": "공식",
-"cat": "대학 입학처",
-"used": [
-"n08"
-],
-"dated": "",
-"cycle": "w"
-},
-{
-"id": "cca4c1aa8e",
-"url": "https://edu.ginue.ac.kr/sciencegifted/CMS/Board/Board.do?mCode=MN036&mode=view&mgr_seq=82&board_seq=8841",
-"host": "edu.ginue.ac.kr",
-"name": "2027학년도 신입생 선발 모집 공고",
-"kind": "공식",
-"cat": "대학 입학처",
-"used": [
-"n26"
-],
-"dated": "2026-08-21",
-"cycle": "w"
-},
-{
-"id": "aa93b54be0",
-"url": "https://edu.ginue.ac.kr/sciencegifted/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsMTgxMjYsWQ==",
-"host": "edu.ginue.ac.kr",
-"name": "2027학년도 경인교육대학교 과학영재교육원 신입생 모집요강(2027학년도 신입생 선발 모집 공고 첨부, 2026-08-21)",
-"kind": "공식",
-"cat": "대학 입학처",
-"used": [
-"n26"
-],
-"dated": "2026-11-15",
-"cycle": "w"
-},
-{
 "id": "3cbd39686f",
 "url": "https://enter.bnue.ac.kr/board/susi03",
 "host": "enter.bnue.ac.kr",
@@ -3788,97 +2204,6 @@
 ],
 "dated": "",
 "cycle": "m"
-},
-{
-"id": "887bd2b1fe",
-"url": "https://gbit.daegu.ac.kr/board/view/notice1/451",
-"host": "gbit.daegu.ac.kr",
-"name": "대구대 글로벌브릿지 2027학년도 AI·융합·외국어 영재교육 대상자 모집 요강(공지 첨부)",
-"kind": "공식",
-"cat": "대학 입학처",
-"used": [
-"n93"
-],
-"dated": "2026-10-22",
-"cycle": "w"
-},
-{
-"id": "06c59dc01a",
-"url": "https://www.geig.ac.kr/bbs_shop/read.htm?idx=132305",
-"host": "geig.ac.kr",
-"name": "경인교대 영재교육연구원 공지(2026-08-19)",
-"kind": "공식",
-"cat": "대학 입학처",
-"used": [
-"n14"
-],
-"dated": "2026-08-19",
-"cycle": "w"
-},
-{
-"id": "bc9e7f592b",
-"url": "https://www.geig.ac.kr/bbs_shop/read.htm?idx=132365",
-"host": "geig.ac.kr",
-"name": "경인교대 영재교육연구원: 계양 2027 과학영재 선발 안내(2026-08-21)",
-"kind": "공식",
-"cat": "대학 입학처",
-"used": [
-"n09"
-],
-"dated": "",
-"cycle": "w"
-},
-{
-"id": "d051ab3d6d",
-"url": "https://www.geig.ac.kr/bbs_shop/read.htm?idx=132375",
-"host": "geig.ac.kr",
-"name": "경인교대 영재교육연구원: 서해구·검단구 선발 사전 안내(2026-08-21)",
-"kind": "공식",
-"cat": "대학 입학처",
-"used": [
-"n09"
-],
-"dated": "",
-"cycle": "w"
-},
-{
-"id": "59fa484dd6",
-"url": "https://gifted.dongguk.edu/",
-"host": "gifted.dongguk.edu",
-"name": "2027학년도 동국대학교 과학영재교육원 신입생 모집요강 — 전형일정(심화과정)",
-"kind": "공식",
-"cat": "대학 입학처",
-"used": [
-"n08"
-],
-"dated": "2026-07-21",
-"cycle": "w"
-},
-{
-"id": "b5f9ed78ed",
-"url": "https://www.gnu.ac.kr/gifted/na/ntt/selectNttInfo.do?nttSn=8560962&mi=7217",
-"host": "gnu.ac.kr",
-"name": "2027학년도 경상국립대학교 과학영재교육원 신입생 모집요강(붙임1)",
-"kind": "공식",
-"cat": "대학 입학처",
-"used": [
-"n98"
-],
-"dated": "2026-11-14",
-"cycle": "w"
-},
-{
-"id": "72bcd6c215",
-"url": "https://www.gnu.ac.kr/gifted/na/ntt/selectNttInfo.do?nttSn=8585564&mi=7217",
-"host": "gnu.ac.kr",
-"name": "경상국립대 과학영재교육원 입학관련 공지",
-"kind": "공식",
-"cat": "대학 입학처",
-"used": [
-"n98"
-],
-"dated": "2026-09-18",
-"cycle": "w"
 },
 {
 "id": "7f9b6b09bd",
@@ -3962,19 +2287,6 @@
 "cycle": "w"
 },
 {
-"id": "00aa4acb1a",
-"url": "https://hbcl.msu.edu/_files/Hillman_2014_EffectsOfTheFITKIDS.pdf",
-"host": "hbcl.msu.edu",
-"name": "Hillman 외 2014, FITKids 무작위 실험(Pediatrics, doi:10.1542/peds.2013-3219)",
-"kind": "공식",
-"cat": "대학 입학처",
-"used": [
-"q-life-exercise-study"
-],
-"dated": "2026-10-27",
-"cycle": "w"
-},
-{
 "id": "fd424a71ed",
 "url": "https://www.hongik.ac.kr/kr/admission/notice-admission.do?mode=download&articleNo=151353&attachNo=90076",
 "host": "hongik.ac.kr",
@@ -4040,58 +2352,6 @@
 ],
 "dated": "",
 "cycle": "m"
-},
-{
-"id": "1c0046ba9d",
-"url": "https://www.jbnu.ac.kr/web/Board/193947/detailView.do?menu=3070",
-"host": "jbnu.ac.kr",
-"name": "전북대 누리집: 2026학년도 과학영재교육원 선발 안내(2025-10-23)",
-"kind": "공식",
-"cat": "대학 입학처",
-"used": [
-"n58"
-],
-"dated": "",
-"cycle": "w"
-},
-{
-"id": "adc369fc73",
-"url": "https://www.jbnu.ac.kr/web/Board/218965/detailView.do",
-"host": "jbnu.ac.kr",
-"name": "전북대 누리집 JBNU News(홍보실) '과학영재교육원, 2027학년도 신입생 141명 모집'(2026-10-27)",
-"kind": "공식",
-"cat": "대학 입학처",
-"used": [
-"n58"
-],
-"dated": "2026-10-27",
-"cycle": "w"
-},
-{
-"id": "d6a7d27142",
-"url": "https://www.kyungnam.ac.kr/pdfView/nobel/22/fileDownload.do",
-"host": "kyungnam.ac.kr",
-"name": "2027학년도 경남대학교 과학영재교육원 신입생 모집요강(일반 전형)",
-"kind": "공식",
-"cat": "대학 입학처",
-"used": [
-"n104"
-],
-"dated": "2026-11-14",
-"cycle": "w"
-},
-{
-"id": "d8ea0d02dc",
-"url": "https://lsuonline.lsu.edu/business/economics/files/workingpapers/pap15_03.pdf",
-"host": "lsuonline.lsu.edu",
-"name": "Beland·Murphy, Ill Communication(워킹페이퍼 2015-03; Labour Economics 2016 게재)",
-"kind": "공식",
-"cat": "대학 입학처",
-"used": [
-"q-life-school-phone-ban"
-],
-"dated": "2026-10-27",
-"cycle": "w"
 },
 {
 "id": "83c1b1cad6",
@@ -4196,45 +2456,6 @@
 ],
 "dated": "",
 "cycle": "m"
-},
-{
-"id": "9524c913a7",
-"url": "https://www.scnu.ac.kr/secgy/na/ntt/selectNttInfo.do?mi=4659&nttSn=281322455",
-"host": "scnu.ac.kr",
-"name": "순천대 선교육전형 합격자 공고",
-"kind": "공식",
-"cat": "대학 입학처",
-"used": [
-"n66"
-],
-"dated": "2026-10-16",
-"cycle": "w"
-},
-{
-"id": "c1a61026b9",
-"url": "https://www.scnu.ac.kr/secgy/na/ntt/selectNttInfo.do?nttSn=281320681&mi=4659&currPage=1",
-"host": "scnu.ac.kr",
-"name": "2027학년도 국립순천대학교 과학영재교육원 신입생 선발 공고 — Ⅲ 선발일정 2. 일반 전형(공고 첨부 요강)",
-"kind": "공식",
-"cat": "대학 입학처",
-"used": [
-"n66"
-],
-"dated": "2026-11-13",
-"cycle": "w"
-},
-{
-"id": "817bfe3c0f",
-"url": "https://www.scnu.ac.kr/secgy/na/ntt/selectNttList.do?mi=4659&bbsId=2380",
-"host": "scnu.ac.kr",
-"name": "순천대 과학영재교육원 공지 목록",
-"kind": "공식",
-"cat": "대학 입학처",
-"used": [
-"n66"
-],
-"dated": "",
-"cycle": "w"
 },
 {
 "id": "6747ee0e71",
@@ -4367,72 +2588,6 @@
 "cycle": "w"
 },
 {
-"id": "0ccbf784ce",
-"url": "https://assets.koi.or.kr/koi/2026/1/problems/e1-problems.pdf",
-"host": "assets.koi.or.kr",
-"name": "2026 1차 초등부 문제",
-"kind": "공식",
-"cat": "대회 주관",
-"used": [
-"koi"
-],
-"dated": "",
-"cycle": "m"
-},
-{
-"id": "d42ab7bf46",
-"url": "https://assets.koi.or.kr/koi/2026/1/solutions/e1-answers.pdf",
-"host": "assets.koi.or.kr",
-"name": "2026 1차 초등부 해설·정답",
-"kind": "공식",
-"cat": "대회 주관",
-"used": [
-"koi"
-],
-"dated": "",
-"cycle": "m"
-},
-{
-"id": "fa102c8187",
-"url": "https://kbo.bioedu.kr/%ea%b4%80%eb%a0%a8-%ec%9e%90%eb%a3%8c/",
-"host": "kbo.bioedu.kr",
-"name": "",
-"kind": "공식",
-"cat": "대회 주관",
-"used": [
-"kbo"
-],
-"dated": "",
-"cycle": "m"
-},
-{
-"id": "259475f70a",
-"url": "https://www.kmo.or.kr/board/list.html?code=kmo_notice01",
-"host": "kmo.or.kr",
-"name": "KMO 공지: 제40회 한국수학올림피아드 1차시험(중등부, 고등부) 개최 안내 · 요강",
-"kind": "공식",
-"cat": "대회 주관",
-"used": [
-"r-kmo-grade"
-],
-"dated": "2026-03-17",
-"cycle": "m"
-},
-{
-"id": "fc5642ec15",
-"url": "https://www.kmo.or.kr/board/list.html?code=kmo_notice01&num=26255",
-"host": "kmo.or.kr",
-"name": "기출 저작권 안내 공지(2026-09-29)",
-"kind": "공식",
-"cat": "대회 주관",
-"used": [
-"kmo",
-"q-past"
-],
-"dated": "2026-09-29",
-"cycle": "m"
-},
-{
 "id": "2aa26d86aa",
 "url": "https://www.kmo.or.kr/board/list.html?num=26002&code=kmo_notice01",
 "host": "kmo.or.kr",
@@ -4441,23 +2596,9 @@
 "cat": "대회 주관",
 "used": [
 "kjmo26",
-"q-contest",
-"r-kmo-grade"
+"q-contest"
 ],
 "dated": "2026-05-28",
-"cycle": "m"
-},
-{
-"id": "b84dd5e840",
-"url": "https://www.kmo.or.kr/kmo/sub07.html",
-"host": "kmo.or.kr",
-"name": "",
-"kind": "공식",
-"cat": "대회 주관",
-"used": [
-"kmo"
-],
-"dated": "",
 "cycle": "m"
 },
 {
@@ -4469,142 +2610,21 @@
 "cat": "대회 주관",
 "used": [
 "OFFICIAL_LINKS",
-"km",
 "kmo",
-"q-contest",
-"r-kmo-grade"
+"q-contest"
 ],
 "dated": "2026-10-18",
-"cycle": "m"
-},
-{
-"id": "4e8041a6b3",
-"url": "https://www.kms.or.kr/board/list.html?code=junior2",
-"host": "kms.or.kr",
-"name": "",
-"kind": "공식",
-"cat": "대회 주관",
-"used": [
-"kjmo"
-],
-"dated": "",
-"cycle": "m"
-},
-{
-"id": "8e65a031bd",
-"url": "https://www.kms.or.kr/board/list.html?code=junior2&num=25428",
-"host": "kms.or.kr",
-"name": "2025 문제·정답 글",
-"kind": "공식",
-"cat": "대회 주관",
-"used": [
-"kjmo"
-],
-"dated": "",
-"cycle": "m"
-},
-{
-"id": "b5dae5e89e",
-"url": "https://www.kms.or.kr/board/list.html?code=junior2&num=26259",
-"host": "kms.or.kr",
-"name": "2026 문제 글(정답은 나중에)",
-"kind": "공식",
-"cat": "대회 주관",
-"used": [
-"kjmo"
-],
-"dated": "",
-"cycle": "m"
-},
-{
-"id": "7ef712ed9e",
-"url": "https://www.kms.or.kr/file/fileboard/3068357271_0260b8fe_E298852025EB8584+ECA09C39ED9A8C+ED959CEAB5ADEC8898ED9599EC98ACEBA6BCED94BCEC9584EB939C+1ECB0A8EC8B9CED9798+EC9A94EAB095.pdf",
-"host": "kms.or.kr",
-"name": "제39회(2025) 1차 시험 요강 PDF",
-"kind": "공식",
-"cat": "대회 주관",
-"used": [
-"km"
-],
-"dated": "",
-"cycle": "m"
-},
-{
-"id": "a142a314ec",
-"url": "https://www.kms.or.kr/file/fileboard/3068357271_f523d98d_kmo_2026_ECA491EB93B1A.pdf",
-"host": "kms.or.kr",
-"name": "2026 중등부 1차 문제·정답",
-"kind": "공식",
-"cat": "대회 주관",
-"used": [
-"kmo"
-],
-"dated": "",
-"cycle": "m"
-},
-{
-"id": "2b3e100cea",
-"url": "https://koi.or.kr/archives/",
-"host": "koi.or.kr",
-"name": "",
-"kind": "공식",
-"cat": "대회 주관",
-"used": [
-"koi"
-],
-"dated": "",
-"cycle": "m"
-},
-{
-"id": "386262439e",
-"url": "https://kphe.kps.or.kr/board",
-"host": "kphe.kps.or.kr",
-"name": "",
-"kind": "공식",
-"cat": "대회 주관",
-"used": [
-"tpl"
-],
-"dated": "",
-"cycle": "m"
-},
-{
-"id": "16f2843d54",
-"url": "https://newkpho.kps.or.kr/nboard",
-"host": "newkpho.kps.or.kr",
-"name": "",
-"kind": "공식",
-"cat": "대회 주관",
-"used": [
-"kpho"
-],
-"dated": "",
-"cycle": "m"
-},
-{
-"id": "de3a492d9f",
-"url": "https://olympiad.kchem.org/board/17/list",
-"host": "olympiad.kchem.org",
-"name": "",
-"kind": "공식",
-"cat": "대회 주관",
-"used": [
-"kmchc"
-],
-"dated": "",
 "cycle": "m"
 },
 {
 "id": "976dff8e87",
 "url": "https://b-ingang.pen.go.kr",
 "host": "b-ingang.pen.go.kr",
-"name": "부산스스로학습터(부스터)",
+"name": "부산스스로학습터",
 "kind": "공식",
 "cat": "무료 학습",
 "used": [
-"OFFICIAL_LINKS",
-"busan-booster",
-"q-free"
+"OFFICIAL_LINKS"
 ],
 "dated": "2026-10-18",
 "cycle": "m"
@@ -4613,12 +2633,11 @@
 "id": "75bc067455",
 "url": "https://www.career.go.kr/",
 "host": "career.go.kr",
-"name": "커리어넷 첫 화면(진로심리검사 메뉴), 한국직업능력연구원",
+"name": "커리어넷",
 "kind": "공식",
 "cat": "무료 학습",
 "used": [
-"OFFICIAL_LINKS",
-"q-dir-test"
+"OFFICIAL_LINKS"
 ],
 "dated": "2026-10-18",
 "cycle": "m"
@@ -4627,12 +2646,11 @@
 "id": "a0497b6f0b",
 "url": "https://www.career.go.kr/cloud/j/main/home",
 "host": "career.go.kr",
-"name": "주니어 커리어넷 첫 화면(초등학생 검사)",
+"name": "주니어 커리어넷",
 "kind": "공식",
 "cat": "무료 학습",
 "used": [
-"OFFICIAL_LINKS",
-"q-dir-test"
+"OFFICIAL_LINKS"
 ],
 "dated": "2026-10-18",
 "cycle": "m"
@@ -4648,58 +2666,6 @@
 "q-direction"
 ],
 "dated": "",
-"cycle": "m"
-},
-{
-"id": "687aa4c70e",
-"url": "https://www.career.go.kr/cnet/front/openapi/openApiTestCenter.do",
-"host": "career.go.kr",
-"name": "커리어넷 Open API 센터 — 심리검사 코드표·대상 코드",
-"kind": "공식",
-"cat": "무료 학습",
-"used": [
-"q-dir-test"
-],
-"dated": "",
-"cycle": "m"
-},
-{
-"id": "6e07b727bd",
-"url": "https://cls.edunet.net",
-"host": "cls.edunet.net",
-"name": "e학습터",
-"kind": "공식",
-"cat": "무료 학습",
-"used": [
-"elearn"
-],
-"dated": "2026-11-15",
-"cycle": "m"
-},
-{
-"id": "448b989de6",
-"url": "https://www.ebse.co.kr",
-"host": "ebse.co.kr",
-"name": "EBS English",
-"kind": "공식",
-"cat": "무료 학습",
-"used": [
-"ebse"
-],
-"dated": "2026-10-17",
-"cycle": "m"
-},
-{
-"id": "8c999e10a0",
-"url": "https://www.ebsi.co.kr",
-"host": "ebsi.co.kr",
-"name": "EBSi",
-"kind": "공식",
-"cat": "무료 학습",
-"used": [
-"ebsi"
-],
-"dated": "2026-10-17",
 "cycle": "m"
 },
 {
@@ -4729,32 +2695,6 @@
 "cycle": "m"
 },
 {
-"id": "b7a3a881b2",
-"url": "https://edu.ingang.go.kr/NGLMS",
-"host": "edu.ingang.go.kr",
-"name": "강남구청 인터넷수능방송(강남인강)",
-"kind": "공식",
-"cat": "무료 학습",
-"used": [
-"gangnam"
-],
-"dated": "2026-10-17",
-"cycle": "m"
-},
-{
-"id": "7428d8faa1",
-"url": "https://jajucenter.ebs.co.kr/",
-"host": "jajucenter.ebs.co.kr",
-"name": "EBS 자기주도학습센터 누리집(센터 소개·신청 방법)",
-"kind": "공식",
-"cat": "무료 학습",
-"used": [
-"q-jaju-center"
-],
-"dated": "2026-11-13",
-"cycle": "m"
-},
-{
 "id": "113adf1e10",
 "url": "https://www.kmooc.kr",
 "host": "kmooc.kr",
@@ -4762,37 +2702,9 @@
 "kind": "공식",
 "cat": "무료 학습",
 "used": [
-"OFFICIAL_LINKS",
-"kmooc",
-"q-free"
+"OFFICIAL_LINKS"
 ],
 "dated": "2026-10-18",
-"cycle": "m"
-},
-{
-"id": "ef7090e736",
-"url": "https://ko.khanacademy.org",
-"host": "ko.khanacademy.org",
-"name": "칸아카데미 한국어",
-"kind": "공식",
-"cat": "무료 학습",
-"used": [
-"khan"
-],
-"dated": "2026-10-17",
-"cycle": "m"
-},
-{
-"id": "79553a15bb",
-"url": "https://www.kocw.net",
-"host": "kocw.net",
-"name": "KOCW",
-"kind": "공식",
-"cat": "무료 학습",
-"used": [
-"kocw"
-],
-"dated": "2026-10-17",
 "cycle": "m"
 },
 {
@@ -4809,19 +2721,6 @@
 "cycle": "m"
 },
 {
-"id": "46fcd56c00",
-"url": "https://mid.ebs.co.kr",
-"host": "mid.ebs.co.kr",
-"name": "EBS 중학(중학 프리미엄 포함)",
-"kind": "공식",
-"cat": "무료 학습",
-"used": [
-"ebs-mid"
-],
-"dated": "2026-11-15",
-"cycle": "m"
-},
-{
 "id": "66c7e76be8",
 "url": "https://mid.ebs.co.kr/",
 "host": "mid.ebs.co.kr",
@@ -4832,32 +2731,6 @@
 "OFFICIAL_LINKS"
 ],
 "dated": "2026-10-18",
-"cycle": "m"
-},
-{
-"id": "bb00651c7a",
-"url": "https://online.goe.go.kr/goe",
-"host": "online.goe.go.kr",
-"name": "경기온라인학교",
-"kind": "공식",
-"cat": "무료 학습",
-"used": [
-"gg-online"
-],
-"dated": "2026-11-15",
-"cycle": "m"
-},
-{
-"id": "8df56d19ea",
-"url": "https://primary.ebs.co.kr",
-"host": "primary.ebs.co.kr",
-"name": "EBS 초등",
-"kind": "공식",
-"cat": "무료 학습",
-"used": [
-"ebs-pri"
-],
-"dated": "2026-10-17",
 "cycle": "m"
 },
 {
@@ -4874,32 +2747,6 @@
 "cycle": "m"
 },
 {
-"id": "c658bc870c",
-"url": "https://www.scienceall.com",
-"host": "scienceall.com",
-"name": "사이언스올",
-"kind": "공식",
-"cat": "무료 학습",
-"used": [
-"scienceall"
-],
-"dated": "2026-10-17",
-"cycle": "m"
-},
-{
-"id": "4ad76c4744",
-"url": "https://slearn.seoul.go.kr",
-"host": "slearn.seoul.go.kr",
-"name": "서울런",
-"kind": "공식",
-"cat": "무료 학습",
-"used": [
-"seoul-learn"
-],
-"dated": "2026-10-17",
-"cycle": "m"
-},
-{
 "id": "5b0d3941fe",
 "url": "https://slearn.seoul.go.kr/",
 "host": "slearn.seoul.go.kr",
@@ -4911,45 +2758,6 @@
 ],
 "dated": "2026-10-18",
 "cycle": "m"
-},
-{
-"id": "863ef500ea",
-"url": "https://www.toctocmath.kr",
-"host": "toctocmath.kr",
-"name": "똑똑! 수학탐험대",
-"kind": "공식",
-"cat": "무료 학습",
-"used": [
-"toctoc"
-],
-"dated": "2026-10-17",
-"cycle": "m"
-},
-{
-"id": "ffbb561a1c",
-"url": "https://webdt.edunet.net",
-"host": "webdt.edunet.net",
-"name": "디지털교과서(웹 뷰어)",
-"kind": "공식",
-"cat": "무료 학습",
-"used": [
-"dtext"
-],
-"dated": "2026-10-17",
-"cycle": "m"
-},
-{
-"id": "5e5f3afd95",
-"url": "https://www.kmcc.go.kr/download.do?fileSeq=56444",
-"host": "kmcc.go.kr",
-"name": "방송통신위원회 보도자료(EBS 중학 프리미엄 무료 전환)",
-"kind": "공식",
-"cat": "법령·정부",
-"used": [
-"q-free"
-],
-"dated": "",
-"cycle": "w"
 },
 {
 "id": "5140940d4c",
@@ -4987,7 +2795,6 @@
 "cat": "법령·정부",
 "used": [
 "ftcAd",
-"q-eo-prep",
 "q-univ-prep"
 ],
 "dated": "2023-12-10",
@@ -5018,32 +2825,6 @@
 "r-capital-ldoc"
 ],
 "dated": "2026-02-27",
-"cycle": "w"
-},
-{
-"id": "f2ab527044",
-"url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156751063",
-"host": "korea.kr",
-"name": "과학기술정보통신부 보도자료: 2025년 디지털 정보격차·웹 접근성·스마트폰 과의존 실태조사 결과 발표(정책브리핑)",
-"kind": "공식",
-"cat": "법령·정부",
-"used": [
-"q-life-phone-grades"
-],
-"dated": "2026-03-26",
-"cycle": "w"
-},
-{
-"id": "4dcb0d9194",
-"url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156751713",
-"host": "korea.kr",
-"name": "교육부 보도자료: 2026년 자기주도 학습센터 신규 공모(정책브리핑)",
-"kind": "공식",
-"cat": "법령·정부",
-"used": [
-"q-jaju-center"
-],
-"dated": "2026-03-30",
 "cycle": "w"
 },
 {
@@ -5095,32 +2876,6 @@
 "cycle": "w"
 },
 {
-"id": "8cad48a057",
-"url": "https://www.korea.kr/multi/visualNewsView.do?newsId=148941672",
-"host": "korea.kr",
-"name": "정책브리핑: 자기주도 학습센터 신규 설치·운영(교육부)",
-"kind": "공식",
-"cat": "법령·정부",
-"used": [
-"q-jaju-center"
-],
-"dated": "2025-04-11",
-"cycle": "w"
-},
-{
-"id": "2e495503d3",
-"url": "https://www.korea.kr/news/customizedNewsView.do?newsId=148948842",
-"host": "korea.kr",
-"name": "대한민국 정책브리핑: 수업 중 스마트폰 사용 금지, 어떻게 생각하세요?(2025-09-15)",
-"kind": "공식",
-"cat": "법령·정부",
-"used": [
-"q-life-school-phone-ban"
-],
-"dated": "2026-10-27",
-"cycle": "w"
-},
-{
 "id": "118bfd87f7",
 "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148897486",
 "host": "korea.kr",
@@ -5145,19 +2900,6 @@
 "q-sch-violence"
 ],
 "dated": "2023-04-12",
-"cycle": "w"
-},
-{
-"id": "eeee6fd7cc",
-"url": "https://www.korea.kr/news/policyNewsView.do?newsId=148922313",
-"host": "korea.kr",
-"name": "정책브리핑(교육부): 수능 이후 끝까지 알차게, 학년말 학사운영",
-"kind": "공식",
-"cat": "법령·정부",
-"used": [
-"q-g3-after-school"
-],
-"dated": "2023-11-07",
 "cycle": "w"
 },
 {
@@ -5213,32 +2955,6 @@
 "cycle": "w"
 },
 {
-"id": "9ffc8e1102",
-"url": "https://www.korea.kr/news/policyNewsView.do?newsId=148930602",
-"host": "korea.kr",
-"name": "정책브리핑 학원 운영·광고 어떤 경우에 불법인가요?",
-"kind": "공식",
-"cat": "법령·정부",
-"used": [
-"q-hw-overcharge"
-],
-"dated": "2024-06-24",
-"cycle": "w"
-},
-{
-"id": "ebe1121770",
-"url": "https://www.korea.kr/news/policyNewsView.do?newsId=148936321",
-"host": "korea.kr",
-"name": "자주 묻는 연말정산 ③ 초등생 학원비도 세액 공제?, 국세청(정책브리핑)",
-"kind": "공식",
-"cat": "법령·정부",
-"used": [
-"q-hw-taxcredit"
-],
-"dated": "2024-11-18",
-"cycle": "w"
-},
-{
 "id": "575a1a8d5c",
 "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148938778",
 "host": "korea.kr",
@@ -5249,45 +2965,6 @@
 "q-suneung"
 ],
 "dated": "2025-01-20",
-"cycle": "w"
-},
-{
-"id": "38abf3af56",
-"url": "https://www.korea.kr/news/policyNewsView.do?newsId=148939497",
-"host": "korea.kr",
-"name": "정책브리핑(질병관리청) 초·중학교 입학 전 필수예방접종 완료 당부…비용 무료",
-"kind": "공식",
-"cat": "법령·정부",
-"used": [
-"q-sch-entry-vaccine"
-],
-"dated": "2025-02-12",
-"cycle": "w"
-},
-{
-"id": "b0b8525ba9",
-"url": "https://www.korea.kr/news/policyNewsView.do?newsId=148957544",
-"host": "korea.kr",
-"name": "새해엔 초등 저학년 예체능 학원비 세액공제, 정책브리핑",
-"kind": "공식",
-"cat": "법령·정부",
-"used": [
-"q-hw-taxcredit"
-],
-"dated": "2026-01-06",
-"cycle": "w"
-},
-{
-"id": "1cf3330efa",
-"url": "https://www.korea.kr/news/policyNewsView.do?newsId=148958661&call_from=rsslink",
-"host": "korea.kr",
-"name": "2026년 교육 분야, 이렇게 달라집니다!, 정책브리핑(교육부)",
-"kind": "공식",
-"cat": "법령·정부",
-"used": [
-"q-sch-neulbom"
-],
-"dated": "2026-01-28",
 "cycle": "w"
 },
 {
@@ -5387,19 +3064,6 @@
 "cycle": "w"
 },
 {
-"id": "224bef5c38",
-"url": "https://www.korea.kr/news/policyNewsView.do?newsId=156748552",
-"host": "korea.kr",
-"name": "정책브리핑 2025년 초중고 사교육비조사 결과(초등 참여율 84.4%·과목별 수학 27만 원)",
-"kind": "공식",
-"cat": "법령·정부",
-"used": [
-"q-cost"
-],
-"dated": "2026-03-12",
-"cycle": "w"
-},
-{
 "id": "7b8753948b",
 "url": "https://kr.object.gov-ncloudstorage.com/khuiphakstorage/upload/20260429040751528_2026%ED%95%99%EB%85%84%EB%8F%84%20%EA%B2%BD%ED%9D%AC%EB%8C%80%ED%95%99%EA%B5%90%20%EB%85%BC%EC%88%A0%EA%B3%A0%EC%82%AC%20%EA%B8%B0%EC%B6%9C%EB%AC%B8%EC%A0%9C%EC%A7%91_%EC%9D%B8%EC%87%84%EC%9A%A9_fv.pdf",
 "host": "kr.object.gov-ncloudstorage.com",
@@ -5423,19 +3087,6 @@
 "q-csat-day-rules"
 ],
 "dated": "2026-11-02",
-"cycle": "w"
-},
-{
-"id": "3f9cdcf30c",
-"url": "https://www.moe.go.kr/boardCnts/listRenew.do?boardID=72782&renew=72782&m=030215&s=moe",
-"host": "moe.go.kr",
-"name": "교육부 정책 > 초등돌봄·교육 자료실(2026년 온동네 초등돌봄교육 추진방안 등)",
-"kind": "공식",
-"cat": "법령·정부",
-"used": [
-"q-sch-neulbom"
-],
-"dated": "2026-03-27",
 "cycle": "w"
 },
 {
@@ -5469,19 +3120,6 @@
 "cycle": "w"
 },
 {
-"id": "305153cc40",
-"url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=104022&lev=0&searchType=null&statusYN=W&page=1&s=moe&m=020402&opType=N",
-"host": "moe.go.kr",
-"name": "교육부 보도자료: 2025년 자기주도 학습센터 선정 결과 발표",
-"kind": "공식",
-"cat": "법령·정부",
-"used": [
-"q-jaju-center"
-],
-"dated": "2025-09-02",
-"cycle": "w"
-},
-{
 "id": "aee731883f",
 "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=105756&lev=0&m=020402",
 "host": "moe.go.kr",
@@ -5492,19 +3130,6 @@
 "q-csat-apply"
 ],
 "dated": "2026-03-31",
-"cycle": "w"
-},
-{
-"id": "e363b4f1d4",
-"url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=107809&lev=0&searchType=null&statusYN=W&page=1&s=moe&m=020402&opType=N",
-"host": "moe.go.kr",
-"name": "교육부 2027학년도 초등학교 취학통지 및 예비소집 실시(보도자료)",
-"kind": "공식",
-"cat": "법령·정부",
-"used": [
-"q-sch-enroll-notice"
-],
-"dated": "2026-11-24",
 "cycle": "w"
 },
 {
@@ -5657,19 +3282,6 @@
 "cycle": "w"
 },
 {
-"id": "4c0167c234",
-"url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&lev=0&statusYN=W&s=moe&m=020402&opType=N&boardSeq=105261",
-"host": "moe.go.kr",
-"name": "2026년 온동네 초등돌봄·교육 추진 방안 발표, 교육부 보도자료",
-"kind": "공식",
-"cat": "법령·정부",
-"used": [
-"q-sch-neulbom"
-],
-"dated": "2026-02-03",
-"cycle": "w"
-},
-{
 "id": "7489d30c93",
 "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&lev=0&statusYN=W&s=moe&m=020402&opType=N&boardSeq=106921",
 "host": "moe.go.kr",
@@ -5751,19 +3363,6 @@
 "cycle": "w"
 },
 {
-"id": "34af13860e",
-"url": "https://www.moe.go.kr/sub/infoRenewal.do?m=011520&page=011520&s=moe",
-"host": "moe.go.kr",
-"name": "교육부 불법사교육신고센터 안내",
-"kind": "공식",
-"cat": "법령·정부",
-"used": [
-"q-hw-overcharge"
-],
-"dated": "",
-"cycle": "w"
-},
-{
 "id": "e51c44fa7e",
 "url": "https://star.moe.go.kr/web/contents/m20102.do?schM=view&id=46489",
 "host": "star.moe.go.kr",
@@ -5780,27 +3379,13 @@
 "id": "fc87dad6dd",
 "url": "https://star.moe.go.kr/web/contents/m20103.do?schM=view&id=108056",
 "host": "star.moe.go.kr",
-"name": "학교생활기록 작성 및 관리지침 [시행 2026.3.1.] [교육부훈령 제555호] 제15조·제15조의2",
+"name": "학교생활기록 작성 및 관리지침 [시행 2026.3.1.] [교육부훈령 제555호] 제18조",
 "kind": "공식",
 "cat": "법령·정부",
 "used": [
-"q-dir-free",
 "q-sch-violence"
 ],
 "dated": "2026-02-12",
-"cycle": "w"
-},
-{
-"id": "1cc1e57be2",
-"url": "https://star.moe.go.kr/web/contents/m30103.do?schM=view&id=100642",
-"host": "star.moe.go.kr",
-"name": "학교생활기록부 종합지원포털(교육부·한국교육학술정보원) 기재 문의 — 영재교육원 이수 내용 기재",
-"kind": "공식",
-"cat": "법령·정부",
-"used": [
-"r-record"
-],
-"dated": "2025-12-10",
 "cycle": "w"
 },
 {
@@ -5846,28 +3431,14 @@
 "id": "1879c55e89",
 "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=268711",
 "host": "law.go.kr",
-"name": "공교육 정상화 촉진 및 선행교육 규제에 관한 특별법 제8조(선행교육 및 선행학습 유발행위 금지 등)·제2조(정의)·제10조(대학등의 입학전형 등)·제14조(시정 또는 변경명령)·제16조(적용의 배제) [시행 2025",
+"name": "공교육 정상화 촉진 및 선행교육 규제에 관한 특별법 제10조(대학등의 입학전형 등), 국가법령정보센터",
 "kind": "공식",
 "cat": "법령·판례",
 "used": [
 "preLaw",
-"q-sch-prestudy",
 "q-univ-prep"
 ],
 "dated": "2025-01-31",
-"cycle": "w"
-},
-{
-"id": "5789ec5485",
-"url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=276181",
-"host": "law.go.kr",
-"name": "영재교육 진흥법 제2조(정의)·제8조(영재교육원의 설치·운영) [시행 2025.10.1.] [법률 제21065호], 국가법령정보센터",
-"kind": "공식",
-"cat": "법령·판례",
-"used": [
-"q-eo-class"
-],
-"dated": "2025-10-01",
 "cycle": "w"
 },
 {
@@ -5911,32 +3482,6 @@
 "cycle": "w"
 },
 {
-"id": "92ad9a32fc",
-"url": "https://www.law.go.kr/LSW/lsRvsDocListP.do?lsId=000900",
-"host": "law.go.kr",
-"name": "국가법령정보센터: 초·중등교육법 개정문 — 법률 제21049호(2025-09-16 공포, 2026-03-01 시행), 제20조의5·제20조의7 신설",
-"kind": "공식",
-"cat": "법령·판례",
-"used": [
-"q-life-school-phone-ban"
-],
-"dated": "2026-10-27",
-"cycle": "w"
-},
-{
-"id": "0b2413e71d",
-"url": "https://www.law.go.kr/LSW/lsRvsRsnListP.do?lsId=003956&chrClsCd=010202&lsRvsGubun=all",
-"host": "law.go.kr",
-"name": "소득세법 시행령 제·개정이유(2026-02-27 일부개정, 대통령령 제36129호), 국가법령정보센터",
-"kind": "공식",
-"cat": "법령·판례",
-"used": [
-"q-hw-taxcredit"
-],
-"dated": "2026-02-27",
-"cycle": "w"
-},
-{
 "id": "9716f4be1b",
 "url": "https://www.law.go.kr/LSW/lsRvsRsnListP.do?lsId=005238&lsRvsGubun=all&chrClsCd=010102",
 "host": "law.go.kr",
@@ -5967,19 +3512,6 @@
 "cycle": "w"
 },
 {
-"id": "70c9ac79b3",
-"url": "https://www.law.go.kr/lsLinkProc.do?lsClsCd=OL&lsNm=%EC%98%81%EC%9E%AC%EA%B5%90%EC%9C%A1+%EC%A7%84%ED%9D%A5%EB%B2%95+%EC%8B%9C%ED%96%89%EB%A0%B9&chrClsCd=010202&joNo=002000000&mode=10&joLnkStr=%EC%A0%9C20%EC%A1%B0",
-"host": "law.go.kr",
-"name": "영재교육진흥법 시행령 제20조(영재학급의 설치) [시행 2023.12.12.] [대통령령 제33915호], 국가법령정보센터",
-"kind": "공식",
-"cat": "법령·판례",
-"used": [
-"q-eo-class"
-],
-"dated": "2023-12-12",
-"cycle": "w"
-},
-{
 "id": "c4a65eb914",
 "url": "https://www.law.go.kr/lsLinkProc.do?lsClsCd=OL&lsNm=%EC%A7%80%EB%B0%A9%EB%8C%80%ED%95%99%EB%B0%8F%EC%A7%80%EC%97%AD%EA%B7%A0%ED%98%95%EC%9D%B8%EC%9E%AC%EC%9C%A1%EC%84%B1%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0%EC%8B%9C%ED%96%89%EB%A0%B9&joNo=001000000&mode=10",
 "host": "law.go.kr",
@@ -5992,19 +3524,6 @@
 "r-med-seoul"
 ],
 "dated": "2026-08-11",
-"cycle": "w"
-},
-{
-"id": "ecab814eb6",
-"url": "https://www.law.go.kr/법령/공교육정상화촉진및선행교육규제에관한특별법",
-"host": "law.go.kr",
-"name": "공교육 정상화 촉진 및 선행교육 규제에 관한 특별법(지금 시행 중인 법) 본문, 국가법령정보센터",
-"kind": "공식",
-"cat": "법령·판례",
-"used": [
-"q-sch-prestudy"
-],
-"dated": "2025-01-31",
 "cycle": "w"
 },
 {
@@ -6021,20 +3540,6 @@
 "cycle": "w"
 },
 {
-"id": "02c2acd25e",
-"url": "https://www.law.go.kr/법령/학원의설립·운영및과외교습에관한법률",
-"host": "law.go.kr",
-"name": "학원의 설립·운영 및 과외교습에 관한 법률(학원법), 국가법령정보센터",
-"kind": "공식",
-"cat": "법령·판례",
-"used": [
-"hagwonLaw",
-"q-hagwon"
-],
-"dated": "",
-"cycle": "w"
-},
-{
 "id": "276d6fbe33",
 "url": "https://www.law.go.kr/법령/학원의설립·운영및과외교습에관한법률시행령",
 "host": "law.go.kr",
@@ -6042,38 +3547,10 @@
 "kind": "공식",
 "cat": "법령·판례",
 "used": [
-"q-hagwon",
-"q-refund",
 "refund"
 ],
 "dated": "",
-"cycle": "w"
-},
-{
-"id": "bd9e110e68",
-"url": "https://mediahub.seoul.go.kr/archives/2018638",
-"host": "mediahub.seoul.go.kr",
-"name": "서울시 내 손안에 서울(서울런 자격)",
-"kind": "공식",
-"cat": "언론",
-"used": [
-"q-free"
-],
-"dated": "2026-07-02",
-"cycle": "w"
-},
-{
-"id": "f8c1300c8f",
-"url": "https://cgesc.ajou.ac.kr/main/main.action",
-"host": "cgesc.ajou.ac.kr",
-"name": "2027학년도 아주대학교 과학영재교육원 심화 과정 신입생 모집 안내 — 2 선발일정(신입생 선발 누리집 › 모집요강)",
-"kind": "공식",
-"cat": "영재교육",
-"used": [
-"n25"
-],
-"dated": "",
-"cycle": "w"
+"cycle": "m"
 },
 {
 "id": "593e4c55eb",
@@ -6102,280 +3579,6 @@
 "cycle": "w"
 },
 {
-"id": "5f40daa0fd",
-"url": "https://www.gifted.ac.kr/main/contents/handbook.action?q=818dc7f5562c279207e33664e418a79d1e632e07722a8e4f24224fb3ef873e05",
-"host": "gifted.ac.kr",
-"name": "전북대 과학영재교육원 2027학년도 신입생 모집 요강 — 5. 선발 일정",
-"kind": "공식",
-"cat": "영재교육",
-"used": [
-"n58"
-],
-"dated": "2026-11-18",
-"cycle": "w"
-},
-{
-"id": "84e2d325aa",
-"url": "https://gifted.cbnu.ac.kr",
-"host": "gifted.cbnu.ac.kr",
-"name": "충북대학교 과학영재교육원",
-"kind": "공식",
-"cat": "영재교육",
-"used": [
-"n39"
-],
-"dated": "",
-"cycle": "w"
-},
-{
-"id": "b2147ec7db",
-"url": "https://gifted.cnu.ac.kr/",
-"host": "gifted.cnu.ac.kr",
-"name": "2027학년도 충남대학교 과학영재교육원 영재교육대상자 모집요강(과기부 지정 심화·사사연구과정, 대전시교육청 지정 융합과학 심화과정 — 3개 같은 일정, 2026-08-14 공고) — 5. 선발 일정",
-"kind": "공식",
-"cat": "영재교육",
-"used": [
-"n31"
-],
-"dated": "2026-11-15",
-"cycle": "w"
-},
-{
-"id": "7dcf5dab51",
-"url": "https://gifted.cnu.ac.kr/gifted/program/foundation2.do?mode=view&articleNo=594572&article.offset=0&articleLimit=10",
-"host": "gifted.cnu.ac.kr",
-"name": "2027학년도 충남대학교 과학영재교육원 영재교육대상자 모집요강(과기부 지정 심화·사사연구과정, 대전시교육청 지정 융합과학 심화과정 — 3개 같은 일정, 2026-08-14 공고) — 7. 합격자 선정",
-"kind": "공식",
-"cat": "영재교육",
-"used": [
-"n31"
-],
-"dated": "2026-11-18",
-"cycle": "w"
-},
-{
-"id": "ff0e9a92b0",
-"url": "https://gifted.daejin.ac.kr/giftedindex.do",
-"host": "gifted.daejin.ac.kr",
-"name": "2027학년도 대진대학교 과학영재교육원 신입원생 모집 요강 — 3 전형일정",
-"kind": "공식",
-"cat": "영재교육",
-"used": [
-"n24"
-],
-"dated": "",
-"cycle": "w"
-},
-{
-"id": "03d42ba209",
-"url": "https://gifted.dnue.ac.kr/gifted/CMS/Board/Board.do?mCode=MN039&mode=view&mgr_seq=3&board_seq=18897",
-"host": "gifted.dnue.ac.kr",
-"name": "2027 과학·수학영재 모집요강 공고",
-"kind": "공식",
-"cat": "영재교육",
-"used": [
-"n78"
-],
-"dated": "2026-09-30",
-"cycle": "w"
-},
-{
-"id": "b1758429aa",
-"url": "https://gifted.dnue.ac.kr/gifted/CMS/Board/Board.do?mCode=MN039&mode=view&mgr_seq=3&board_seq=18963",
-"host": "gifted.dnue.ac.kr",
-"name": "대구교대 영재교육원 공지사항",
-"kind": "공식",
-"cat": "영재교육",
-"used": [
-"n78"
-],
-"dated": "2026-10-10",
-"cycle": "w"
-},
-{
-"id": "ae89c8fb79",
-"url": "https://gifted.dnue.ac.kr/gifted/CMS/Contents/Contents.do?mCode=MN007",
-"host": "gifted.dnue.ac.kr",
-"name": "접수방법",
-"kind": "공식",
-"cat": "영재교육",
-"used": [
-"n78"
-],
-"dated": "",
-"cycle": "w"
-},
-{
-"id": "41f94c75a6",
-"url": "https://gifted.dnue.ac.kr/gifted/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsMjM0NTYsWQ==",
-"host": "gifted.dnue.ac.kr",
-"name": "2027학년도 대구경북 과학·수학영재 신입생 모집요강(대구교대 영재교육원 공지 첨부, 2026-09-30)",
-"kind": "공식",
-"cat": "영재교육",
-"used": [
-"n78"
-],
-"dated": "2026-11-15",
-"cycle": "w"
-},
-{
-"id": "9eac67c9a7",
-"url": "https://gifted.gachon.ac.kr/main/contents/handbook.action?q=EMNItRaljCjt6wSP792w0cPwSOHmzsF51X9GKTYe9ms%3D",
-"host": "gifted.gachon.ac.kr",
-"name": "2027학년도 가천대학교 과학영재교육원 사사연구과정(중2) 선발 추가모집 요강 — 1. 선발 일정",
-"kind": "공식",
-"cat": "영재교육",
-"used": [
-"n23"
-],
-"dated": "2026-11-18",
-"cycle": "w"
-},
-{
-"id": "222408b3cb",
-"url": "https://gifted.gachon.ac.kr/main/main.action",
-"host": "gifted.gachon.ac.kr",
-"name": "2027학년도 가천대학교 과학영재교육원 초등심화과정·중등심화과정(중1) 신입생 모집 요강 — 1. 선발 일정(두 요강 같은 일정)",
-"kind": "공식",
-"cat": "영재교육",
-"used": [
-"n23"
-],
-"dated": "",
-"cycle": "w"
-},
-{
-"id": "6b7f99fd92",
-"url": "https://gifted.gknu.ac.kr/module/bbs/list.php?mid=/admission/recruitment",
-"host": "gifted.gknu.ac.kr",
-"name": "모집안내 게시판",
-"kind": "공식",
-"cat": "영재교육",
-"used": [
-"n92"
-],
-"dated": "",
-"cycle": "w"
-},
-{
-"id": "c6d2845b37",
-"url": "https://gifted.gknu.ac.kr/module/bbs/view.php?mid=/admission/recruitment&bdno=1270&rdno=170555",
-"host": "gifted.gknu.ac.kr",
-"name": "국립경국대 과학영재교육원 모집공고",
-"kind": "공식",
-"cat": "영재교육",
-"used": [
-"n92"
-],
-"dated": "2026-09-03",
-"cycle": "w"
-},
-{
-"id": "cbe1243b00",
-"url": "https://gifted.gknu.ac.kr/module/bbs/view.php?mid=/admission/recruitment&bdno=1270&rdno=172552",
-"host": "gifted.gknu.ac.kr",
-"name": "국립경국대 과학영재교육원 2027학년도 모집요강 — 기관추천전형(중1~2, 융합사사연구과정)(모집 공고 첨부, 2026-10-06)",
-"kind": "공식",
-"cat": "영재교육",
-"used": [
-"n92"
-],
-"dated": "2026-11-15",
-"cycle": "w"
-},
-{
-"id": "986f07832f",
-"url": "https://gifted.gknu.ac.kr/module/bbs/view.php?mid=/admission/recruitment&bdno=1270&rdno=172553",
-"host": "gifted.gknu.ac.kr",
-"name": "국립경국대 과학영재교육원 2027학년도 모집요강 — 교사관찰추천전형(초4~6)(모집 공고 첨부, 2026-10-06)",
-"kind": "공식",
-"cat": "영재교육",
-"used": [
-"n92"
-],
-"dated": "2026-11-15",
-"cycle": "w"
-},
-{
-"id": "591b81fc45",
-"url": "https://gifted.gnue.ac.kr/images/newgifted/download/appendix_04_20260915.pdf",
-"host": "gifted.gnue.ac.kr",
-"name": "2027학년도 광주교육대학교 영재교육원 신입생 모집 요강 — Ⅲ. 선발 일정(영재교육원 누리집 입학안내 › 모집요강)",
-"kind": "공식",
-"cat": "영재교육",
-"used": [
-"n53"
-],
-"dated": "2026-11-15",
-"cycle": "w"
-},
-{
-"id": "1310983d0e",
-"url": "https://gifted.gnue.ac.kr/index.9is?contentUid=4a9f18ab6fcb578b016fe268c5de32ab",
-"host": "gifted.gnue.ac.kr",
-"name": "모집요강(입학안내)",
-"kind": "공식",
-"cat": "영재교육",
-"used": [
-"n53"
-],
-"dated": "",
-"cycle": "w"
-},
-{
-"id": "be30aabc8b",
-"url": "https://gifted.gnue.ac.kr/planweb/board/view.9is?dataUid=4a9f18ab5ea9092f015eb81025a12642&nttId=9016702&boardUid=4a9f18ab6fcb578b016fe1f1e6b03142&contentUid=4a9f18ab6fcb578b016fe3026624336a&portalBoardId=BBSMSTR_000001431298",
-"host": "gifted.gnue.ac.kr",
-"name": "2027 신입생 모집 안내(영재교육원 공지)",
-"kind": "공식",
-"cat": "영재교육",
-"used": [
-"n53"
-],
-"dated": "",
-"cycle": "w"
-},
-{
-"id": "0d27f88e0c",
-"url": "https://gifted.gwnu.ac.kr/bbs/gifted/1283/155935/download.do",
-"host": "gifted.gwnu.ac.kr",
-"name": "2027학년도 강원대학교 과학영재교육원 영재교육대상자 선발 모집요강(2026-09-10 공고) — 1. 선발 일정(3쪽) · 강릉·원주캠퍼스 선발일정 및 지원방법(7쪽)",
-"kind": "공식",
-"cat": "영재교육",
-"used": [
-"n106",
-"n49"
-],
-"dated": "2026-11-15",
-"cycle": "w"
-},
-{
-"id": "f18b4ac6a4",
-"url": "https://gifted.jejunu.ac.kr/gifted/community/notice.htm?act=view&seq=261235",
-"host": "gifted.jejunu.ac.kr",
-"name": "제주대 과학영재교육원 2026학년도 선발 안내(막힘)",
-"kind": "공식",
-"cat": "영재교육",
-"used": [
-"n70"
-],
-"dated": "",
-"cycle": "w"
-},
-{
-"id": "955531dbee",
-"url": "https://gifted.jejunu.ac.kr/gifted/selection/qna.htm?act=view&seq=279875",
-"host": "gifted.jejunu.ac.kr",
-"name": "2027학년도 제주대학교 과학영재교육원 영재교육대상자 모집요강",
-"kind": "공식",
-"cat": "영재교육",
-"used": [
-"n70"
-],
-"dated": "2026-11-14",
-"cycle": "w"
-},
-{
 "id": "d24a01ccb3",
 "url": "https://gifted.pusan.ac.kr/bbs/gifted/1366/1463028/artclView.do",
 "host": "gifted.pusan.ac.kr",
@@ -6383,44 +3586,9 @@
 "kind": "공식",
 "cat": "영재교육",
 "used": [
-"pnu27",
-"q-eo-when",
-"q-uni-eo",
-"r-once",
-"r-one-center",
-"r-pnu-grade",
-"un"
+"pnu27"
 ],
 "dated": "2026-09-16",
-"cycle": "w"
-},
-{
-"id": "bf4d6a8fc0",
-"url": "https://gifted.pusan.ac.kr/bbs/gifted/1366/1529654/download.do",
-"host": "gifted.pusan.ac.kr",
-"name": "2027학년도 부산대학교 과학영재교육원 심화과정 영재교육대상자 선발 모집요강",
-"kind": "공식",
-"cat": "영재교육",
-"used": [
-"pnu-gifted",
-"q-eo-quit",
-"q-eo-recommend",
-"un"
-],
-"dated": "2026-09-16",
-"cycle": "w"
-},
-{
-"id": "a858b2e343",
-"url": "https://gifted.pusan.ac.kr/gifted/11091/subview.do",
-"host": "gifted.pusan.ac.kr",
-"name": "부산대 과학영재교육원 공지사항",
-"kind": "공식",
-"cat": "영재교육",
-"used": [
-"un"
-],
-"dated": "",
 "cycle": "m"
 },
 {
@@ -6435,98 +3603,6 @@
 ],
 "dated": "2025-09-22",
 "cycle": "m"
-},
-{
-"id": "7340fc1e9b",
-"url": "https://gifted.snu.ac.kr",
-"host": "gifted.snu.ac.kr",
-"name": "2027학년도 서울대학교 과학영재교육원 심화과정 신입생 모집 안내(공고 2026-08-07)",
-"kind": "공식",
-"cat": "영재교육",
-"used": [
-"n05"
-],
-"dated": "2026-11-14",
-"cycle": "w"
-},
-{
-"id": "a29c87f2f0",
-"url": "https://gifted.snue.ac.kr/",
-"host": "gifted.snue.ac.kr",
-"name": "2027학년도 서울교육대학교 과학영재교육원 신입생 모집 요강",
-"kind": "공식",
-"cat": "영재교육",
-"used": [
-"n07"
-],
-"dated": "2026-11-14",
-"cycle": "w"
-},
-{
-"id": "d6b11fb2fe",
-"url": "https://gifted.ulsan.ac.kr/gifted/3266",
-"host": "gifted.ulsan.ac.kr",
-"name": "울산대 과학영재교육원 공지사항",
-"kind": "공식",
-"cat": "영재교육",
-"used": [
-"n85"
-],
-"dated": "",
-"cycle": "w"
-},
-{
-"id": "53ef0ba232",
-"url": "https://gifted1.kongju.ac.kr/gifted/18650/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGZ2lmdGVkJTJGMjM2NCUyRjQzMzc1OSUyRmFydGNsVmlldy5kbyUzRg%3D%3D",
-"host": "gifted1.kongju.ac.kr",
-"name": "국립공주대 과학영재교육원 2027학년도 초등부 심화과정 신입생 선발 모집요강 — Ⅲ. 전형 일정(과학영재교육원 공지 '2027학년도 신입생 선발 안내' 첨부)",
-"kind": "공식",
-"cat": "영재교육",
-"used": [
-"n34",
-"n44"
-],
-"dated": "2026-11-18",
-"cycle": "w"
-},
-{
-"id": "b4ebac173c",
-"url": "https://giftededu.yonsei.ac.kr/",
-"host": "giftededu.yonsei.ac.kr",
-"name": "연세대학교 과학영재교육원 2027학년도 신입생 모집요강(입학전형 일정)",
-"kind": "공식",
-"cat": "영재교육",
-"used": [
-"n06"
-],
-"dated": "2026-08-07",
-"cycle": "w"
-},
-{
-"id": "f969f4d57a",
-"url": "https://www.gise.kr/gise/cm/cntnts/cntntsView.do?mi=10775&cntntsId=1612",
-"host": "gise.kr",
-"name": "부설영재교육원 안내",
-"kind": "공식",
-"cat": "영재교육",
-"used": [
-"n15"
-],
-"dated": "",
-"cycle": "w"
-},
-{
-"id": "a293a71c24",
-"url": "https://www.gise.kr/gise/na/ntt/selectNttInfo.do?mi=10751&bbsId=6147&nttSn=1200499",
-"host": "gise.kr",
-"name": "경기도교육청미래과학교육원 2027 영재교육대상자 선발 공고 안내(2026-09-28) — 본문 일정 그림(진로특화·융합탐구 과정)",
-"kind": "공식",
-"cat": "영재교육",
-"used": [
-"n15"
-],
-"dated": "2026-11-04",
-"cycle": "w"
 },
 {
 "id": "3a18135145",
@@ -6552,71 +3628,6 @@
 "n10"
 ],
 "dated": "",
-"cycle": "w"
-},
-{
-"id": "398d1cac44",
-"url": "https://koreascience.or.kr/article/JAKO202306447812818.pdf",
-"host": "koreascience.or.kr",
-"name": "윤예진 외 2023, 한국 성인의 식생활지침 인식수준(J Nutr Health 56(6):742-755) — 지침 내용 요약",
-"kind": "공식",
-"cat": "영재교육",
-"used": [
-"q-life-breakfast"
-],
-"dated": "2026-10-27",
-"cycle": "w"
-},
-{
-"id": "a2ed1d1034",
-"url": "https://seigy.knu.ac.kr/student",
-"host": "seigy.knu.ac.kr",
-"name": "경북대 과학영재교육원 학생선발",
-"kind": "공식",
-"cat": "영재교육",
-"used": [
-"n79"
-],
-"dated": "",
-"cycle": "w"
-},
-{
-"id": "35ff73ff10",
-"url": "https://seigy.knu.ac.kr/student/44",
-"host": "seigy.knu.ac.kr",
-"name": "경북대 과학영재교육원 2027 초등심화 모집 요강",
-"kind": "공식",
-"cat": "영재교육",
-"used": [
-"n79"
-],
-"dated": "",
-"cycle": "w"
-},
-{
-"id": "339ddc14ee",
-"url": "https://seigy.knu.ac.kr/student/45",
-"host": "seigy.knu.ac.kr",
-"name": "2027학년도 경북대 과학영재교육원 중학심화·중학사사연구과정 신입생 선발 모집 요강 — 전형 일정",
-"kind": "공식",
-"cat": "영재교육",
-"used": [
-"n79"
-],
-"dated": "2026-11-13",
-"cycle": "w"
-},
-{
-"id": "7edcda7c12",
-"url": "https://seigy.knu.ac.kr/student/46",
-"host": "seigy.knu.ac.kr",
-"name": "2027학년도 경북대 과학영재교육원 초등기초과정(경북 초4) 입학 전형 계획 — 전형 일정",
-"kind": "공식",
-"cat": "영재교육",
-"used": [
-"n79"
-],
-"dated": "2026-11-13",
 "cycle": "w"
 },
 {
@@ -7163,19 +4174,6 @@
 "cycle": "w"
 },
 {
-"id": "d26bd3a1d8",
-"url": "https://admission.csia.hs.kr/?act=board.read&code=1611&num=419&id=403",
-"host": "admission.csia.hs.kr",
-"name": "2027학년도 청심국제중학교 신입생 전형요항(입학센터) — 06 전형일정",
-"kind": "공식",
-"cat": "학교",
-"used": [
-"n101"
-],
-"dated": "2026-11-07",
-"cycle": "w"
-},
-{
 "id": "fccbb18946",
 "url": "https://admission.dg1s.hs.kr/",
 "host": "admission.dg1s.hs.kr",
@@ -7365,19 +4363,6 @@
 "cycle": "w"
 },
 {
-"id": "3f66d82164",
-"url": "https://daewon.ms.kr/?act=doc&mcode=111017",
-"host": "daewon.ms.kr",
-"name": "2027학년도 대원국제중학교 신입생 입학 전형 요강(학교 누리집) — 05 전형 일정",
-"kind": "공식",
-"cat": "학교",
-"used": [
-"n100"
-],
-"dated": "2026-11-18",
-"cycle": "w"
-},
-{
 "id": "e59928ac65",
 "url": "https://djflhs.djsch.kr/boardCnts/list.do?boardID=98882&m=0506&s=djflhs",
 "host": "djflhs.djsch.kr",
@@ -7440,19 +4425,6 @@
 "n03"
 ],
 "dated": "2026-11-15",
-"cycle": "w"
-},
-{
-"id": "8005a76545",
-"url": "https://gasuwones.djsch.kr/boardCnts/list.do?type=default&page=1&m=020101&s=gasuwones&boardID=121349",
-"host": "gasuwones.djsch.kr",
-"name": "2027년 대전광역시교육청 동·서부글로벌영재교육원 영재교육대상자 모집 요강(2026. 9.)",
-"kind": "공식",
-"cat": "학교",
-"used": [
-"n28"
-],
-"dated": "2026-11-14",
 "cycle": "w"
 },
 {
@@ -7716,20 +4688,6 @@
 "n02"
 ],
 "dated": "2026-10-26",
-"cycle": "w"
-},
-{
-"id": "bd7945eca6",
-"url": "https://www.younghoon.ms.kr/younghoon_m/education-intro/admission-current-year.do?mode=view&articleNo=64490&article.offset=0&articleLimit=10",
-"host": "younghoon.ms.kr",
-"name": "2027학년도 영훈국제중학교 신입생 입학 전형 요강(학교 누리집 신입학 자료) — Ⅵ 전형 일정",
-"kind": "공식",
-"cat": "학교",
-"used": [
-"n99",
-"q-sch-intl-middle"
-],
-"dated": "2026-11-07",
 "cycle": "w"
 }
 ]

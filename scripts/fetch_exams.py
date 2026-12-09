@@ -2,7 +2,9 @@
 나이스 학사일정(Open API) → 초·중·고등학교 시험(중간·기말·지필평가)과 주요 행사 날짜만 골라 data/exams.json에 모읍니다.
 
 - 나이스 학사일정은 시도교육청 코드와 학교 코드가 필수라서, 학교마다 한 번씩 부릅니다.
-- 매일 학교의 1/7씩 돌아가며 받아, 모든 학교를 1주일에 한 번 새로 받습니다(MODE=rotate).
+- 실행마다 받은 날(at)이 가장 오래된 학교부터 받습니다(MODE=rotate — 7일 넘게 묵은 학교 전부, 모자라면 전체의 1/7까지 채움).
+  그래서 깃허브 예약이 하루 빠지거나 자정을 넘겨 돌아도 다음 실행이 밀린 학교를 먼저 받아, 모든 학교를 1주일 안팎에 한 번 새로 받습니다.
+  (2026-12-09 전에는 날짜(toordinal % 7)로 몫을 정해, 빠진 날의 몫이 1주일 더 밀렸습니다 — 12/5·12/8 몫 중·고 1,639곳이 8~11일 묵음.)
   처음 한 번은 MODE=all로 전부 받습니다.
 - 하루 호출 한도(ERROR-337)에 걸리면 그때까지 받은 것을 저장하고 멈춥니다. 한 번도 못 받은 학교는 다음 실행 때 먼저 받습니다.
 - 학교가 나이스에 올린 행사 이름을 기준으로 거릅니다. 이름이 학교마다 달라서, 거른 이름과 놓친 이름을
@@ -18,7 +20,6 @@
 import collections
 import csv
 import datetime
-import hashlib
 import json
 import os
 import re
@@ -133,11 +134,17 @@ def group_exams(rows):
     return out
 
 
-def pick_today(schools, mode, today):
+def pick_today(schools, mode, today, got=None):
+    """rotate: 받은 날(at)이 오래된 학교부터 — 7일 넘게 묵은 학교 전부 + 모자라면 전체의 1/7까지(2026-12-09).
+    같은 날 받은 학교끼리는 중·고 먼저, 그다음 학교 코드 순. got은 exams.json의 schools(학교코드 → {'at': 받은 날})."""
     if mode == 'all':
         return list(schools)
-    k = today.toordinal() % 7
-    return [s for s in schools if int(hashlib.md5(s['code'].encode()).hexdigest(), 16) % 7 == k]
+    got = got or {}
+    share = -(-len(schools) // 7)
+    due = (today - datetime.timedelta(days=7)).isoformat()
+    order = sorted(schools, key=lambda s: ((got.get(s['code']) or {}).get('at') or '', s.get('level') == 'e', s['code']))
+    overdue = sum(1 for s in order if ((got.get(s['code']) or {}).get('at') or '') <= due)
+    return order[:max(share, overdue)]
 
 
 def load_json(path, default):
@@ -171,7 +178,7 @@ def main(fetch_school=None, now=None):
     never_mh = [s for s in never if s['level'] != 'e']
     never_e = [s for s in never if s['level'] == 'e']
     seen = {s['code'] for s in never}
-    todo = never_mh + [s for s in pick_today(schools, MODE, today) if s['code'] not in seen] + never_e
+    todo = never_mh + [s for s in pick_today([s for s in schools if s['code'] not in seen], MODE, today, data['schools'])] + never_e
     if MODE != 'all':
         todo = todo[:MAX_PER_RUN]
     stats = collections.Counter()

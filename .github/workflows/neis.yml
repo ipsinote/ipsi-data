@@ -5,6 +5,13 @@ on:
     - cron: '17 6 * * *'   # 매일 오후 3시 17분(한국 시간) = 같은 날 6시 17분(UTC). 2026-11-12 17:2x 대표 결정 '오후 3시 17분으로':
                            # 11/11 밤 8시 17분 예약이 7시간 23분 늦게(04:17) 끝나 04:10 '자료 점검'이 7분 앞서 읽음 → 경보. 깃허브가 7시간 넘게 늦어도 자정 전에 끝나게
                            # (그 전: 11/11 '전날 밤 8시 17분', 예전 04:30)
+    # 예비 예약 3개(2026-12-09 — 운영실 '자료 수집기 자료가 36시간 넘게 그대로'): 12/7 예약이 통째로 빠지고(실행 자체가 안 생김)
+    #  12/8 예약은 12시간 늦게(12/9 03:23 시작 · 04:14 끝) 돌아, 04:14 자료 점검이 12/7 01:22 기록을 보고 경보.
+    #  깃허브 문서: 예약은 붐빌 때 늦어지고 일부는 빠질 수 있음 · 한 워크플로에 예약 여러 개 가능(docs.github.com 'Events that trigger
+    #  workflows' schedule, 확인 2026-12-09). 아래 '이미 받았는지 보기'가 마지막 성공 20시간 안이면 쉬므로 실제로 받는 것은 하루 한 번 안팎.
+    - cron: '43 12 * * *'  # 밤 9시 43분(한국 시간)
+    - cron: '43 18 * * *'  # 새벽 3시 43분(한국 시간)
+    - cron: '43 0 * * *'   # 아침 9시 43분(한국 시간)
   workflow_dispatch:        # Actions 화면에서 'Run workflow'로 바로 실행
     inputs:
       mode:
@@ -38,24 +45,52 @@ jobs:
           fi
       - uses: actions/checkout@v4
         if: steps.key.outputs.ready == 'yes'
-      - uses: actions/setup-python@v5
+        with:
+          ref: main   # 2026-12-09: 늦게 시작한 예약도 예약이 생긴 때가 아니라 지금의 main(앞 실행이 올린 status.json·exams.json)을 받음
+      - name: 이미 받았는지 보기(예약만 — 마지막 성공이 20시간 안이면 오늘은 쉼 · 손으로 누른 실행은 늘 받음)
+        id: fresh
         if: steps.key.outputs.ready == 'yes'
+        env:
+          EVENT: ${{ github.event_name }}
+          SCHED: ${{ github.event.schedule }}
+        run: |
+          python3 - <<'PY'
+          import json, os, datetime
+          skip, why = 'no', '손으로 누른 실행'
+          if os.environ['EVENT'] == 'schedule':
+              why = '기록 없음'
+              try:
+                  st = json.load(open('data/status.json', encoding='utf-8'))
+                  if st.get('conclusion') == 'success' and st.get('finishedAt'):
+                      fin = datetime.datetime.strptime(st['finishedAt'], '%Y-%m-%dT%H:%M:%SZ').replace(tzinfo=datetime.timezone.utc)
+                      h = (datetime.datetime.now(datetime.timezone.utc) - fin).total_seconds() / 3600
+                      why = '마지막 성공 %.1f시간 전' % h
+                      skip = 'yes' if h < 20 else 'no'
+                  else:
+                      why = '마지막 결과 %s' % st.get('conclusion')
+              except Exception as e:
+                  why = 'status.json 읽기 실패(%s)' % type(e).__name__
+          print('예약 %s · %s → %s' % (os.environ.get('SCHED') or '-', why, '쉼' if skip == 'yes' else '받음'))
+          open(os.environ['GITHUB_OUTPUT'], 'a').write('skip=%s\n' % skip)
+          PY
+      - uses: actions/setup-python@v5
+        if: steps.key.outputs.ready == 'yes' && steps.fresh.outputs.skip != 'yes'
         with:
           python-version: '3.12'
       - name: 학교 목록 받기
-        if: steps.key.outputs.ready == 'yes'
+        if: steps.key.outputs.ready == 'yes' && steps.fresh.outputs.skip != 'yes'
         env:
           NEIS_KEY: ${{ secrets.NEIS_KEY }}
         run: python scripts/fetch_schools.py
       - name: 시험 날짜 받기(중·고등학교 학사일정)
-        if: steps.key.outputs.ready == 'yes'
+        if: steps.key.outputs.ready == 'yes' && steps.fresh.outputs.skip != 'yes'
         env:
           NEIS_KEY: ${{ secrets.NEIS_KEY }}
           MODE: ${{ github.event.inputs.mode || 'rotate' }}
         run: python scripts/fetch_exams.py
       - name: 실행 결과 남기기(data/status.json — 운영실 '자료 수집기' 상태의 근거)
         # 예약 작업 세션에서는 GitHub API가 막혀 실행 기록을 못 읽는다. 저장소 복사는 되므로 결과를 파일로 남긴다(성공·실패 모두).
-        if: always() && steps.key.outputs.ready == 'yes'
+        if: always() && steps.key.outputs.ready == 'yes' && steps.fresh.outputs.skip != 'yes'
         env:
           CONCLUSION: ${{ job.status }}
           STARTED: ${{ steps.key.outputs.started }}
@@ -75,7 +110,7 @@ jobs:
           print(st)
           PY
       - name: 바뀐 것이 있으면 저장
-        if: always() && steps.key.outputs.ready == 'yes'
+        if: always() && steps.key.outputs.ready == 'yes' && steps.fresh.outputs.skip != 'yes'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

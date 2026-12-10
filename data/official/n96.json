@@ -2,50 +2,189 @@
  "id": "n96",
  "org": "창원과학고",
  "what": "앞으로 120일 안 일정 1단계",
- "checkedAt": "2026-12-10T18:04:28+09:00",
+ "checkedAt": "2026-12-11T06:32:56+09:00",
  "opened": [
   {
-   "url": "https://highschool.gne.go.kr/s10/hsa/archive/notice.do",
+   "url": "https://csh-h.gne.go.kr/csh-h/na/ntt/selectNttInfo.do?nttSn=100271844&mi=503446",
    "status": "ok"
   },
   {
-   "url": "https://highschool.gne.go.kr/s10/hsa/archive/noticeDetail.do?boardSeq=45",
+   "url": "https://csh-h.gne.go.kr/csh-h/main.do",
    "status": "ok"
   },
   {
-   "url": "https://highschool.gne.go.kr/s10/hsa/archive/noticeDetail.do?boardSeq=44",
+   "url": "https://csh-h.gne.go.kr/csh-h/na/ntt/selectNttList.do?mi=126722&bbsId=107505",
+   "status": "ok"
+  },
+  {
+   "url": "https://csh-h.gne.go.kr/csh-h/na/ntt/selectNttList.do?mi=233225&bbsId=212433",
+   "status": "ok"
+  },
+  {
+   "url": "https://csh-h.gne.go.kr/csh-h/na/ntt/selectNttList.do?mi=503446&bbsId=168087",
+   "status": "ok"
+  },
+  {
+   "url": "https://csh-h.gne.go.kr/csh-h/na/ntt/selectNttInfo.do?nttSn=100648325&mi=503446",
+   "status": "ok"
+  },
+  {
+   "url": "https://csh-h.gne.go.kr/csh-h/na/ntt/selectNttInfo.do?nttSn=100556466&mi=503446",
+   "status": "ok"
+  },
+  {
+   "url": "https://csh-h.gne.go.kr/csh-h/na/ntt/selectNttInfo.do?nttSn=100456591&mi=503446",
    "status": "ok"
   }
  ],
  "notices": [
   {
-   "title": "2027학년도 타학군 거주이전(예정)자 입학 전 재배정 계획",
-   "url": "https://highschool.gne.go.kr/s10/hsa/archive/noticeDetail.do?boardSeq=45"
+   "title": "2027학년도 신입생 선발 최종 면접 대상자 발표 일시 등 안내",
+   "url": "https://csh-h.gne.go.kr/csh-h/na/ntt/selectNttInfo.do?nttSn=100648325&mi=503446"
   },
   {
-   "title": "2027학년도 평준화지역 일반고 입학전형 요강",
-   "url": "https://highschool.gne.go.kr/s10/hsa/archive/noticeDetail.do?boardSeq=44"
+   "title": "2027. 신입생 입학전형 소집면담 유의사항 안내",
+   "url": "https://csh-h.gne.go.kr/csh-h/na/ntt/selectNttInfo.do?nttSn=100556466&mi=503446"
+  },
+  {
+   "title": "2027학년도 창원과학고등학교 신입생 입학전형 지원 절차 안내",
+   "url": "https://csh-h.gne.go.kr/csh-h/na/ntt/selectNttInfo.do?nttSn=100456591&mi=503446"
   }
  ],
  "ged": [],
  "titles": [
   {
-   "url": "https://highschool.gne.go.kr/s10/hsa/archive/noticeDetail.do?boardSeq=45",
-   "title": "공지사항 - 경상남도교육청 고입포털"
+   "url": "https://csh-h.gne.go.kr/csh-h/na/ntt/selectNttInfo.do?nttSn=100271844&mi=503446",
+   "title": "입학관련공지 | 창원과학고등학교"
   },
   {
-   "url": "https://highschool.gne.go.kr/s10/hsa/archive/noticeDetail.do?boardSeq=44",
-   "title": "공지사항 - 경상남도교육청 고입포털"
+   "url": "https://csh-h.gne.go.kr/csh-h/na/ntt/selectNttInfo.do?nttSn=100648325&mi=503446",
+   "title": "입학관련공지 | 창원과학고등학교"
+  },
+  {
+   "url": "https://csh-h.gne.go.kr/csh-h/na/ntt/selectNttInfo.do?nttSn=100556466&mi=503446",
+   "title": "입학관련공지 | 창원과학고등학교"
+  },
+  {
+   "url": "https://csh-h.gne.go.kr/csh-h/na/ntt/selectNttInfo.do?nttSn=100456591&mi=503446",
+   "title": "입학관련공지 | 창원과학고등학교"
   }
  ],
- "files": [],
- "lines": [],
- "status": "found-no-dates",
- "route": 3,
+ "files": [
+  {
+   "url": "https://csh-h.gne.go.kr/common/nttFileDownload.do?fileKey=6c43ee7cecbe99fb78266deb1ad18f80",
+   "name": "2026학년도 창원과학고 신입생 선발 면접 문항(과학중심융합).pdf (다운로드 : 2802회)",
+   "status": "robots"
+  },
+  {
+   "url": "https://csh-h.gne.go.kr/common/nttFileDownload.do?fileKey=d96d10a260af07b17275c42d3d94167a",
+   "name": "2026학년도 창원과학고 신입생 선발 면접 문항(수학중심융합).pdf (다운로드 : 2958회)",
+   "status": "robots"
+  },
+  {
+   "url": "https://csh-h.gne.go.kr/common/nttFileDownload.do?fileKey=fc34bfdd80294169ae6d64aba23de8c3",
+   "name": "2027학년도 창원과학고등학교 입학전형 요강.pdf (다운로드 : 5612회)",
+   "status": "robots"
+  },
+  {
+   "url": "https://csh-h.gne.go.kr/images/sch/schl/csh-h/sub/S_visual.png",
+   "name": "본문 그림",
+   "status": "ok",
+   "reader": "ocr",
+   "type": "image",
+   "bytes": 218549,
+   "sha1": "9193b03d1eb0",
+   "lines": 0
+  },
+  {
+   "url": "https://csh-h.gne.go.kr/common/nttFileDownload.do?fileKey=553e7c77838dbbd0a51b6f315e71eeba",
+   "name": "면접평가 유의사항(홈페이지 게시).pdf (다운로드 : 644회)",
+   "status": "robots"
+  },
+  {
+   "url": "https://csh-h.gne.go.kr/common/nttFileDownload.do?fileKey=181212bc1ee13dbbc3a0c73044acdc7d",
+   "name": "소집면담 안내문.pdf (다운로드 : 512회)",
+   "status": "robots"
+  },
+  {
+   "url": "https://csh-h.gne.go.kr/images/sch/schl/csh-h/sub/S_visual.png",
+   "name": "본문 그림",
+   "status": "ok",
+   "reader": "ocr",
+   "type": "image",
+   "bytes": 218549,
+   "sha1": "9193b03d1eb0",
+   "lines": 0
+  },
+  {
+   "url": "https://csh-h.gne.go.kr/common/nttFileDownload.do?fileKey=8021e291b39376545f81706c790f9120",
+   "name": "경남고입_원서접수_사용자매뉴얼_창원과학고 지원자용.pdf (다운로드 : 1652회)",
+   "status": "robots"
+  }
+ ],
+ "lines": [
+  {
+   "text": "[면접평가 대상자 발표 일시] | 1. 2026. 11. 13.(금) 17:00",
+   "dates": [
+    "2026-11-13"
+   ],
+   "words": [
+    "면접",
+    "발표"
+   ],
+   "src": "https://csh-h.gne.go.kr/csh-h/na/ntt/selectNttInfo.do?nttSn=100648325&mi=503446"
+  },
+  {
+   "text": "[면접평가 대상자 유의사항 등 안내] | - 2026. 11. 13.(금) 17:00 이후 대상자 학교로 공문 발송함",
+   "dates": [
+    "2026-11-13"
+   ],
+   "words": [
+    "면접"
+   ],
+   "src": "https://csh-h.gne.go.kr/csh-h/na/ntt/selectNttInfo.do?nttSn=100648325&mi=503446"
+  },
+  {
+   "text": "1. 원서 접수 기간 : 2026. 8. 24.(월) 10:00 ~ 8. 26.(수) 14:00",
+   "dates": [
+    "2026-08-24",
+    "2026-08-26"
+   ],
+   "words": [
+    "원서",
+    "접수"
+   ],
+   "src": "https://csh-h.gne.go.kr/csh-h/na/ntt/selectNttInfo.do?nttSn=100456591&mi=503446"
+  },
+  {
+   "text": "2027학년도 창원과학고등학교 신입생 입학전형 지원 절차를 안내해 드립니다. | (추천인 추천서 입력 제출 : 2026. 8. 24.(월) 10:00 ~ 8. 27.(목) 17:00)",
+   "dates": [
+    "2026-08-24",
+    "2026-08-27"
+   ],
+   "words": [
+    "지원"
+   ],
+   "src": "https://csh-h.gne.go.kr/csh-h/na/ntt/selectNttInfo.do?nttSn=100456591&mi=503446"
+  },
+  {
+   "text": "2. 원서 접수 : 로그인 - 경상남도교육청 고입포털 | (1) 2026. 8. 26.(수)까지 유효(우체국 소인 기준), 등기우편 및 방문제출 모두 가능(등기우편 제출 적극 권장)",
+   "dates": [
+    "2026-08-26"
+   ],
+   "words": [
+    "원서",
+    "접수"
+   ],
+   "src": "https://csh-h.gne.go.kr/csh-h/na/ntt/selectNttInfo.do?nttSn=100456591&mi=503446"
+  }
+ ],
+ "status": "dates",
+ "route": 1,
  "tried": [
   {
-   "rank": 3,
-   "status": "found-no-dates"
+   "rank": 1,
+   "status": "dates"
   }
  ]
 }

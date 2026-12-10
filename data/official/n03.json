@@ -2,7 +2,7 @@
  "id": "n03",
  "org": "서울 고입",
  "what": "앞으로 120일 안 일정 22단계",
- "checkedAt": "2026-12-10T18:01:06+09:00",
+ "checkedAt": "2026-12-11T06:29:11+09:00",
  "opened": [
   {
    "url": "https://jinhak.sen.go.kr/subList/20000000430",
@@ -69,12 +69,12 @@
    "sha1": "9949974491e6"
   },
   {
-   "url": "https://ewha-gfh.hs.kr/bbs/download.php?bo_table=0201&wr_id=1345&no=0&nonce=4af641cf6ddc28fac77e|1796900497|474c737f62d2e1f8647faa718d367cfa12e3bd36",
+   "url": "https://ewha-gfh.hs.kr/bbs/download.php?bo_table=0201&wr_id=1345&no=0&nonce=87db8933980b6d73fd20|1796945384|bf772d4511c33e138c6265d394494ca1e8414657",
    "name": "개인정보 수집이용 동의서_지원자용.pdf",
    "status": "robots"
   },
   {
-   "url": "https://ewha-gfh.hs.kr/bbs/download.php?bo_table=0201&wr_id=1345&no=1&nonce=4af641cf6ddc28fac77e|1796900497|474c737f62d2e1f8647faa718d367cfa12e3bd36",
+   "url": "https://ewha-gfh.hs.kr/bbs/download.php?bo_table=0201&wr_id=1345&no=1&nonce=87db8933980b6d73fd20|1796945384|bf772d4511c33e138c6265d394494ca1e8414657",
    "name": "개인정보 수집이용 동의서_보호자용.pdf",
    "status": "robots"
   },
@@ -89,12 +89,12 @@
    "lines": 0
   },
   {
-   "url": "https://ewha-gfh.hs.kr/bbs/download.php?bo_table=0201&wr_id=1343&no=0&nonce=f35c41430ee38271355e|1796900501|c8a68b69c077993045fe12f6c8d04d7e6fa442d0",
+   "url": "https://ewha-gfh.hs.kr/bbs/download.php?bo_table=0201&wr_id=1343&no=0&nonce=b8871c41d33315e3681b|1796945388|429b60f48a0f9a3b60a5c4b5429996df5682801c",
    "name": "2027년도 제14기 한성노벨영_수재장학생 선발 공고.pdf",
    "status": "robots"
   },
   {
-   "url": "https://ewha-gfh.hs.kr/bbs/download.php?bo_table=0201&wr_id=1343&no=1&nonce=f35c41430ee38271355e|1796900501|c8a68b69c077993045fe12f6c8d04d7e6fa442d0",
+   "url": "https://ewha-gfh.hs.kr/bbs/download.php?bo_table=0201&wr_id=1343&no=1&nonce=b8871c41d33315e3681b|1796945388|429b60f48a0f9a3b60a5c4b5429996df5682801c",
    "name": "2027년도 제14기 한성노벨영_수재장학생 추천의뢰서.pdf",
    "status": "robots"
   }

@@ -2,8 +2,12 @@
  "id": "n48",
  "org": "민족사관고",
  "what": "원서 접수 — 강원교육청 2027 고입 기본계획(HWP 첨부, 다른 기관의 공식 글 · 학교 누리집은 robots로 막힘)",
- "checkedAt": "2026-12-10T17:56:34+09:00",
+ "checkedAt": "2026-12-11T06:24:26+09:00",
  "opened": [
+  {
+   "url": "https://www.minjok.hs.kr/uploads/rolling/1788219410_d37e4027975b54b9b67d.pdf",
+   "status": "ok"
+  },
   {
    "url": "https://www.gwe.go.kr/main/bbs/view.do?bbsSn=50617&key=m2307210603513",
    "status": "robots",
@@ -35,6 +39,10 @@
  "ged": [],
  "titles": [
   {
+   "url": "https://www.minjok.hs.kr/uploads/rolling/1788219410_d37e4027975b54b9b67d.pdf",
+   "title": "첨부: 1788219410_d37e4027975b54b9b67d.pdf"
+  },
+  {
    "url": "https://www.minjok.hs.kr/apply/admission/2027/",
    "title": ":::민족사관고등학교 2027학년도 신입생 모집 :::"
   },
@@ -43,8 +51,121 @@
    "title": "민족사관고등학교"
   }
  ],
- "files": [],
+ "files": [
+  {
+   "url": "https://www.minjok.hs.kr/uploads/rolling/1788219410_d37e4027975b54b9b67d.pdf",
+   "name": "1788219410_d37e4027975b54b9b67d.pdf",
+   "status": "ok",
+   "direct": true,
+   "type": "pdf",
+   "bytes": 538497,
+   "sha1": "adab417f51c0",
+   "lines": 9
+  }
+ ],
  "lines": [
+  {
+   "text": "민족사관고등학교 신입생 모집 요강 | 2026. 8. 25.",
+   "dates": [
+    "2026-08-25"
+   ],
+   "words": [
+    "민족사관"
+   ],
+   "src": "https://www.minjok.hs.kr/uploads/rolling/1788219410_d37e4027975b54b9b67d.pdf"
+  },
+  {
+   "text": "접수 | 2026. 12. 8(화) 오전 9시~12. 10(목) 12시(정오)",
+   "dates": [
+    "2026-12-08",
+    "2026-12-10"
+   ],
+   "words": [
+    "접수"
+   ],
+   "src": "https://www.minjok.hs.kr/uploads/rolling/1788219410_d37e4027975b54b9b67d.pdf"
+  },
+  {
+   "text": "민족사관고 홈페이지 | 우편 제출 2026. 12. 8(화)~12. 10(목) ※ 12. 10(목) 소인 분까지 유효",
+   "dates": [
+    "2026-12-08",
+    "2026-12-10",
+    "2026-12-10"
+   ],
+   "words": [
+    "민족사관"
+   ],
+   "src": "https://www.minjok.hs.kr/uploads/rolling/1788219410_d37e4027975b54b9b67d.pdf"
+  },
+  {
+   "text": "면접 대상자 발표 | 2026. 12. 17(목) 오전 10시",
+   "dates": [
+    "2026-12-17"
+   ],
+   "words": [
+    "면접",
+    "발표"
+   ],
+   "src": "https://www.minjok.hs.kr/uploads/rolling/1788219410_d37e4027975b54b9b67d.pdf"
+  },
+  {
+   "text": "면접 및 체력검사 | 2026. 12. 21(월)~12. 22(화)",
+   "dates": [
+    "2026-12-21",
+    "2026-12-22"
+   ],
+   "words": [
+    "면접"
+   ],
+   "src": "https://www.minjok.hs.kr/uploads/rolling/1788219410_d37e4027975b54b9b67d.pdf"
+  },
+  {
+   "text": "최종합격자 발표 | 2026. 12. 31(목) 12시(정오)",
+   "dates": [
+    "2026-12-31"
+   ],
+   "words": [
+    "발표",
+    "합격"
+   ],
+   "src": "https://www.minjok.hs.kr/uploads/rolling/1788219410_d37e4027975b54b9b67d.pdf"
+  },
+  {
+   "text": "합격자 등록 | 2027. 1. 4(월)~1. 6(수)",
+   "dates": [
+    "2027-01-04",
+    "2027-01-06"
+   ],
+   "words": [
+    "합격"
+   ],
+   "src": "https://www.minjok.hs.kr/uploads/rolling/1788219410_d37e4027975b54b9b67d.pdf"
+  },
+  {
+   "text": "l 온라인 원서 접수 및 온라인 서류 제출 : 2026. 12. 8(화) 오전 9시 ~ 12. 10(목) 12시(정오)",
+   "dates": [
+    "2026-12-08",
+    "2026-12-10"
+   ],
+   "words": [
+    "원서",
+    "접수"
+   ],
+   "src": "https://www.minjok.hs.kr/uploads/rolling/1788219410_d37e4027975b54b9b67d.pdf"
+  },
+  {
+   "text": "1. 원서 접수 기간 | l 우편 서류 제출 : 2026. 12. 8(화) ~ 12. 10(목) ※ 12. 10(목) 소인 분까지 유효",
+   "dates": [
+    "2026-12-08",
+    "2026-12-10",
+    "2026-12-10"
+   ],
+   "words": [
+    "원서",
+    "접수"
+   ],
+   "src": "https://www.minjok.hs.kr/uploads/rolling/1788219410_d37e4027975b54b9b67d.pdf"
+  },
   {
    "text": "2027학년도 민족사관고 신입학전형 경쟁률 공지 | 2026-12-10",
    "dates": [

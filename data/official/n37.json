@@ -1,15 +1,15 @@
 {
  "id": "n37",
  "org": "충북 고입",
- "what": "앞으로 120일 안 일정 7단계",
- "checkedAt": "2026-12-11T06:30:40+09:00",
+ "what": "앞으로 120일 안 일정 5단계",
+ "checkedAt": "2026-12-11T08:09:21+09:00",
  "opened": [
   {
-   "url": "https://www.cbe.go.kr/cbe/na/ntt/selectNttInfo.do?mi=11465&bbsId=1779&nttSn=1579190",
+   "url": "https://school.cbe.go.kr/daeje-m/M01030401/",
    "status": "ok"
   },
   {
-   "url": "https://school.cbe.go.kr/daeje-m/M01030401/",
+   "url": "https://www.cbe.go.kr/cbe/na/ntt/selectNttInfo.do?mi=11465&bbsId=1779&nttSn=1579190",
    "status": "ok"
   },
   {
@@ -46,12 +46,12 @@
  "ged": [],
  "titles": [
   {
-   "url": "https://www.cbe.go.kr/cbe/na/ntt/selectNttInfo.do?mi=11465&bbsId=1779&nttSn=1579190",
-   "title": "고입시"
-  },
-  {
    "url": "https://school.cbe.go.kr/daeje-m/M01030401/",
    "title": "2027학년도 고입전형<진학안내<알림마당<대제중학교"
+  },
+  {
+   "url": "https://www.cbe.go.kr/cbe/na/ntt/selectNttInfo.do?mi=11465&bbsId=1779&nttSn=1579190",
+   "title": "고입시"
   },
   {
    "url": "https://www.cbe.go.kr/cbe/na/ntt/selectNttInfo.do?mi=11465&bbsId=1779&nttSn=1583041",
@@ -68,18 +68,6 @@
  ],
  "files": [],
  "lines": [
-  {
-   "text": "□ 전기고 전형 : 2026. 8. 27.(목) ~ 12. 4.(금), 충북과학고 원서접수 일정 포함",
-   "dates": [
-    "2026-08-27",
-    "2026-12-04"
-   ],
-   "words": [
-    "원서",
-    "접수"
-   ],
-   "src": "https://school.cbe.go.kr/daeje-m/M01030401/"
-  },
   {
    "text": "□ 평준화고 학교 배정 발표 : 2027. 1. 15.(금)",
    "dates": [
@@ -113,18 +101,6 @@
    "src": "https://school.cbe.go.kr/daeje-m/M01030401/"
   },
   {
-   "text": "□ 특수교육대상자 원서접수: 2026. 6. 29.(월) ~ 7. 3.(금)",
-   "dates": [
-    "2026-06-29",
-    "2026-07-03"
-   ],
-   "words": [
-    "원서",
-    "접수"
-   ],
-   "src": "https://school.cbe.go.kr/daeje-m/M01030401/"
-  },
-  {
    "text": "□ 단재고: 원서접수 2026. 9. 10.(목)~9. 18.(금) / 합격자발표 2026. 11. 20.(금)",
    "dates": [
     "2026-09-10",
@@ -132,9 +108,7 @@
     "2026-11-20"
    ],
    "words": [
-    "발표",
-    "원서",
-    "접수"
+    "발표"
    ],
    "src": "https://school.cbe.go.kr/daeje-m/M01030401/"
   },
@@ -146,9 +120,7 @@
     "2026-10-23"
    ],
    "words": [
-    "발표",
-    "원서",
-    "접수"
+    "발표"
    ],
    "src": "https://school.cbe.go.kr/daeje-m/M01030401/"
   },
@@ -160,9 +132,7 @@
     "2026-10-30"
    ],
    "words": [
-    "발표",
-    "원서",
-    "접수"
+    "발표"
    ],
    "src": "https://school.cbe.go.kr/daeje-m/M01030401/"
   }

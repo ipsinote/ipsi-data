@@ -1,8 +1,8 @@
 {
  "id": "n22",
  "org": "외대부고",
- "what": "앞으로 120일 안 일정 6단계",
- "checkedAt": "2026-12-11T06:29:41+09:00",
+ "what": "앞으로 120일 안 일정 5단계",
+ "checkedAt": "2026-12-11T08:08:24+09:00",
  "opened": [
   {
    "url": "https://admission.hafs.hs.kr/?act=board.read&code=1415&num=85&id=85",
@@ -69,39 +69,6 @@
  ],
  "lines": [
   {
-   "text": "2027학년도 인터넷원서접수 및 1,2단계 서류제출 안내 | 2026.11.23",
-   "dates": [
-    "2026-11-23"
-   ],
-   "words": [
-    "원서",
-    "접수"
-   ],
-   "src": "https://admission.hafs.hs.kr/?act=board.read&code=1415&num=85&id=85"
-  },
-  {
-   "text": "입학원서 작성 | 2026.12.04.(금) ~ 12.10.(목)",
-   "dates": [
-    "2026-12-04",
-    "2026-12-10"
-   ],
-   "words": [
-    "원서"
-   ],
-   "src": "https://admission.hafs.hs.kr/?act=file_proxy&path=download/board/13910/1415/85/1/1.+2027%C7%D0%B3%E2%B5%B5+%BD%C5%C0%D4%BB%FD+%C0%D4%C7%D0%C0%FC%C7%FC%BF%E4%C7%D7.pdf"
-  },
-  {
-   "text": "- 원서접수는 12.03.(목) 오전 10시부터 [ http://www.uwayapply.com ]",
-   "dates": [
-    "2026-12-03"
-   ],
-   "words": [
-    "원서",
-    "접수"
-   ],
-   "src": "https://admission.hafs.hs.kr/?act=file_proxy&path=download/board/13910/1415/85/1/1.+2027%C7%D0%B3%E2%B5%B5+%BD%C5%C0%D4%BB%FD+%C0%D4%C7%D0%C0%FC%C7%FC%BF%E4%C7%D7.pdf"
-  },
-  {
    "text": "1단계 합격자 발표 | 2026.12.13.(일) 15:00예정 - 본교 홈페이지를 통해 확인함 [ http://hafs.hs.kr ]",
    "dates": [
     "2026-12-13"
@@ -133,32 +100,12 @@
    "src": "https://admission.hafs.hs.kr/?act=file_proxy&path=download/board/13910/1415/85/1/1.+2027%C7%D0%B3%E2%B5%B5+%BD%C5%C0%D4%BB%FD+%C0%D4%C7%D0%C0%FC%C7%FC%BF%E4%C7%D7.pdf"
   },
   {
-   "text": "(방문 접수) | 2027.01.04.(월)",
-   "dates": [
-    "2027-01-04"
-   ],
-   "words": [
-    "접수"
-   ],
-   "src": "https://admission.hafs.hs.kr/?act=file_proxy&path=download/board/13910/1415/85/1/1.+2027%C7%D0%B3%E2%B5%B5+%BD%C5%C0%D4%BB%FD+%C0%D4%C7%D0%C0%FC%C7%FC%BF%E4%C7%D7.pdf"
-  },
-  {
-   "text": "2027.01.05.(화) 10:00예정 - 지원서에 기재한 연락처로 개별 통보함",
+   "text": "1단계 합격자 발표 | 2027.01.05.(화) 10:00예정 - 지원서에 기재한 연락처로 개별 통보함",
    "dates": [
     "2027-01-05"
    ],
    "words": [
-    "원서"
-   ],
-   "src": "https://admission.hafs.hs.kr/?act=file_proxy&path=download/board/13910/1415/85/1/1.+2027%C7%D0%B3%E2%B5%B5+%BD%C5%C0%D4%BB%FD+%C0%D4%C7%D0%C0%FC%C7%FC%BF%E4%C7%D7.pdf"
-  },
-  {
-   "text": "(방문 접수) | 2027.01.06.(수)",
-   "dates": [
-    "2027-01-06"
-   ],
-   "words": [
-    "접수"
+    "발표"
    ],
    "src": "https://admission.hafs.hs.kr/?act=file_proxy&path=download/board/13910/1415/85/1/1.+2027%C7%D0%B3%E2%B5%B5+%BD%C5%C0%D4%BB%FD+%C0%D4%C7%D0%C0%FC%C7%FC%BF%E4%C7%D7.pdf"
   },
@@ -178,19 +125,7 @@
     "2027-01-11"
    ],
    "words": [
-    "발표",
-    "원서"
-   ],
-   "src": "https://admission.hafs.hs.kr/?act=file_proxy&path=download/board/13910/1415/85/1/1.+2027%C7%D0%B3%E2%B5%B5+%BD%C5%C0%D4%BB%FD+%C0%D4%C7%D0%C0%FC%C7%FC%BF%E4%C7%D7.pdf"
-  },
-  {
-   "text": "4) 도서벽지 중학교 졸업예정자(2026년 2월 28일 이전부터 원서접수일 현재 재학 중인 졸업예정자)",
-   "dates": [
-    "2026-02-28"
-   ],
-   "words": [
-    "원서",
-    "접수"
+    "발표"
    ],
    "src": "https://admission.hafs.hs.kr/?act=file_proxy&path=download/board/13910/1415/85/1/1.+2027%C7%D0%B3%E2%B5%B5+%BD%C5%C0%D4%BB%FD+%C0%D4%C7%D0%C0%FC%C7%FC%BF%E4%C7%D7.pdf"
   }

@@ -1,8 +1,8 @@
 {
-"note": "페이지(공개판 v28.366)가 근거로 쓰는 주소 목록. ipsi-site tools/build_sources.py가 만든다. 주소·이름만 있고 원문 내용은 없다.",
-"generated": "2026-12-10",
-"ver": "v28.366",
-"count": 332,
+"note": "페이지(공개판 v28.371)가 근거로 쓰는 주소 목록. ipsi-site tools/build_sources.py가 만든다. 주소·이름만 있고 원문 내용은 없다.",
+"generated": "2026-12-11",
+"ver": "v28.371",
+"count": 337,
 "sources": [
 {
 "id": "1084a42981",
@@ -25,10 +25,11 @@
 "kind": "공식",
 "cat": "공공 데이터·API",
 "used": [
-"OFFICIAL_LINKS"
+"OFFICIAL_LINKS",
+"q-univ-hs-origin"
 ],
 "dated": "2026-10-18",
-"cycle": "m"
+"cycle": "w"
 },
 {
 "id": "ae3c3b4bb1",
@@ -44,6 +45,19 @@
 "cycle": "m"
 },
 {
+"id": "2185167962",
+"url": "https://m.academyinfo.go.kr/intro/intro0320/intro.do",
+"host": "m.academyinfo.go.kr",
+"name": "대학알리미 공시항목 안내(4-자. 신입생의 출신 고등학교 유형별 현황)",
+"kind": "공식",
+"cat": "공공 데이터·API",
+"used": [
+"q-univ-hs-origin"
+],
+"dated": "",
+"cycle": "w"
+},
+{
 "id": "1134a57ee6",
 "url": "https://www.schoolinfo.go.kr/si/pi/pnsipi_a01_l0.do",
 "host": "schoolinfo.go.kr",
@@ -51,9 +65,11 @@
 "kind": "공식",
 "cat": "공공 데이터·API",
 "used": [
+"q-courses",
 "q-hs-alimi",
 "q-hs-choose",
-"q-hs-easy-naesin"
+"q-hs-easy-naesin",
+"q-univ-hs-type-diff"
 ],
 "dated": "2026-12-01",
 "cycle": "w"
@@ -283,6 +299,7 @@
 "n20",
 "n21",
 "n22",
+"q-hs-assign",
 "q-hs-local-list",
 "q-hs-national-jasa",
 "q-hs-vocational-apply"
@@ -320,7 +337,8 @@
 "q-sch-test-ratio",
 "q-univ-hs-type-diff",
 "q-univ-last-year",
-"q-univ-naesin-compare"
+"q-univ-naesin-compare",
+"r-naesin5-one2"
 ],
 "dated": "2026-03-01",
 "cycle": "w"
@@ -386,6 +404,7 @@
 "kind": "공식",
 "cat": "교육청",
 "used": [
+"q-courses",
 "q-hs-course-change"
 ],
 "dated": "2024-11-01",
@@ -641,6 +660,7 @@
 "kind": "공식",
 "cat": "교육청",
 "used": [
+"q-hs-assign",
 "q-hs-attend",
 "q-hs-autonomous",
 "q-hs-choose",
@@ -655,7 +675,7 @@
 "id": "997cb8ad04",
 "url": "https://home.pen.go.kr/hischool/cm/cntnts/cntntsView.do?mi=12734&cntntsId=1847",
 "host": "home.pen.go.kr",
-"name": "부산광역시교육청 고입포털 후기고(특목고·자사고·학교장전형고) 안내",
+"name": "후기고(특목고, 자사고, 학교장전형고), 부산광역시교육청 고입포털",
 "kind": "공식",
 "cat": "교육청",
 "used": [
@@ -781,7 +801,19 @@
 "kind": "공식",
 "cat": "교육청",
 "used": [
-"n10",
+"n10"
+],
+"dated": "",
+"cycle": "w"
+},
+{
+"id": "147b50fa39",
+"url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?nttSn=3382895&mi=10889",
+"host": "ice.go.kr",
+"name": "인천광역시교육청 공고 제2026-366호 2027학년도 고등학교 입학전형 실시계획 — 주요 일정표",
+"kind": "공식",
+"cat": "교육청",
+"used": [
 "n11",
 "n12",
 "n13"
@@ -1776,6 +1808,7 @@
 "q-med-ldoc",
 "q-med-ldoc-city",
 "q-med-ldoc-zone",
+"q-med-local-move",
 "r-local-doctor",
 "r-transfer-local"
 ],
@@ -2030,7 +2063,9 @@
 "kind": "공식",
 "cat": "대학 입학처",
 "used": [
-"q-med-subjects"
+"q-courses",
+"q-med-subjects",
+"q-univ-hs-type-diff"
 ],
 "dated": "2025-06-30",
 "cycle": "w"
@@ -2048,8 +2083,12 @@
 "q-hs-easy-naesin",
 "q-snu",
 "q-susi",
+"q-univ-ged-susi",
+"q-univ-hs-type-diff",
+"q-univ-jungsi-only",
 "q-univ-nsu",
 "q-univ-rural",
+"q-univ-susi-type-choose",
 "r-snu-jungsi-naesin",
 "r-snu-ku-choejeo",
 "snu28"
@@ -2191,6 +2230,19 @@
 ],
 "dated": "",
 "cycle": "m"
+},
+{
+"id": "ec7703da84",
+"url": "https://alumni.hknu.ac.kr/bbs/ir/430/112997/download.do",
+"host": "alumni.hknu.ac.kr",
+"name": "교육부·대교협 보도자료: 2026년 6월 대학정보공시 분석 결과 발표(한경국립대 게시본)",
+"kind": "공식",
+"cat": "대학 입학처",
+"used": [
+"q-univ-hs-origin"
+],
+"dated": "2026-06-29",
+"cycle": "w"
 },
 {
 "id": "3cbd39686f",
@@ -2341,6 +2393,19 @@
 "cycle": "w"
 },
 {
+"id": "28448a844d",
+"url": "https://ipsi.cbnu.ac.kr/kor/BBSMSTR_000000000011/23606/view.do",
+"host": "ipsi.cbnu.ac.kr",
+"name": "충북대 2026학년도 수시 학생부교과(학생부교과전형, 지역인재전형) 입시결과",
+"kind": "공식",
+"cat": "대학 입학처",
+"used": [
+"q-ipgyeol-read"
+],
+"dated": "2026-04-22",
+"cycle": "w"
+},
+{
 "id": "acb62d62b3",
 "url": "https://ipsi1.knu.ac.kr/",
 "host": "ipsi1.knu.ac.kr",
@@ -2352,6 +2417,19 @@
 ],
 "dated": "",
 "cycle": "m"
+},
+{
+"id": "c8692f3c64",
+"url": "https://ipsi1.knu.ac.kr/data/view.php?r=FxlcTxxJV0FHAHIcEBQAEDx3OjkmKmRWDC0SGE83HR0VSEtzMTo-K34kRxwxDEoNVFU",
+"host": "ipsi1.knu.ac.kr",
+"name": "경북대 2026학년도 대학입학전형 입학 전형결과(수시/정시) 안내",
+"kind": "공식",
+"cat": "대학 입학처",
+"used": [
+"q-ipgyeol-read"
+],
+"dated": "2026-04-15",
+"cycle": "w"
 },
 {
 "id": "83c1b1cad6",
@@ -2552,6 +2630,7 @@
 "q-hs-elective-grade-achieve",
 "q-med-subjects",
 "q-sch-joint",
+"q-univ-hs-type-diff",
 "q-yk",
 "r-joint-more",
 "ysCourse"
@@ -2572,6 +2651,7 @@
 "q-naesin-grade-vs-achieve",
 "q-susi",
 "q-univ-attend",
+"q-univ-ged-susi",
 "q-univ-gyogwa-subjects",
 "q-univ-gyogwa-what",
 "q-univ-hs-type-diff",
@@ -2580,7 +2660,9 @@
 "q-univ-nsu",
 "q-univ-rural",
 "q-univ-susi-type-choose",
+"q-univ-voc-hs-4yr",
 "q-yk",
+"r-naesin5-one2",
 "r-yonsei-choejeo",
 "ys28"
 ],
@@ -3520,6 +3602,7 @@
 "cat": "법령·판례",
 "used": [
 "q-med-ldoc-capital",
+"q-med-local-move",
 "q-med-pharm-local",
 "r-med-seoul"
 ],
@@ -3923,6 +4006,7 @@
 "q-med-ldoc-capital",
 "q-med-ldoc-city",
 "q-med-ldoc-zone",
+"q-med-local-move",
 "q-med-quota",
 "q-univ-gyogwa-what",
 "q-univ-jungsi-only",
@@ -4046,6 +4130,9 @@
 "q-med-local-move",
 "q-med-pharm-local",
 "q-univ-local-hs",
+"q-univ-nsu",
+"q-univ-rural",
+"q-univ-voc-hs-4yr",
 "r-capital-ldoc",
 "r-med-seoul",
 "r-transfer-local"

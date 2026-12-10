@@ -2,7 +2,7 @@
  "id": "n03",
  "org": "서울 고입",
  "what": "앞으로 120일 안 일정 22단계",
- "checkedAt": "2026-12-10T08:23:05+09:00",
+ "checkedAt": "2026-12-10T18:01:06+09:00",
  "opened": [
   {
    "url": "https://jinhak.sen.go.kr/subList/20000000430",
@@ -29,10 +29,6 @@
    "status": "ok"
   },
   {
-   "url": "https://ewha-gfh.hs.kr/0201/1332",
-   "status": "ok"
-  },
-  {
    "url": "https://hyfl.sen.hs.kr/183235/subMenu.do",
    "status": "robots",
    "why": "rules"
@@ -46,10 +42,6 @@
   {
    "title": "[외부장학금] 2027년도 제14기 한성노벨 영·수재 장학생 선발 안내",
    "url": "https://ewha-gfh.hs.kr/0201/1343"
-  },
-  {
-   "title": "[외부장학금] 2027년 초록우산 아이리더 모집",
-   "url": "https://ewha-gfh.hs.kr/0201/1332"
   }
  ],
  "ged": [],
@@ -65,10 +57,6 @@
   {
    "url": "https://ewha-gfh.hs.kr/0201/1343",
    "title": "[외부장학금] 2027년도 제14기 한성노벨 영·수재 장학생 선발 안내 > 공지사항 | 이화여자외국어고등학교"
-  },
-  {
-   "url": "https://ewha-gfh.hs.kr/0201/1332",
-   "title": "[외부장학금] 2027년 초록우산 아이리더 모집 > 공지사항 | 이화여자외국어고등학교"
   }
  ],
  "files": [
@@ -81,12 +69,12 @@
    "sha1": "9949974491e6"
   },
   {
-   "url": "https://ewha-gfh.hs.kr/bbs/download.php?bo_table=0201&wr_id=1345&no=0&nonce=651231f085b68bc12a88|1796865818|7a5e66e658c698e6599aff78426c30bd46072423",
+   "url": "https://ewha-gfh.hs.kr/bbs/download.php?bo_table=0201&wr_id=1345&no=0&nonce=4af641cf6ddc28fac77e|1796900497|474c737f62d2e1f8647faa718d367cfa12e3bd36",
    "name": "개인정보 수집이용 동의서_지원자용.pdf",
    "status": "robots"
   },
   {
-   "url": "https://ewha-gfh.hs.kr/bbs/download.php?bo_table=0201&wr_id=1345&no=1&nonce=651231f085b68bc12a88|1796865818|7a5e66e658c698e6599aff78426c30bd46072423",
+   "url": "https://ewha-gfh.hs.kr/bbs/download.php?bo_table=0201&wr_id=1345&no=1&nonce=4af641cf6ddc28fac77e|1796900497|474c737f62d2e1f8647faa718d367cfa12e3bd36",
    "name": "개인정보 수집이용 동의서_보호자용.pdf",
    "status": "robots"
   },
@@ -101,18 +89,13 @@
    "lines": 0
   },
   {
-   "url": "https://ewha-gfh.hs.kr/bbs/download.php?bo_table=0201&wr_id=1343&no=0&nonce=293480cf101adb970cfb|1796865823|06632fa20103d2678118129b3985dcc7b4905d59",
+   "url": "https://ewha-gfh.hs.kr/bbs/download.php?bo_table=0201&wr_id=1343&no=0&nonce=f35c41430ee38271355e|1796900501|c8a68b69c077993045fe12f6c8d04d7e6fa442d0",
    "name": "2027년도 제14기 한성노벨영_수재장학생 선발 공고.pdf",
    "status": "robots"
   },
   {
-   "url": "https://ewha-gfh.hs.kr/bbs/download.php?bo_table=0201&wr_id=1343&no=1&nonce=293480cf101adb970cfb|1796865823|06632fa20103d2678118129b3985dcc7b4905d59",
+   "url": "https://ewha-gfh.hs.kr/bbs/download.php?bo_table=0201&wr_id=1343&no=1&nonce=f35c41430ee38271355e|1796900501|c8a68b69c077993045fe12f6c8d04d7e6fa442d0",
    "name": "2027년도 제14기 한성노벨영_수재장학생 추천의뢰서.pdf",
-   "status": "robots"
-  },
-  {
-   "url": "https://ewha-gfh.hs.kr/bbs/download.php?bo_table=0201&wr_id=1332&no=0&nonce=e58913d16501b77db733|1796865824|062760fb65d8f52afbce0a65f84bd80232cb2a80",
-   "name": "붙임1. 2027년 초록우산 아이리더 신규모집 안내문.pdf",
    "status": "robots"
   }
  ],
@@ -337,16 +320,6 @@
     "발표"
    ],
    "src": "https://ewha-gfh.hs.kr/0201/1343"
-  },
-  {
-   "text": "붙임1. 2027년 초록우산 아이리더 신규모집 안내문.pdf | 3회 다운로드 | DATE : 2026-10-22 08:17:46",
-   "dates": [
-    "2026-10-22"
-   ],
-   "words": [
-    "모집"
-   ],
-   "src": "https://ewha-gfh.hs.kr/0201/1332"
   }
  ],
  "status": "dates",

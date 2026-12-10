@@ -1,23 +1,12 @@
 {
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "mode": "rotate",
  "planned": 2500,
- "fetched": 2489,
- "errors": 11,
- "with_exams_today": 1215,
+ "fetched": 2500,
+ "errors": 0,
+ "with_exams_today": 650,
  "schools_total": 12087,
- "schools_with_exams": 4454,
+ "schools_with_exams": 4452,
  "limit_hit": false,
- "error_samples": [
-  "7150148 성도고등학교: <urlopen error timed out>",
-  "7271020 대곡중학교: <urlopen error timed out>",
-  "7331054 구산중학교: <urlopen error timed out>",
-  "7341075 만수여자중학교: <urlopen error timed out>",
-  "7480199 매곡고등학교: <urlopen error timed out>",
-  "7872041 삼척중학교: <urlopen error timed out>",
-  "8662003 무안중학교: <urlopen error timed out>",
-  "8750630 한국산림과학고등학교: <urlopen error timed out>",
-  "7130119 서울마천초등학교: <urlopen error timed out>",
-  "8071028 황간초등학교: <urlopen error timed out>"
- ]
+ "error_samples": []
 }

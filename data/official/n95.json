@@ -2,147 +2,57 @@
  "id": "n95",
  "org": "경남과학고",
  "what": "앞으로 120일 안 일정 1단계",
- "checkedAt": "2026-12-11T08:48:58+09:00",
+ "checkedAt": "2026-12-12T08:14:14+09:00",
  "opened": [
   {
-   "url": "https://gshs-h.gne.go.kr/gshs-h/na/ntt/selectNttInfo.do?nttSn=100276118&mi=160978",
+   "url": "https://highschool.gne.go.kr/s10/hsa/archive/notice.do",
    "status": "ok"
   },
   {
-   "url": "https://gshs-h.gne.go.kr/gshs-h/cm/cntnts/cntntsView.do?mi=269952&cntntsId=34673",
+   "url": "https://highschool.gne.go.kr/s10/hsa/archive/noticeDetail.do?boardSeq=45",
    "status": "ok"
   },
   {
-   "url": "https://gshs-h.gne.go.kr/gshs-h/main.do",
+   "url": "https://highschool.gne.go.kr/s10/hsa/archive/noticeDetail.do?boardSeq=44",
    "status": "ok"
-  },
-  {
-   "url": "https://gshs-h.gne.go.kr/gshs-h/cm/cntnts/cntntsView.do?mi=207245&cntntsId=12294",
-   "status": "ok"
-  },
-  {
-   "url": "https://gshs-h.gne.go.kr/gshs-h/na/ntt/selectNttList.do?mi=160978&bbsId=140831",
-   "status": "ok"
-  },
-  {
-   "url": "https://gshs-h.gne.go.kr/gshs-h/na/ntt/selectNttInfo.do?nttSn=100658623&mi=160978",
-   "status": "ok"
-  },
-  {
-   "url": "https://gshs-h.gne.go.kr/gshs-h/na/ntt/selectNttInfo.do?nttSn=100576436&mi=160978",
-   "status": "ok"
-  },
-  {
-   "url": "https://gshs-h.gne.go.kr/gshs-h/na/ntt/selectNttInfo.do?nttSn=100455545&mi=160978",
-   "status": "limit"
   }
  ],
  "notices": [
   {
-   "title": "2027학년도 경남과학고등학교 신입생 입학전형 최종면접 안내",
-   "url": "https://gshs-h.gne.go.kr/gshs-h/na/ntt/selectNttInfo.do?nttSn=100658623&mi=160978"
+   "title": "2027학년도 타학군 거주이전(예정)자 입학 전 재배정 계획",
+   "url": "https://highschool.gne.go.kr/s10/hsa/archive/noticeDetail.do?boardSeq=45"
   },
   {
-   "title": "2027학년도 신입생 입학전형 소집면담 관련 안내(주차 등)",
-   "url": "https://gshs-h.gne.go.kr/gshs-h/na/ntt/selectNttInfo.do?nttSn=100576436&mi=160978"
-  },
-  {
-   "title": "2027학년도 경남과학고등학교 신입생 입학전형 지원 절차 안내",
-   "url": "https://gshs-h.gne.go.kr/gshs-h/na/ntt/selectNttInfo.do?nttSn=100455545&mi=160978"
+   "title": "2027학년도 평준화지역 일반고 입학전형 요강",
+   "url": "https://highschool.gne.go.kr/s10/hsa/archive/noticeDetail.do?boardSeq=44"
   }
  ],
  "ged": [],
  "titles": [
   {
-   "url": "https://gshs-h.gne.go.kr/gshs-h/na/ntt/selectNttInfo.do?nttSn=100276118&mi=160978",
-   "title": "공지사항 | 경남과학고등학교"
+   "url": "https://highschool.gne.go.kr/s10/hsa/archive/noticeDetail.do?boardSeq=45",
+   "title": "공지사항 - 경상남도교육청 고입포털"
   },
   {
-   "url": "https://gshs-h.gne.go.kr/gshs-h/cm/cntnts/cntntsView.do?mi=269952&cntntsId=34673",
-   "title": "전형요강 | 경남과학고등학교"
-  },
-  {
-   "url": "https://gshs-h.gne.go.kr/gshs-h/na/ntt/selectNttInfo.do?nttSn=100658623&mi=160978",
-   "title": "공지사항 | 경남과학고등학교"
-  },
-  {
-   "url": "https://gshs-h.gne.go.kr/gshs-h/na/ntt/selectNttInfo.do?nttSn=100576436&mi=160978",
-   "title": "공지사항 | 경남과학고등학교"
+   "url": "https://highschool.gne.go.kr/s10/hsa/archive/noticeDetail.do?boardSeq=44",
+   "title": "공지사항 - 경상남도교육청 고입포털"
   }
  ],
- "files": [
-  {
-   "url": "https://gshs-h.gne.go.kr/common/nttFileDownload.do?fileKey=422c55a327f66a2dda07e96d21d89fff",
-   "name": "2027학년도 경남과학고등학교 입학전형 요강_최종.pdf (다운로드 : 3434회)",
-   "status": "robots"
-  },
-  {
-   "url": "https://gshs-h.gne.go.kr/images/sch/schl/gshs-h/sub/S_visual.png",
-   "name": "본문 그림",
-   "status": "ok",
-   "reader": "ocr",
-   "type": "image",
-   "bytes": 283683,
-   "sha1": "d58cc4a4cc1c",
-   "lines": 0
-  },
-  {
-   "url": "https://gshs-h.gne.go.kr/images/sch/schl/gshs-h/sub/S_visual.png",
-   "name": "본문 그림",
-   "status": "ok",
-   "reader": "ocr",
-   "type": "image",
-   "bytes": 283683,
-   "sha1": "d58cc4a4cc1c",
-   "lines": 0
-  },
-  {
-   "url": "https://gshs-h.gne.go.kr/images/sch/schl/gshs-h/sub/img0204_1.png",
-   "name": "본문 그림",
-   "status": "ok",
-   "reader": "ocr",
-   "type": "image",
-   "bytes": 513899,
-   "sha1": "edff8de3899c",
-   "lines": 0
-  },
-  {
-   "url": "https://gshs-h.gne.go.kr/images/sch/schl/gshs-h/sub/S_visual.png",
-   "name": "본문 그림",
-   "status": "ok",
-   "reader": "ocr",
-   "type": "image",
-   "bytes": 283683,
-   "sha1": "d58cc4a4cc1c",
-   "lines": 0
-  },
-  {
-   "url": "https://gshs-h.gne.go.kr/images/sch/schl/gshs-h/sub/S_visual.png",
-   "name": "본문 그림",
-   "status": "ok",
-   "reader": "ocr",
-   "type": "image",
-   "bytes": 283683,
-   "sha1": "d58cc4a4cc1c",
-   "lines": 0
-  },
-  {
-   "url": "https://gshs-h.gne.go.kr/upload_sch/editor/20261014/IMG_154640.png",
-   "name": "본문 그림",
-   "status": "ok",
-   "reader": "ocr",
-   "type": "image",
-   "bytes": 180799,
-   "sha1": "dd4e5751503e",
-   "lines": 0
-  }
- ],
+ "files": [],
  "lines": [],
  "status": "found-no-dates",
- "route": 1,
+ "route": 3,
  "tried": [
   {
    "rank": 1,
+   "status": "robots"
+  },
+  {
+   "rank": 2,
+   "status": "not-found"
+  },
+  {
+   "rank": 3,
    "status": "found-no-dates"
   }
  ]

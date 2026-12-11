@@ -2,7 +2,7 @@
  "id": "n48",
  "org": "민족사관고",
  "what": "원서 접수 — 강원교육청 2027 고입 기본계획(HWP 첨부, 다른 기관의 공식 글 · 학교 누리집은 robots로 막힘)",
- "checkedAt": "2026-12-11T08:39:56+09:00",
+ "checkedAt": "2026-12-12T08:05:24+09:00",
  "opened": [
   {
    "url": "https://www.minjok.hs.kr/uploads/rolling/1788219410_d37e4027975b54b9b67d.pdf",
@@ -10,8 +10,7 @@
   },
   {
    "url": "https://www.gwe.go.kr/main/bbs/view.do?bbsSn=50617&key=m2307210603513",
-   "status": "robots",
-   "why": "unreachable"
+   "status": "ok"
   },
   {
    "url": "https://www.minjok.hs.kr/",
@@ -43,6 +42,10 @@
    "title": "첨부: 1788219410_d37e4027975b54b9b67d.pdf"
   },
   {
+   "url": "https://www.gwe.go.kr/main/bbs/view.do?bbsSn=50617&key=m2307210603513",
+   "title": "강원특별자치도교육청 - 고입자료실"
+  },
+  {
    "url": "https://www.minjok.hs.kr/apply/admission/2027/",
    "title": ":::민족사관고등학교 2027학년도 신입생 모집 :::"
   },
@@ -61,6 +64,14 @@
    "bytes": 538497,
    "sha1": "adab417f51c0",
    "lines": 9
+  },
+  {
+   "url": "https://www.gwe.go.kr/cmm/fileDown.do?encKey=MTE4NTY5&type=bbs",
+   "name": "2027학년도 강원특별자치도 고등학교 입학전형 기본계획(공고).hwp",
+   "status": "ok",
+   "type": "hwp",
+   "bytes": 219136,
+   "sha1": "b74f96640178"
   }
  ],
  "lines": [
@@ -165,6 +176,89 @@
     "접수"
    ],
    "src": "https://www.minjok.hs.kr/uploads/rolling/1788219410_d37e4027975b54b9b67d.pdf"
+  },
+  {
+   "text": "비평준화교 합격자 발표 | 2026. 12. 15.(화)",
+   "dates": [
+    "2026-12-15"
+   ],
+   "words": [
+    "발표",
+    "합격"
+   ],
+   "src": "https://www.gwe.go.kr/cmm/fileDown.do?encKey=MTE4NTY5&type=bbs"
+  },
+  {
+   "text": "평준화교 합격자 발표 | 2027. 1. 8.(금)",
+   "dates": [
+    "2027-01-08"
+   ],
+   "words": [
+    "발표",
+    "합격"
+   ],
+   "src": "https://www.gwe.go.kr/cmm/fileDown.do?encKey=MTE4NTY5&type=bbs"
+  },
+  {
+   "text": "평준화교 배정결과 발표 | 2027. 1. 15.(금)",
+   "dates": [
+    "2027-01-15"
+   ],
+   "words": [
+    "발표"
+   ],
+   "src": "https://www.gwe.go.kr/cmm/fileDown.do?encKey=MTE4NTY5&type=bbs"
+  },
+  {
+   "text": "4. 검정고시 합격자의 성적 산출방법 | 가.2026. 10. 30.(금) 기준으로 강원특별자치도내 남녀 공학 중학교 중 학생수가 가장 많은 중학교의 성적(조견표)과 비교하여 최종 내신성적(석차백분율)을 산출한다.(조견표 추후 제공)",
+   "dates": [
+    "2026-10-30"
+   ],
+   "words": [
+    "합격"
+   ],
+   "src": "https://www.gwe.go.kr/cmm/fileDown.do?encKey=MTE4NTY5&type=bbs"
+  },
+  {
+   "text": "(면접, | 2026.9.1.(화)",
+   "dates": [
+    "2026-09-01"
+   ],
+   "words": [
+    "면접"
+   ],
+   "src": "https://www.gwe.go.kr/cmm/fileDown.do?encKey=MTE4NTY5&type=bbs"
+  },
+  {
+   "text": "합격자 | 2026.12.2.(수)",
+   "dates": [
+    "2026-12-02"
+   ],
+   "words": [
+    "합격"
+   ],
+   "src": "https://www.gwe.go.kr/cmm/fileDown.do?encKey=MTE4NTY5&type=bbs"
+  },
+  {
+   "text": "1) 접수시기 : 2027. 2. 10.(수)∼ 2. 12.(금)까지(그 이후에는 3월에 전학 처리)",
+   "dates": [
+    "2027-02-10",
+    "2027-02-12"
+   ],
+   "words": [
+    "접수"
+   ],
+   "src": "https://www.gwe.go.kr/cmm/fileDown.do?encKey=MTE4NTY5&type=bbs"
+  },
+  {
+   "text": "※ 평준화지역 추첨 및 배정 발표 : 2027. 2. 17.(수)",
+   "dates": [
+    "2027-02-17"
+   ],
+   "words": [
+    "발표"
+   ],
+   "src": "https://www.gwe.go.kr/cmm/fileDown.do?encKey=MTE4NTY5&type=bbs"
   },
   {
    "text": "2027학년도 민족사관고 신입학전형 경쟁률 공지 | 2026-12-10",

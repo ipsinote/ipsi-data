@@ -1,8 +1,8 @@
 {
-"note": "페이지(공개판 v28.371)가 근거로 쓰는 주소 목록. ipsi-site tools/build_sources.py가 만든다. 주소·이름만 있고 원문 내용은 없다.",
-"generated": "2026-12-11",
-"ver": "v28.371",
-"count": 337,
+"note": "페이지(공개판 v28.377)가 근거로 쓰는 주소 목록. ipsi-site tools/build_sources.py가 만든다. 주소·이름만 있고 원문 내용은 없다.",
+"generated": "2026-12-12",
+"ver": "v28.377",
+"count": 342,
 "sources": [
 {
 "id": "1084a42981",
@@ -656,7 +656,7 @@
 "id": "6b547020e6",
 "url": "https://home.pen.go.kr/hischool/cm/cntnts/cntntsView.do?mi=12723&cntntsId=1844",
 "host": "home.pen.go.kr",
-"name": "고교입학 안내 — 공통사항, 부산광역시교육청 고입포털",
+"name": "고교입학 안내 - 공통사항, 부산광역시교육청 고입포털",
 "kind": "공식",
 "cat": "교육청",
 "used": [
@@ -675,7 +675,7 @@
 "id": "997cb8ad04",
 "url": "https://home.pen.go.kr/hischool/cm/cntnts/cntntsView.do?mi=12734&cntntsId=1847",
 "host": "home.pen.go.kr",
-"name": "후기고(특목고, 자사고, 학교장전형고), 부산광역시교육청 고입포털",
+"name": "부산광역시교육청 고입포털 후기고(특목고·자사고·학교장전형고) 안내",
 "kind": "공식",
 "cat": "교육청",
 "used": [
@@ -1670,6 +1670,19 @@
 "cycle": "m"
 },
 {
+"id": "aced67b7d7",
+"url": "https://www.hscredit.kr/guide/curriculum",
+"host": "hscredit.kr",
+"name": "초·중등학교 교육과정 총론(교육부 고시 제2022-33호), 고교학점제 누리집",
+"kind": "공식",
+"cat": "기타",
+"used": [
+"q-hs-easy-naesin"
+],
+"dated": "2022-12-22",
+"cycle": "m"
+},
+{
 "id": "aeef486ae3",
 "url": "https://www.jge.go.kr/jgemain/main.do",
 "host": "jge.go.kr",
@@ -1937,6 +1950,19 @@
 "cycle": "m"
 },
 {
+"id": "9498d1cde7",
+"url": "https://admission.cau.ac.kr/detail.do?menuurl=bmyV1ovIAzYtqDXLjUSVtw%3D%3D&board_seq=3233&pageNo=1&categoryid=&userpwd=",
+"host": "admission.cau.ac.kr",
+"name": "중앙대 2028학년도 대학입학전형 시행계획(글 안 첨부 PDF 15쪽 지역균형)",
+"kind": "공식",
+"cat": "대학 입학처",
+"used": [
+"q-hs-easy-naesin"
+],
+"dated": "",
+"cycle": "w"
+},
+{
 "id": "f2731b04a1",
 "url": "https://admission.ewha.ac.kr/admission/html/ewharo/publication4.asp",
 "host": "admission.ewha.ac.kr",
@@ -2152,6 +2178,19 @@
 "cycle": "m"
 },
 {
+"id": "d40c5e870d",
+"url": "https://admission.sogang.ac.kr/enter/html/counsel/noticeView.asp?idx=28940",
+"host": "admission.sogang.ac.kr",
+"name": "서강대 2028학년도 신입학 대학입학전형 시행계획(글 안 첨부 PDF 10·28쪽)",
+"kind": "공식",
+"cat": "대학 입학처",
+"used": [
+"q-hs-easy-naesin"
+],
+"dated": "2026-04-30",
+"cycle": "w"
+},
+{
 "id": "5240b0ef27",
 "url": "https://admission.yonsei.ac.kr/mirae/admission/data/2026_prelearning_assessment_report.pdf",
 "host": "admission.yonsei.ac.kr",
@@ -2321,6 +2360,20 @@
 ],
 "dated": "",
 "cycle": "m"
+},
+{
+"id": "db513de8fc",
+"url": "https://go.pusan.ac.kr/down/mojib/RF",
+"host": "go.pusan.ac.kr",
+"name": "",
+"kind": "공식",
+"cat": "대학 입학처",
+"used": [
+"q-med-ldoc-city",
+"q-univ-local-hs"
+],
+"dated": "",
+"cycle": "w"
 },
 {
 "id": "7e4e1fc146",
@@ -2509,11 +2562,12 @@
 "id": "125121e6e5",
 "url": "https://oku.korea.ac.kr/oku/cms/FR_BBS_CON/BoardView.do?MENU_ID=750&CONTENTS_NO=2&SITE_NO=2&BOARD_SEQ=5&BBS_SEQ=1791",
 "host": "oku.korea.ac.kr",
-"name": "고려대 2028학년도 입학전형 시행계획(입학처 통합 공지, 첨부 PDF)",
+"name": "고려대 2028학년도 입학전형 시행계획(입학처 통합 공지, 첨부 PDF 10·11쪽)",
 "kind": "공식",
 "cat": "대학 입학처",
 "used": [
 "ku28",
+"q-hs-easy-naesin",
 "q-susi",
 "q-univ-nsu",
 "q-yk",
@@ -2534,6 +2588,19 @@
 ],
 "dated": "",
 "cycle": "m"
+},
+{
+"id": "78fabbf03b",
+"url": "https://site.hanyang.ac.kr/documents/11081467/664542580/2028%ED%95%99%EB%85%84%EB%8F%84+%ED%95%9C%EC%96%91%EB%8C%80%ED%95%99%EA%B5%90+%EC%8B%A0%EC%9E%85%ED%95%99+%EC%A0%84%ED%98%95%EA%B3%84%ED%9A%8D(4.30.).pdf/76d2915e-2d98-32dd-191f-f61e5d458b3d?t=1777512208890",
+"host": "site.hanyang.ac.kr",
+"name": "한양대 2028학년도 신입학 전형계획(9·10쪽 추천형)",
+"kind": "공식",
+"cat": "대학 입학처",
+"used": [
+"q-hs-easy-naesin"
+],
+"dated": "2026-04-30",
+"cycle": "w"
 },
 {
 "id": "6747ee0e71",
@@ -2660,7 +2727,6 @@
 "q-univ-nsu",
 "q-univ-rural",
 "q-univ-susi-type-choose",
-"q-univ-voc-hs-4yr",
 "q-yk",
 "r-naesin5-one2",
 "r-yonsei-choejeo",
@@ -3604,6 +3670,7 @@
 "q-med-ldoc-capital",
 "q-med-local-move",
 "q-med-pharm-local",
+"r-capital-ldoc",
 "r-med-seoul"
 ],
 "dated": "2026-08-11",
@@ -4001,6 +4068,7 @@
 "dy28",
 "kcue28main",
 "q-g2-winter",
+"q-hs-easy-naesin",
 "q-med",
 "q-med-ldoc",
 "q-med-ldoc-capital",
@@ -4125,6 +4193,7 @@
 "cat": "입시 공식 기관",
 "used": [
 "q-g2-winter",
+"q-hs-easy-naesin",
 "q-med",
 "q-med-ldoc-capital",
 "q-med-local-move",
@@ -4132,7 +4201,6 @@
 "q-univ-local-hs",
 "q-univ-nsu",
 "q-univ-rural",
-"q-univ-voc-hs-4yr",
 "r-capital-ldoc",
 "r-med-seoul",
 "r-transfer-local"

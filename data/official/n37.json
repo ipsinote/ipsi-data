@@ -2,12 +2,12 @@
  "id": "n37",
  "org": "충북 고입",
  "what": "앞으로 120일 안 일정 5단계",
- "checkedAt": "2026-12-12T08:11:55+09:00",
+ "checkedAt": "2026-12-12T09:08:44+09:00",
  "opened": [
   {
    "url": "https://school.cbe.go.kr/daeje-m/M01030401/",
    "status": "robots",
-   "why": "ambiguous"
+   "why": "unreachable"
   },
   {
    "url": "https://www.cbe.go.kr/cbe/na/ntt/selectNttInfo.do?mi=11465&bbsId=1779&nttSn=1579190",

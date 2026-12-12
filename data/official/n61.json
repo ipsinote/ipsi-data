@@ -2,17 +2,29 @@
  "id": "n61",
  "org": "전남 교육청 영재교육원",
  "what": "2027 교육지원청 영재교육원 영재교육대상자 선발(목포·순천)",
- "checkedAt": "2026-12-12T08:05:48+09:00",
+ "checkedAt": "2026-12-12T09:03:46+09:00",
  "opened": [
   {
    "url": "https://mped.jne.go.kr/mped/main.do?sysId=mped",
+   "status": "ok"
+  },
+  {
+   "url": "https://mped.jne.go.kr/mped/na/ntt/selectNttList.do?mi=10043&bbsId=10043",
    "status": "robots",
-   "why": "unreachable"
+   "why": "rules"
+  },
+  {
+   "url": "https://mped.jne.go.kr/mped/na/ntt/selectNttList.do?mi=10155&bbsId=10155",
+   "status": "robots",
+   "why": "rules"
+  },
+  {
+   "url": "https://mped.jne.go.kr/mped/cm/cntnts/cntntsView.do?mi=10181&cntntsId=10181",
+   "status": "ok"
   },
   {
    "url": "https://sced.jne.go.kr/board/list.jne?boardId=BBS_0001190&menuCd=DOM_000000303009001000&contentsSid=975",
-   "status": "robots",
-   "why": "unreachable"
+   "status": "http-404"
   },
   {
    "url": "https://ysed.jne.go.kr/",
@@ -26,8 +38,12 @@
   },
   {
    "url": "https://ysed.jge.go.kr/ysed/main.do?sysId=ysed",
+   "status": "ok"
+  },
+  {
+   "url": "https://ysed.jge.go.kr/ysed/na/ntt/selectNttInfo.do?mi=10861&nttSn=1801304104&bbsId=10861",
    "status": "robots",
-   "why": "unreachable"
+   "why": "rules"
   },
   {
    "url": "https://sced.jge.go.kr/sced/main.do?sysId=sced",
@@ -35,11 +51,16 @@
    "why": "unreachable"
   }
  ],
- "notices": [],
+ "notices": [
+  {
+   "title": "2027년도 여수영재교육원 대상자 선발 전형계획 안내 2026.11.26",
+   "url": "https://ysed.jge.go.kr/ysed/na/ntt/selectNttInfo.do?mi=10861&nttSn=1801304104&bbsId=10861"
+  }
+ ],
  "ged": [],
  "titles": [],
  "files": [],
  "lines": [],
- "status": "robots",
+ "status": "found-no-dates",
  "route": 1
 }

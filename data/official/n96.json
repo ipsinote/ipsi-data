@@ -2,7 +2,7 @@
  "id": "n96",
  "org": "창원과학고",
  "what": "앞으로 120일 안 일정 1단계",
- "checkedAt": "2026-12-12T20:39:59+09:00",
+ "checkedAt": "2026-12-13T08:00:23+09:00",
  "opened": [
   {
    "url": "https://csh-h.gne.go.kr/csh-h/na/ntt/selectNttInfo.do?nttSn=100271844&mi=503446",
@@ -73,18 +73,28 @@
  "files": [
   {
    "url": "https://csh-h.gne.go.kr/common/nttFileDownload.do?fileKey=6c43ee7cecbe99fb78266deb1ad18f80",
-   "name": "2026학년도 창원과학고 신입생 선발 면접 문항(과학중심융합).pdf (다운로드 : 2803회)",
+   "name": "2026학년도 창원과학고 신입생 선발 면접 문항(과학중심융합).pdf (다운로드 : 2805회)",
    "status": "robots"
   },
   {
    "url": "https://csh-h.gne.go.kr/common/nttFileDownload.do?fileKey=d96d10a260af07b17275c42d3d94167a",
-   "name": "2026학년도 창원과학고 신입생 선발 면접 문항(수학중심융합).pdf (다운로드 : 2959회)",
+   "name": "2026학년도 창원과학고 신입생 선발 면접 문항(수학중심융합).pdf (다운로드 : 2966회)",
    "status": "robots"
   },
   {
    "url": "https://csh-h.gne.go.kr/common/nttFileDownload.do?fileKey=fc34bfdd80294169ae6d64aba23de8c3",
-   "name": "2027학년도 창원과학고등학교 입학전형 요강.pdf (다운로드 : 5618회)",
+   "name": "2027학년도 창원과학고등학교 입학전형 요강.pdf (다운로드 : 5622회)",
    "status": "robots"
+  },
+  {
+   "url": "https://csh-h.gne.go.kr/images/sch/schl/csh-h/sub/S_visual.png",
+   "name": "본문 그림",
+   "status": "ok",
+   "reader": "ocr",
+   "type": "image",
+   "bytes": 218549,
+   "sha1": "9193b03d1eb0",
+   "lines": 0
   },
   {
    "url": "https://csh-h.gne.go.kr/common/nttFileDownload.do?fileKey=553e7c77838dbbd0a51b6f315e71eeba",
@@ -108,7 +118,7 @@
   },
   {
    "url": "https://csh-h.gne.go.kr/common/nttFileDownload.do?fileKey=8021e291b39376545f81706c790f9120",
-   "name": "경남고입_원서접수_사용자매뉴얼_창원과학고 지원자용.pdf (다운로드 : 1657회)",
+   "name": "경남고입_원서접수_사용자매뉴얼_창원과학고 지원자용.pdf (다운로드 : 1659회)",
    "status": "robots"
   }
  ],

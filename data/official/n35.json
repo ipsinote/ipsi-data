@@ -2,12 +2,12 @@
  "id": "n35",
  "org": "충북 교육청 영재원",
  "what": "2027 영재교육대상자 선발(교육원·교육지원청 부설) — 학교 공지 재게시",
- "checkedAt": "2026-12-12T09:03:45+09:00",
+ "checkedAt": "2026-12-12T20:31:08+09:00",
  "opened": [
   {
    "url": "https://school.cbe.go.kr/sangjincho-e/M010302/list",
    "status": "robots",
-   "why": "unreachable"
+   "why": "ambiguous"
   }
  ],
  "notices": [],

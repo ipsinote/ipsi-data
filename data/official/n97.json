@@ -2,7 +2,7 @@
  "id": "n97",
  "org": "경남 고입",
  "what": "앞으로 120일 안 일정 6단계",
- "checkedAt": "2026-12-12T09:10:19+09:00",
+ "checkedAt": "2026-12-12T20:41:14+09:00",
  "opened": [
   {
    "url": "https://highschool.gne.go.kr/s10/hsa/admission/processSchedule.do",
@@ -10,15 +10,40 @@
   },
   {
    "url": "https://highschool.gne.go.kr/s10/hsa/archive/notice.do",
-   "status": "limit"
+   "status": "ok"
+  },
+  {
+   "url": "https://highschool.gne.go.kr/s10/hsa/archive/noticeDetail.do?boardSeq=45",
+   "status": "ok"
+  },
+  {
+   "url": "https://highschool.gne.go.kr/s10/hsa/archive/noticeDetail.do?boardSeq=44",
+   "status": "ok"
   }
  ],
- "notices": [],
+ "notices": [
+  {
+   "title": "2027학년도 타학군 거주이전(예정)자 입학 전 재배정 계획",
+   "url": "https://highschool.gne.go.kr/s10/hsa/archive/noticeDetail.do?boardSeq=45"
+  },
+  {
+   "title": "2027학년도 평준화지역 일반고 입학전형 요강",
+   "url": "https://highschool.gne.go.kr/s10/hsa/archive/noticeDetail.do?boardSeq=44"
+  }
+ ],
  "ged": [],
  "titles": [
   {
    "url": "https://highschool.gne.go.kr/s10/hsa/admission/processSchedule.do",
    "title": "입학전형 일정 - 경상남도교육청 고입포털"
+  },
+  {
+   "url": "https://highschool.gne.go.kr/s10/hsa/archive/noticeDetail.do?boardSeq=45",
+   "title": "공지사항 - 경상남도교육청 고입포털"
+  },
+  {
+   "url": "https://highschool.gne.go.kr/s10/hsa/archive/noticeDetail.do?boardSeq=44",
+   "title": "공지사항 - 경상남도교육청 고입포털"
   }
  ],
  "files": [],

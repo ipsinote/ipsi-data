@@ -1,8 +1,8 @@
 {
-"note": "페이지(공개판 v28.377)가 근거로 쓰는 주소 목록. ipsi-site tools/build_sources.py가 만든다. 주소·이름만 있고 원문 내용은 없다.",
+"note": "페이지(공개판 v28.382)가 근거로 쓰는 주소 목록. ipsi-site tools/build_sources.py가 만든다. 주소·이름만 있고 원문 내용은 없다.",
 "generated": "2026-12-12",
-"ver": "v28.377",
-"count": 342,
+"ver": "v28.382",
+"count": 343,
 "sources": [
 {
 "id": "1084a42981",
@@ -2043,6 +2043,19 @@
 "cycle": "m"
 },
 {
+"id": "188c44ea12",
+"url": "https://admission.skku.edu/upload/guide/202606260919067KYXZW.pdf",
+"host": "admission.skku.edu",
+"name": "성균관대 2027학년도 수시모집요강",
+"kind": "공식",
+"cat": "대학 입학처",
+"used": [
+"q-univ-susi-type-choose"
+],
+"dated": "",
+"cycle": "w"
+},
+{
 "id": "a2d8d66493",
 "url": "https://admission.snu.ac.kr/materials/downloads/samples",
 "host": "admission.snu.ac.kr",
@@ -2570,6 +2583,7 @@
 "q-hs-easy-naesin",
 "q-susi",
 "q-univ-nsu",
+"q-univ-susi-type-choose",
 "q-yk",
 "r-snu-ku-choejeo"
 ],
@@ -2638,7 +2652,8 @@
 "kind": "공식",
 "cat": "대학 입학처",
 "used": [
-"q-univ-jongbu"
+"q-univ-jongbu",
+"q-univ-susi-type-choose"
 ],
 "dated": "",
 "cycle": "w"
@@ -3351,6 +3366,7 @@
 "q-naesin",
 "q-suneung",
 "q-univ-last-year",
+"q-univ-susi-type-choose",
 "r-csat5"
 ],
 "dated": "2023-12-27",
@@ -4243,6 +4259,7 @@
 "kind": "공식",
 "cat": "입시 공식 기관",
 "used": [
+"q-univ-susi-type-choose",
 "r-csat5"
 ],
 "dated": "",

@@ -1,8 +1,8 @@
 {
-"note": "페이지(공개판 v28.384)가 근거로 쓰는 주소 목록. ipsi-site tools/build_sources.py가 만든다. 주소·이름만 있고 원문 내용은 없다.",
-"generated": "2026-12-13",
-"ver": "v28.384",
-"count": 343,
+"note": "페이지(공개판 v28.387)가 근거로 쓰는 주소 목록. ipsi-site tools/build_sources.py가 만든다. 주소·이름만 있고 원문 내용은 없다.",
+"generated": "2026-12-14",
+"ver": "v28.387",
+"count": 345,
 "sources": [
 {
 "id": "1084a42981",
@@ -336,6 +336,7 @@
 "q-sch-joint",
 "q-sch-test-ratio",
 "q-univ-hs-type-diff",
+"q-univ-jungsi-only",
 "q-univ-last-year",
 "q-univ-naesin-compare",
 "r-naesin5-one2"
@@ -675,7 +676,7 @@
 "id": "997cb8ad04",
 "url": "https://home.pen.go.kr/hischool/cm/cntnts/cntntsView.do?mi=12734&cntntsId=1847",
 "host": "home.pen.go.kr",
-"name": "후기고(특목고, 자사고, 학교장전형고), 부산광역시교육청 고입포털",
+"name": "부산광역시교육청 고입포털 후기고(특목고·자사고·학교장전형고) 안내",
 "kind": "공식",
 "cat": "교육청",
 "used": [
@@ -1677,7 +1678,8 @@
 "kind": "공식",
 "cat": "기타",
 "used": [
-"q-hs-easy-naesin"
+"q-hs-easy-naesin",
+"q-univ-hs-type-diff"
 ],
 "dated": "2022-12-22",
 "cycle": "m"
@@ -2103,8 +2105,7 @@
 "cat": "대학 입학처",
 "used": [
 "q-courses",
-"q-med-subjects",
-"q-univ-hs-type-diff"
+"q-med-subjects"
 ],
 "dated": "2025-06-30",
 "cycle": "w"
@@ -2113,7 +2114,7 @@
 "id": "cabc01dd79",
 "url": "https://admission.snu.ac.kr/undergraduate/notice?md=v&bbsidx=168854",
 "host": "admission.snu.ac.kr",
-"name": "서울대 2028학년도 입학전형 시행계획(글 안 첨부 PDF, 18쪽)",
+"name": "서울대 2028학년도 대학 신입학생 입학전형 시행계획(글 안 첨부 PDF 6·34~36쪽)",
 "kind": "공식",
 "cat": "대학 입학처",
 "used": [
@@ -2125,6 +2126,8 @@
 "q-univ-ged-susi",
 "q-univ-hs-type-diff",
 "q-univ-jungsi-only",
+"q-univ-last-year",
+"q-univ-naesin-compare",
 "q-univ-nsu",
 "q-univ-rural",
 "q-univ-susi-type-choose",
@@ -2575,13 +2578,14 @@
 "id": "125121e6e5",
 "url": "https://oku.korea.ac.kr/oku/cms/FR_BBS_CON/BoardView.do?MENU_ID=750&CONTENTS_NO=2&SITE_NO=2&BOARD_SEQ=5&BBS_SEQ=1791",
 "host": "oku.korea.ac.kr",
-"name": "고려대 2028학년도 입학전형 시행계획(입학처 통합 공지, 첨부 PDF 10·11쪽)",
+"name": "고려대 2028학년도 입학전형 시행계획(입학처 통합 공지, 첨부 PDF 10·11·14·23·25쪽)",
 "kind": "공식",
 "cat": "대학 입학처",
 "used": [
 "ku28",
 "q-hs-easy-naesin",
 "q-susi",
+"q-univ-hs-type-diff",
 "q-univ-nsu",
 "q-univ-susi-type-choose",
 "q-yk",
@@ -2652,7 +2656,9 @@
 "kind": "공식",
 "cat": "대학 입학처",
 "used": [
+"q-univ-hs-type-diff",
 "q-univ-jongbu",
+"q-univ-naesin-compare",
 "q-univ-susi-type-choose"
 ],
 "dated": "",
@@ -2739,6 +2745,7 @@
 "q-univ-hs-type-diff",
 "q-univ-jungsi-only",
 "q-univ-jungsi-record",
+"q-univ-naesin-compare",
 "q-univ-nsu",
 "q-univ-rural",
 "q-univ-susi-type-choose",
@@ -2931,6 +2938,7 @@
 "cat": "법령·정부",
 "used": [
 "q-med-ldoc-zone",
+"q-med-local-move",
 "r-local-doctor"
 ],
 "dated": "2026-04-09",
@@ -2980,11 +2988,12 @@
 "id": "3c1fdf724b",
 "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156746505",
 "host": "korea.kr",
-"name": "보건복지부 보도자료(지역의사양성법 시행령 재입법예고 — 중·고교 소재 지역은 별표 2)",
+"name": "지역의사양성법 시행령 재입법예고(보건복지부 보도자료 · 중학교 요건 2027학년도 입시부터)",
 "kind": "공식",
 "cat": "법령·정부",
 "used": [
 "q-med-ldoc-capital",
+"q-med-local-move",
 "r-capital-ldoc"
 ],
 "dated": "2026-02-27",
@@ -3118,6 +3127,19 @@
 "cycle": "w"
 },
 {
+"id": "ac4dfbf054",
+"url": "https://www.korea.kr/news/policyNewsView.do?newsId=148933138",
+"host": "korea.kr",
+"name": "의약학 지역인재 요건 강화 — 2022학년도 중학교 입학자부터(정책브리핑 정책뉴스)",
+"kind": "공식",
+"cat": "법령·정부",
+"used": [
+"q-med-local-move"
+],
+"dated": "2024-08-28",
+"cycle": "w"
+},
+{
 "id": "575a1a8d5c",
 "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148938778",
 "host": "korea.kr",
@@ -3155,6 +3177,7 @@
 "q-med-ldoc",
 "q-med-ldoc-city",
 "q-med-ldoc-zone",
+"q-med-local-move",
 "r-local-doctor"
 ],
 "dated": "2026-03-10",
@@ -3195,7 +3218,8 @@
 "cat": "법령·정부",
 "used": [
 "q-univ-blind",
-"q-univ-hs-type-diff"
+"q-univ-hs-type-diff",
+"q-univ-naesin-compare"
 ],
 "dated": "2019-11-28",
 "cycle": "w"
@@ -3365,6 +3389,7 @@
 "q-ipgyeol-read",
 "q-naesin",
 "q-suneung",
+"q-univ-jungsi-only",
 "q-univ-last-year",
 "q-univ-susi-type-choose",
 "r-csat5"
@@ -3592,6 +3617,19 @@
 "cycle": "w"
 },
 {
+"id": "59efa2fede",
+"url": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18443745&lsiSeq=289281",
+"host": "law.go.kr",
+"name": "지역의사법 시행령 별표 2 — 지역의사 전형 중학교·고등학교 소재 지역(진료권 목록 포함, 2026-09-04 개정)",
+"kind": "공식",
+"cat": "법령·판례",
+"used": [
+"q-med-local-move"
+],
+"dated": "2026-09-04",
+"cycle": "w"
+},
+{
 "id": "1879c55e89",
 "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=268711",
 "host": "law.go.kr",
@@ -3684,7 +3722,6 @@
 "cat": "법령·판례",
 "used": [
 "q-med-ldoc-capital",
-"q-med-local-move",
 "q-med-pharm-local",
 "r-capital-ldoc",
 "r-med-seoul"
@@ -3876,6 +3913,7 @@
 "kcue27gun",
 "kcue27rev",
 "q-gana",
+"q-med-local-move",
 "q-reform",
 "q-susi-reg",
 "q-univ-2029-basics",

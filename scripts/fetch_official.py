@@ -674,6 +674,14 @@ def link_items(soup, base):
             if fk and '/na/ntt/' in base:
                 out.append((t, urllib.parse.urljoin(base, '/common/nttFileDownload.do?fileKey=' + fk.group(1))))
                 continue
+            gf = re.search(r"goFileDown\('([0-9a-f]{16,})'\)", on + ' ' + href)
+            if gf and '/na/ntt/' in base:
+                # 2026-12-16(ask-cl-readerntt-1216): 교육청 본청 글(인천·충북 …/na/ntt/selectNttInfo.do)의 첨부 — 글 안 폼(nttViewForm)을
+                # /comm/nttFileDownload.do?fileKey=로 보냄(POST · 운영실 대화 창이 깃허브 주석으로 확인). robots가 /comm/을 막은 곳은 Fetcher가 열지 않고 'robots'로 남김.
+                q = dict(urllib.parse.parse_qsl(urllib.parse.urlsplit(base).query))
+                form = {'fileKey': gf.group(1), **{k: q[k] for k in ('mi', 'bbsId', 'nttSn') if q.get(k)}}
+                out.append((t, 'post:' + urllib.parse.urljoin(base, '/comm/nttFileDownload.do') + '?' + urllib.parse.urlencode(form)))
+                continue
             gd = re.search(r"fn_down\('(FB_[A-Za-z0-9_.]+)'\s*,\s*'([^']*)'\)", on)
             if gd and 'ged.kedi.re.kr' in base:
                 out.append((t, 'post:https://ged.kedi.re.kr/inno/fileDownload.do?' + urllib.parse.urlencode({'FilePath': 'dataFiles', 'PhysFileNm': gd.group(1), 'LogiFileNm': gd.group(2)})))
@@ -865,6 +873,8 @@ def read_post_html(F, html, final, tgt, today, res, depth_files=True):
         else:
             st2, data, f2, ctype = F.get(u, binary=True, referer=final)   # 2026-10-24: 일부 교육청 첨부는 글 주소(Referer)가 있어야 열림
         rec = {'url': u if not u.startswith('post:') else u[5:].partition('?')[0] + '?' + 'file=' + urllib.parse.quote(t[:60]), 'name': t[:80], 'status': st2}
+        if st2 == 'robots':   # 2026-12-16: 첨부 내려받기 주소를 robots가 막음 — 까닭을 남김(자료 점검이 '못 엶'의 까닭으로 셈)
+            rec['why'] = F.robots_why(u[5:] if u.startswith('post:') else u)
         if st2 == 'error' and isinstance(data, str):   # 2026-10-25: 내려받기 오류의 까닭을 남김(경기 미래과학교육원 첨부 3개가 '오류'만 남아 원인을 몰랐던 일)
             rec['error'] = data[:160]
         if st2 == 'ok':

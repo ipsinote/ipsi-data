@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T07:26:31+09:00",
+ "at": "2026-12-16T08:11:26+09:00",
  "targets": 69,
  "withDates": 31,
  "blockedAll": [
@@ -72,7 +72,7 @@
    "route": 1,
    "tried": null,
    "robotsWhy": [
-    "unreachable"
+    "rules"
    ]
   },
   {
@@ -161,7 +161,7 @@
    "route": 1,
    "tried": null,
    "robotsWhy": [
-    "ambiguous"
+    "unreachable"
    ]
   },
   {
@@ -983,9 +983,12 @@
    "kept": true
   },
   "http://dongbu.ice.go.kr": {
-   "http": "error",
-   "error": "HTTPConnectionPool(host='dongbu.ice.go.kr', port=80): Read timed out. (read timeout=30)",
-   "kind": "unreachable",
+   "http": 200,
+   "bytes": 68,
+   "sha": "3b579ef7",
+   "rules": 1,
+   "disallow": 1,
+   "kind": "rules",
    "blockAt": "2026-12-16"
   },
   "http://gbgt.daegu.ac.kr": {
@@ -1203,7 +1206,7 @@
   },
   "https://gifted.cnu.ac.kr": {
    "http": "error",
-   "error": "HTTPSConnectionPool(host='gifted.cnu.ac.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTim",
+   "error": "HTTPSConnectionPool(host='gifted.cnu.ac.kr', port=443): Read timed out. (read timeout=30)",
    "kind": "unreachable",
    "blockAt": "2026-12-15"
   },
@@ -1400,9 +1403,12 @@
    "kept": true
   },
   "https://plus.cnu.ac.kr": {
-   "http": "error",
-   "error": "HTTPSConnectionPool(host='plus.cnu.ac.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeo",
-   "kind": "unreachable",
+   "http": 200,
+   "bytes": 122,
+   "sha": "77782a62",
+   "rules": 2,
+   "disallow": 2,
+   "kind": "rules",
    "blockAt": "2026-12-16"
   },
   "https://samyook.jge.ms.kr": {
@@ -1494,12 +1500,9 @@
    "blockAt": "2026-12-16"
   },
   "https://www.bugil.hs.kr": {
-   "http": 200,
-   "bytes": 12057,
-   "sha": "78f9a5aa",
-   "rules": 0,
-   "disallow": 0,
-   "kind": "ambiguous",
+   "http": "error",
+   "error": "HTTPSConnectionPool(host='www.bugil.hs.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTime",
+   "kind": "unreachable",
    "blockAt": "2026-12-16"
   },
   "https://www.cbe.go.kr": {

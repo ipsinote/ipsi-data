@@ -721,6 +721,21 @@ def script_dump(html, names):
     return out
 
 
+def attach_attrs(soup):
+    """For the debug artifact only (2026-12-16): attachment-area tags with their data-*/onclick attributes — some boards keep the file key on a button, not an <a>."""
+    out = []
+    for el in soup.find_all(['a', 'button', 'span', 'li']):
+        at = {k: (v if isinstance(v, str) else ' '.join(v))[:120] for k, v in el.attrs.items() if k.startswith('data-') or k in ('onclick', 'href', 'class')}
+        if not at:
+            continue
+        raw = ' '.join(at.values())
+        if re.search(r'(file|down|atch|attach)', raw, re.I) and (re.search(r'(file|atch|down)', ' '.join(k for k in at if k.startswith('data-')), re.I) or 'onclick' in at or re.search(r'(fileKey|atchFile|fileSn|FileDown)', raw)):
+            out.append(dict(at, tag=el.name, text=re.sub(r'\s+', ' ', el.get_text(' ', strip=True))[:60]))
+        if len(out) >= 12:
+            break
+    return out
+
+
 def denied(text):
     return any(w in text for w in DENY)
 
@@ -897,8 +912,12 @@ def read_post_html(F, html, final, tgt, today, res, depth_files=True):
                     rec.update({'status': 'parse-error', 'error': str(e)[:120]})
                 res['files'].append(rec)
     if len(res['files']) == n_files:
-        F.debug.append({'id': tgt['id'], 'what': 'post-no-files', 'url': final, 'anchors': anchor_dump(soup_of(html), ['첨부', '다운', 'down', 'Down', 'hwp', 'pdf', 'file', 'File']),
-                        'scripts': script_dump(html, ['fn_fileDownload', 'file_download', 'fn_download', 'fn_fileDown', 'download', 'fnDown', 'fileDown']),
+        anc = anchor_dump(soup_of(html), ['첨부', '다운', 'down', 'Down', 'hwp', 'pdf', 'file', 'File'])
+        # 2026-12-16: 첨부 링크가 부르는 스크립트 이름도 함께(교육청 본청 글 — 학교 게시판과 다른 꼴을 확인하려고)
+        called = [n for n in dict.fromkeys(re.findall(r'([A-Za-z_$][\w$]*)\s*\(', ' '.join(a['href'] + ' ' + a['onclick'] for a in anc))) if n not in ('javascript', 'void', 'return')]
+        F.debug.append({'id': tgt['id'], 'what': 'post-no-files', 'url': final, 'anchors': anc, 'called': called[:8],
+                        'scripts': script_dump(html, ['fn_fileDownload', 'file_download', 'fn_download', 'fn_fileDown', 'download', 'fnDown', 'fileDown'] + called[:8]),
+                        'attrs': attach_attrs(soup_of(html)),
                         'html': re.sub(r'\s+', ' ', html)[:1500] if 'ged.kedi.re.kr' in final else ''})
     if title:
         res['titles'].append({'url': final, 'title': title})

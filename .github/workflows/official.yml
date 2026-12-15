@@ -32,6 +32,21 @@ jobs:
           tesseract --list-langs || true
       - name: 공식 공고에서 날짜 줄 뽑기
         run: python scripts/fetch_official.py watch/targets.json data/official
+      - name: 첨부를 못 찾은 글의 링크 꼴을 주석으로(점검용 기록 파일을 못 받는 창도 API로 읽게 — 2026-12-16)
+        if: always()
+        run: |
+          python - <<'EOF'
+          import json, os
+          p = 'debug/debug.json'
+          d = json.load(open(p, encoding='utf-8')) if os.path.exists(p) else []
+          first = ('n12', 'n30', 'n37', 'n77')
+          xs = [x for x in d if x.get('what') == 'post-no-files']
+          xs.sort(key=lambda x: (x.get('id') not in first, str(x.get('id'))))
+          for x in xs[:10]:
+              m = {'url': x.get('url'), 'anchors': x.get('anchors'), 'called': x.get('called'), 'attrs': x.get('attrs'), 'scripts': [s[:400] for s in (x.get('scripts') or [])]}
+              t = json.dumps(m, ensure_ascii=False)[:3500].replace('%', '%25').replace('\r', '%0D').replace('\n', '%0A')
+              print(f"::notice title=첨부 못 찾음 {x.get('id')}::{t}")
+          EOF
       - name: 점검용 기록 올리기(저장소에는 넣지 않음)
         if: always()
         uses: actions/upload-artifact@v4

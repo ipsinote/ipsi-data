@@ -42,7 +42,7 @@ def host(u):
     h = (urllib.parse.urlsplit(u).hostname or '').lower()
     return h[4:] if h.startswith('www.') else h
 
-FPV = 2   # 지문 방식 번호 — 바뀌면 첫 주는 비교하지 않고 새 기준만 적는다
+FPV = 3   # 지문 방식 번호 — 바뀌면 첫 주는 비교하지 않고 새 기준만 적는다 (v3 2026-12-16: 링크 목록 칸 빼기)
 DATE_RX = re.compile(r'(20\d\d)\s*[.\-/년]\s*(\d{1,2})\s*[.\-/월]\s*(\d{1,2})|(\d{1,2})\s*월\s*(\d{1,2})\s*일|(?<![\d.])(\d{1,2})\.\s?(\d{1,2})\.(?!\d)')
 TIME_RX = re.compile(r'\b\d{1,2}:\d{2}(:\d{2})?\b')
 SESSION_RX = re.compile(r'(jsessionid|sessionid|phpsessid|csrf|token)[=:;][^\s&"\']+|\b[0-9a-f]{24,}\b', re.I)
@@ -78,6 +78,31 @@ def date_sig(text):
     return hashlib.sha256('\n'.join(sorted(ds)).encode('utf-8')).hexdigest()[:16], len(ds)
 
 
+FILE_LINK = re.compile(r'(\.(pdf|hwp|hwpx|xlsx?|docx?|zip)(\b|$)|download|filedown|fileDown|atchFile|attach)', re.I)
+
+
+def _drop_link_lists(main, min_links=3, density=0.6):
+    """v3(2026-12-16 질문 은행 개선안 1 — 대표 대화 '1-6 모두 진행'): 본문 틀(article·main)이 없는 쪽에서
+    '관련 기사·최신 뉴스·많이 본 뉴스'처럼 링크만 늘어선 칸을 뺀다(그 칸의 날짜가 매주 바뀌어 '바뀜'이 됨 — 정책브리핑 23곳 4주 연속).
+    링크 3개 이상이고 글자의 60% 넘게가 링크 글인 칸(ul·ol·dl·div·section·table)을 안쪽부터 지운다.
+    첨부 파일 목록(내려받기 링크)은 남긴다 — 새 첨부가 붙는 것은 진짜 바뀜이라서."""
+    for el in sorted(main.find_all(['ul', 'ol', 'dl', 'div', 'section', 'table']), key=lambda e: -len(list(e.parents))):
+        if el is main or getattr(el, 'decomposed', False) or el.parent is None:
+            continue
+        links = el.find_all('a')
+        if len(links) < min_links:
+            continue
+        if any(FILE_LINK.search((a.get('href') or '') + ' ' + a.get_text(' ', strip=True)) for a in links):
+            continue
+        ltext = sum(len(re.sub(r'\s+', '', a.get_text('', strip=True))) for a in links)
+        rest = el.get_text(' ', strip=True)
+        for a in links:
+            rest = rest.replace(a.get_text(' ', strip=True), ' ', 1)
+        rest = re.sub(r'[\s\d\W_]+', '', TIME_RX.sub('', DATE_RX.sub('', rest)))   # 링크 밖 날짜·시각·숫자·기호는 셈하지 않음
+        if ltext and ltext / (ltext + len(rest)) > density:
+            el.decompose()
+
+
 def fingerprint(data, ctype, url, today=None):
     """Stable digest of the page's own content (not the counters around it), its title, and a digest of the dates in it.
     v2(2026-11-12): 게시판 목록은 글 제목만 · 오늘 날짜·시각·세션 값 줄은 뺌."""
@@ -93,6 +118,7 @@ def fingerprint(data, ctype, url, today=None):
     tf = _today_forms(today)
     lines = _board_titles(main)
     if lines is None:
+        _drop_link_lists(main)   # v3 — 게시판 목록이 아닐 때만(목록은 위에서 글 제목만 씀)
         lines = []
         for ln in main.get_text('\n', strip=True).split('\n'):
             ln = re.sub(r'\s+', ' ', ln).strip()

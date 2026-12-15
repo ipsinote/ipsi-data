@@ -2,7 +2,7 @@
  "id": "n10",
  "org": "인천과학고",
  "what": "2027 신입생 입학전형(학교 누리집 입학 공지) · 인천 고입 요강 공고",
- "checkedAt": "2026-12-16T06:54:16+09:00",
+ "checkedAt": "2026-12-16T07:14:09+09:00",
  "opened": [
   {
    "url": "https://i-science.icehs.kr/",
@@ -64,6 +64,18 @@
  ],
  "files": [
   {
+   "url": "https://www.ice.go.kr/comm/nttFileDownload.do?file=2027%ED%95%99%EB%85%84%EB%8F%84%20%EC%9D%B8%EC%B2%9C%EA%B3%BC%ED%95%99%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90%20%EC%8B%A0%EC%9E%85%EC%83%9D%20%EC%9E%85%ED%95%99%EC%A0%84%ED%98%95%20%EC%9A%94%EA%B0%95.pdf",
+   "name": "2027학년도 인천과학고등학교 신입생 입학전형 요강.pdf",
+   "status": "robots",
+   "why": "rules"
+  },
+  {
+   "url": "https://www.ice.go.kr/comm/nttFileDownload.do?file=2027%ED%95%99%EB%85%84%EB%8F%84%20%EC%9D%B8%EC%B2%9C%EC%A7%84%EC%82%B0%EA%B3%BC%ED%95%99%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90%20%EC%8B%A0%EC%9E%85%EC%83%9D%20%EC%9E%85%ED%95%99%EC%A0%84%ED%98%95%20%EC%9A%94%EA%B0%95.pdf",
+   "name": "2027학년도 인천진산과학고등학교 신입생 입학전형 요강.pdf",
+   "status": "robots",
+   "why": "rules"
+  },
+  {
    "url": "https://i-science.icehs.kr/boardCnts/fileDown.do?fileSeq=7f9130a1499ebdc241983231c0b78519",
    "name": "2027 신입생 입학전형 교사 추천서 작성 방법 안내.pdf",
    "status": "ok",
@@ -96,14 +108,6 @@
    "type": "pdf",
    "bytes": 1667315,
    "sha1": "faa008fbe8a6"
-  },
-  {
-   "url": "https://i-science.icehs.kr/boardCnts/fileDown.do?fileSeq=d9a10616af66ceaf1dffe374142a2016",
-   "name": "[첨부3] 2027 신입생 입학전형 온라인 원서접수 및 서류 제출 안내.pdf",
-   "status": "ok",
-   "type": "pdf",
-   "bytes": 539809,
-   "sha1": "27b5d850f916"
   }
  ],
  "lines": [
@@ -159,18 +163,6 @@
     "접수"
    ],
    "src": "https://i-science.icehs.kr/boardCnts/view.do?boardID=208160&boardSeq=34050686&lev=0&m=0201&s=isciencehs"
-  },
-  {
-   "text": "Ⅰ. 온라인 원서접수 기간 : 2026.8.24.(월) 09:00 ~ 8.26.(수) 22:00",
-   "dates": [
-    "2026-08-24",
-    "2026-08-26"
-   ],
-   "words": [
-    "원서",
-    "접수"
-   ],
-   "src": "https://i-science.icehs.kr/boardCnts/fileDown.do?fileSeq=d9a10616af66ceaf1dffe374142a2016"
   }
  ],
  "status": "dates",

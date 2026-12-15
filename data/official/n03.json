@@ -2,7 +2,7 @@
  "id": "n03",
  "org": "서울 고입",
  "what": "앞으로 120일 안 일정 20단계",
- "checkedAt": "2026-12-16T07:00:59+09:00",
+ "checkedAt": "2026-12-16T07:20:41+09:00",
  "opened": [
   {
    "url": "https://dwfl.hs.kr/?act=doc&mcode=131010",
@@ -70,14 +70,16 @@
    "sha1": "9949974491e6"
   },
   {
-   "url": "https://ewha-gfh.hs.kr/bbs/download.php?bo_table=0201&wr_id=1345&no=0&nonce=de6433483ba0437ab5d7|1797379293|e90b3617d5d6f38ddfa8785665d45589c9f23418",
+   "url": "https://ewha-gfh.hs.kr/bbs/download.php?bo_table=0201&wr_id=1345&no=0&nonce=baf99345dede31f4d825|1797380472|6524de8eb5ca64fdf2e5ca79c6a2eed1a74be38e",
    "name": "개인정보 수집이용 동의서_지원자용.pdf",
-   "status": "robots"
+   "status": "robots",
+   "why": "rules"
   },
   {
-   "url": "https://ewha-gfh.hs.kr/bbs/download.php?bo_table=0201&wr_id=1345&no=1&nonce=de6433483ba0437ab5d7|1797379293|e90b3617d5d6f38ddfa8785665d45589c9f23418",
+   "url": "https://ewha-gfh.hs.kr/bbs/download.php?bo_table=0201&wr_id=1345&no=1&nonce=baf99345dede31f4d825|1797380472|6524de8eb5ca64fdf2e5ca79c6a2eed1a74be38e",
    "name": "개인정보 수집이용 동의서_보호자용.pdf",
-   "status": "robots"
+   "status": "robots",
+   "why": "rules"
   },
   {
    "url": "https://ewha-gfh.hs.kr/img/smark.png",
@@ -90,14 +92,16 @@
    "lines": 0
   },
   {
-   "url": "https://ewha-gfh.hs.kr/bbs/download.php?bo_table=0201&wr_id=1343&no=0&nonce=902602680337d9df22ab|1797379297|48f85fd1af70c2e83110143c0009092636f91c8b",
+   "url": "https://ewha-gfh.hs.kr/bbs/download.php?bo_table=0201&wr_id=1343&no=0&nonce=248a161c7773b1425ff2|1797380476|4656824186f85bd65b03a7c75279e84db0479f20",
    "name": "2027년도 제14기 한성노벨영_수재장학생 선발 공고.pdf",
-   "status": "robots"
+   "status": "robots",
+   "why": "rules"
   },
   {
-   "url": "https://ewha-gfh.hs.kr/bbs/download.php?bo_table=0201&wr_id=1343&no=1&nonce=902602680337d9df22ab|1797379297|48f85fd1af70c2e83110143c0009092636f91c8b",
+   "url": "https://ewha-gfh.hs.kr/bbs/download.php?bo_table=0201&wr_id=1343&no=1&nonce=248a161c7773b1425ff2|1797380476|4656824186f85bd65b03a7c75279e84db0479f20",
    "name": "2027년도 제14기 한성노벨영_수재장학생 추천의뢰서.pdf",
-   "status": "robots"
+   "status": "robots",
+   "why": "rules"
   }
  ],
  "lines": [

@@ -2,7 +2,7 @@
  "id": "n67",
  "org": "제주 교육청 영재교육원",
  "what": "2027 영재교육대상자 전형 계획(1차 발표·2차 전형·최종 발표) — 학교 공지 재게시",
- "checkedAt": "2026-12-16T06:59:22+09:00",
+ "checkedAt": "2026-12-16T07:19:11+09:00",
  "opened": [
   {
    "url": "https://school.jje.go.kr/jjsiheung/main.do",
@@ -66,7 +66,8 @@
   {
    "url": "https://school.jje.go.kr/common/nttFileDownload.do?fileKey=a4aaba23f33bc355f21ac7bcbf7d80bb",
    "name": "2027학년도 제주과학고등학교 영재교육원 영재교육대상자 전형 계획 공고.hwp",
-   "status": "robots"
+   "status": "robots",
+   "why": "rules"
   }
  ],
  "lines": [

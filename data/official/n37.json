@@ -2,7 +2,7 @@
  "id": "n37",
  "org": "충북 고입",
  "what": "앞으로 120일 안 일정 4단계",
- "checkedAt": "2026-12-16T07:02:29+09:00",
+ "checkedAt": "2026-12-16T07:22:01+09:00",
  "opened": [
   {
    "url": "https://school.cbe.go.kr/daeje-m/M01030401/",
@@ -63,7 +63,32 @@
    "title": "고입시"
   }
  ],
- "files": [],
+ "files": [
+  {
+   "url": "https://www.cbe.go.kr/comm/nttFileDownload.do?file=2027%ED%95%99%EB%85%84%EB%8F%84%20%EC%B6%A9%EC%B2%AD%EB%B6%81%EB%8F%84%20%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90%20%EC%9E%85%ED%95%99%EC%A0%84%ED%98%95%20%EC%8B%A4%EC%8B%9C%20%EA%B3%84%ED%9A%8D.hwpx",
+   "name": "2027학년도 충청북도 고등학교 입학전형 실시 계획.hwpx",
+   "status": "robots",
+   "why": "rules"
+  },
+  {
+   "url": "https://www.cbe.go.kr/comm/nttFileDownload.do?file=2027%ED%95%99%EB%85%84%EB%8F%84%20%EC%B6%A9%EC%B2%AD%EB%B6%81%EB%8F%84%20%EA%B5%90%EC%9C%A1%EA%B0%90%EC%A0%84%ED%98%95%20%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90%20%EC%86%8C%EA%B0%9C%EC%9E%90%EB%A3%8C.pdf",
+   "name": "2027학년도 충청북도 교육감전형 고등학교 소개자료.pdf",
+   "status": "robots",
+   "why": "rules"
+  },
+  {
+   "url": "https://www.cbe.go.kr/comm/nttFileDownload.do?file=2027%ED%95%99%EB%85%84%EB%8F%84%20%EB%8B%A8%EC%96%91%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90%20%EC%9E%85%ED%95%99%EC%A0%84%ED%98%95%20%EC%8B%9C%ED%96%89%20%EC%9A%94%EA%B0%95%28%EC%88%98%EC%A0%95%29.hwp",
+   "name": "2027학년도 단양고등학교 입학전형 시행 요강(수정).hwp",
+   "status": "robots",
+   "why": "rules"
+  },
+  {
+   "url": "https://www.cbe.go.kr/comm/nttFileDownload.do?file=2027%ED%95%99%EB%85%84%EB%8F%84%20%EC%B6%A9%EC%A3%BC%EA%B3%B5%EC%97%85%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90%20%EC%9E%85%ED%95%99%EC%A0%84%ED%98%95%20%EC%8B%9C%ED%96%89%20%EC%9A%94%EA%B0%95%28%EC%88%98%EC%A0%95-%EC%8A%B9%EC%9D%B8%29.hwp",
+   "name": "2027학년도 충주공업고등학교 입학전형 시행 요강(수정-승인).hwp",
+   "status": "robots",
+   "why": "rules"
+  }
+ ],
  "lines": [],
  "status": "found-no-dates",
  "route": 1

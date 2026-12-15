@@ -1,7 +1,7 @@
 {
- "at": "2026-12-16T07:07:02+09:00",
+ "at": "2026-12-16T07:26:31+09:00",
  "targets": 69,
- "withDates": 32,
+ "withDates": 31,
  "blockedAll": [
   "n80",
   "n33",
@@ -67,12 +67,12 @@
    "org": "인천 융합영재교육원",
    "status": "dates",
    "lines": 1,
-   "files": 0,
+   "files": 1,
    "opened": 4,
    "route": 1,
    "tried": null,
    "robotsWhy": [
-    "rules"
+    "unreachable"
    ]
   },
   {
@@ -154,12 +154,15 @@
   {
    "id": "n43",
    "org": "북일고",
-   "status": "dates",
-   "lines": 32,
-   "files": 2,
-   "opened": 3,
+   "status": "robots",
+   "lines": 0,
+   "files": 0,
+   "opened": 2,
    "route": 1,
-   "tried": null
+   "tried": null,
+   "robotsWhy": [
+    "ambiguous"
+   ]
   },
   {
    "id": "n45",
@@ -248,8 +251,8 @@
    "id": "n10",
    "org": "인천과학고",
    "status": "dates",
-   "lines": 6,
-   "files": 5,
+   "lines": 5,
+   "files": 6,
    "opened": 6,
    "route": 1,
    "tried": [
@@ -264,7 +267,7 @@
    "org": "인천진산과학고",
    "status": "dates",
    "lines": 7,
-   "files": 3,
+   "files": 5,
    "opened": 6,
    "route": 1,
    "tried": [
@@ -556,7 +559,7 @@
    "org": "인천 고입",
    "status": "found-no-dates",
    "lines": 0,
-   "files": 0,
+   "files": 6,
    "opened": 5,
    "route": 1,
    "tried": [
@@ -617,7 +620,7 @@
    "org": "충북 고입",
    "status": "found-no-dates",
    "lines": 0,
-   "files": 0,
+   "files": 4,
    "opened": 6,
    "route": 1,
    "tried": null,
@@ -883,14 +886,14 @@
    "lines": 0,
    "files": 0,
    "opened": 1,
-   "route": 2,
+   "route": 1,
    "tried": [
     {
-     "rank": 2,
+     "rank": 1,
      "status": "robots"
     },
     {
-     "rank": 1,
+     "rank": 2,
      "status": "robots"
     },
     {
@@ -980,12 +983,9 @@
    "kept": true
   },
   "http://dongbu.ice.go.kr": {
-   "http": 200,
-   "bytes": 68,
-   "sha": "3b579ef7",
-   "rules": 1,
-   "disallow": 1,
-   "kind": "rules",
+   "http": "error",
+   "error": "HTTPConnectionPool(host='dongbu.ice.go.kr', port=80): Read timed out. (read timeout=30)",
+   "kind": "unreachable",
    "blockAt": "2026-12-16"
   },
   "http://gbgt.daegu.ac.kr": {
@@ -1026,7 +1026,7 @@
   },
   "http://www.dge.go.kr": {
    "http": "error",
-   "error": "HTTPConnectionPool(host='www.dge.go.kr', port=80): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutE",
+   "error": "HTTPConnectionPool(host='www.dge.go.kr', port=80): Read timed out. (read timeout=30)",
    "kind": "unreachable",
    "blockAt": "2026-11-23"
   },
@@ -1203,7 +1203,7 @@
   },
   "https://gifted.cnu.ac.kr": {
    "http": "error",
-   "error": "HTTPSConnectionPool(host='gifted.cnu.ac.kr', port=443): Read timed out. (read timeout=30)",
+   "error": "HTTPSConnectionPool(host='gifted.cnu.ac.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTim",
    "kind": "unreachable",
    "blockAt": "2026-12-15"
   },
@@ -1400,12 +1400,9 @@
    "kept": true
   },
   "https://plus.cnu.ac.kr": {
-   "http": 200,
-   "bytes": 122,
-   "sha": "77782a62",
-   "rules": 2,
-   "disallow": 2,
-   "kind": "rules",
+   "http": "error",
+   "error": "HTTPSConnectionPool(host='plus.cnu.ac.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeo",
+   "kind": "unreachable",
    "blockAt": "2026-12-16"
   },
   "https://samyook.jge.ms.kr": {
@@ -1498,11 +1495,11 @@
   },
   "https://www.bugil.hs.kr": {
    "http": 200,
-   "bytes": 209,
-   "sha": "c8b7d9a7",
-   "rules": 6,
-   "disallow": 4,
-   "kind": "rules",
+   "bytes": 12057,
+   "sha": "78f9a5aa",
+   "rules": 0,
+   "disallow": 0,
+   "kind": "ambiguous",
    "blockAt": "2026-12-16"
   },
   "https://www.cbe.go.kr": {
@@ -1631,7 +1628,7 @@
   },
   "https://www.jbe.go.kr": {
    "http": "error",
-   "error": "HTTPSConnectionPool(host='www.jbe.go.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeou",
+   "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
    "kind": "unreachable"
   },
   "https://www.jje.go.kr": {

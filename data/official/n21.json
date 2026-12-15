@@ -1,0 +1,101 @@
+{
+ "id": "n21",
+ "org": "경기 고입",
+ "what": "경기 2027 고입 기본계획 PDF(2단계·외고·국제고·자사고 합격 발표·평준화 배정·후기 추가모집)",
+ "checkedAt": "2026-12-16T07:00:55+09:00",
+ "opened": [
+  {
+   "url": "https://www.goe.go.kr/resource/goe/na/bbs_2430/2026/03/e88abfe2-8daa-494e-9cb8-a2d030225b45.pdf",
+   "status": "ok"
+  }
+ ],
+ "notices": [],
+ "ged": [],
+ "titles": [
+  {
+   "url": "https://www.goe.go.kr/resource/goe/na/bbs_2430/2026/03/e88abfe2-8daa-494e-9cb8-a2d030225b45.pdf",
+   "title": "첨부: e88abfe2-8daa-494e-9cb8-a2d030225b45.pdf"
+  }
+ ],
+ "files": [
+  {
+   "url": "https://www.goe.go.kr/resource/goe/na/bbs_2430/2026/03/e88abfe2-8daa-494e-9cb8-a2d030225b45.pdf",
+   "name": "e88abfe2-8daa-494e-9cb8-a2d030225b45.pdf",
+   "status": "ok",
+   "direct": true,
+   "type": "pdf",
+   "bytes": 223897,
+   "sha1": "2914f7501f1f",
+   "lines": 6
+  }
+ ],
+ "lines": [
+  {
+   "text": "합격자 발표 2026.11.11.(수)",
+   "dates": [
+    "2026-11-11"
+   ],
+   "words": [
+    "발표",
+    "합격"
+   ],
+   "src": "https://www.goe.go.kr/resource/goe/na/bbs_2430/2026/03/e88abfe2-8daa-494e-9cb8-a2d030225b45.pdf"
+  },
+  {
+   "text": "합격자 발표 2026.11.23.(월)",
+   "dates": [
+    "2026-11-23"
+   ],
+   "words": [
+    "발표",
+    "합격"
+   ],
+   "src": "https://www.goe.go.kr/resource/goe/na/bbs_2430/2026/03/e88abfe2-8daa-494e-9cb8-a2d030225b45.pdf"
+  },
+  {
+   "text": "합격자 발표 | 2027.01.14.(목)",
+   "dates": [
+    "2027-01-14"
+   ],
+   "words": [
+    "발표",
+    "합격"
+   ],
+   "src": "https://www.goe.go.kr/resource/goe/na/bbs_2430/2026/03/e88abfe2-8daa-494e-9cb8-a2d030225b45.pdf"
+  },
+  {
+   "text": "※ 합격자 발표는 정해진 발표일 이내에 공지될 수 있음 | ※ 대학수학능력시험일: 2026.11.19.(목)",
+   "dates": [
+    "2026-11-19"
+   ],
+   "words": [
+    "발표",
+    "합격"
+   ],
+   "src": "https://www.goe.go.kr/resource/goe/na/bbs_2430/2026/03/e88abfe2-8daa-494e-9cb8-a2d030225b45.pdf"
+  },
+  {
+   "text": "2026년 이전에 검정고시에 합격한 사실이 없는 자 | ※ 2026년 제1회 중학교 졸업학력 검정고시 실시: 2026. 4. 4.(토)",
+   "dates": [
+    "2026-04-04"
+   ],
+   "words": [
+    "합격"
+   ],
+   "src": "https://www.goe.go.kr/resource/goe/na/bbs_2430/2026/03/e88abfe2-8daa-494e-9cb8-a2d030225b45.pdf"
+  },
+  {
+   "text": "4) 도서벽지 중학교 졸업예정자(2026년 2월 28일 이전부터 원서접수일 현재 재학 중인 졸업예정자)",
+   "dates": [
+    "2026-02-28"
+   ],
+   "words": [
+    "원서",
+    "접수"
+   ],
+   "src": "https://www.goe.go.kr/resource/goe/na/bbs_2430/2026/03/e88abfe2-8daa-494e-9cb8-a2d030225b45.pdf"
+  }
+ ],
+ "status": "dates",
+ "route": 1
+}

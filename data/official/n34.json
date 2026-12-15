@@ -2,208 +2,33 @@
  "id": "n34",
  "org": "세종 인근 대학부설 영재원(세종 학생 지원 가능 기관)",
  "what": "공식 공고(경로 대장)",
- "checkedAt": "2026-12-15T21:33:30+09:00",
+ "checkedAt": "2026-12-16T07:06:25+09:00",
  "opened": [
   {
    "url": "https://gifted.cnu.ac.kr/gifted/program/selection.do",
-   "status": "ok"
-  },
-  {
-   "url": "https://gifted.cnu.ac.kr/gifted/program/selection.do?mode=view&articleNo=602936&article.offset=0&articleLimit=10",
-   "status": "ok"
-  },
-  {
-   "url": "https://gifted.cnu.ac.kr/gifted/program/selection.do?mode=view&articleNo=600745&article.offset=0&articleLimit=10",
-   "status": "ok"
-  },
-  {
-   "url": "https://gifted.cnu.ac.kr/gifted/program/selection.do?mode=view&articleNo=594580&article.offset=0&articleLimit=10",
-   "status": "ok"
+   "status": "robots",
+   "why": "unreachable"
   }
  ],
- "notices": [
-  {
-   "title": "2027학년도 학생선발 심화과정 2차 전형 및 사사연구과정 면접전형 안내",
-   "url": "https://gifted.cnu.ac.kr/gifted/program/selection.do?mode=view&articleNo=602936&article.offset=0&articleLimit=10"
-  },
-  {
-   "title": "2027학년도 학생선발 1차 전형 - 관찰전형 안내",
-   "url": "https://gifted.cnu.ac.kr/gifted/program/selection.do?mode=view&articleNo=600745&article.offset=0&articleLimit=10"
-  },
-  {
-   "title": "충남대학교 과학영재교육원 2027학년도 신입생 선발 공고",
-   "url": "https://gifted.cnu.ac.kr/gifted/program/selection.do?mode=view&articleNo=594580&article.offset=0&articleLimit=10"
-  }
- ],
+ "notices": [],
  "ged": [],
- "titles": [
-  {
-   "url": "https://gifted.cnu.ac.kr/gifted/program/selection.do?mode=view&articleNo=602936&article.offset=0&articleLimit=10",
-   "title": "학생선발 게시판읽기 ( 2027학년도 학생선발 심화과정 2차 전형 및 사사연구과정 면접전형 안내 ) | 충남대학교 과학영재교육원"
-  },
-  {
-   "url": "https://gifted.cnu.ac.kr/gifted/program/selection.do?mode=view&articleNo=600745&article.offset=0&articleLimit=10",
-   "title": "학생선발 게시판읽기 ( 2027학년도 학생선발 1차 전형 - 관찰전형 안내 ) | 충남대학교 과학영재교육원"
-  },
-  {
-   "url": "https://gifted.cnu.ac.kr/gifted/program/selection.do?mode=view&articleNo=594580&article.offset=0&articleLimit=10",
-   "title": "학생선발 게시판읽기 ( 충남대학교 과학영재교육원 2027학년도 신입생 선발 공고 ) | 충남대학교 과학영재교육원"
-  }
- ],
- "files": [
-  {
-   "url": "https://gifted.cnu.ac.kr/gifted/program/selection.do?mode=download2&articleNo=602936&attachNo=513625",
-   "name": "2차 전형 안내_2027.pdf",
-   "status": "ok",
-   "type": "pdf",
-   "bytes": 864736,
-   "sha1": "9d30f0dd4b9d"
-  },
-  {
-   "url": "https://gifted.cnu.ac.kr/gifted/program/selection.do?mode=download2&articleNo=600745&attachNo=510883",
-   "name": "1차 전형_관찰전형 홈페이지 공지_2027.pdf",
-   "status": "ok",
-   "type": "pdf",
-   "bytes": 911664,
-   "sha1": "691c71bc4a85"
-  },
-  {
-   "url": "https://gifted.cnu.ac.kr/gifted/program/selection.do?mode=download2&articleNo=594580&attachNo=503137",
-   "name": "(과기부)2027 충남대과학영재교육원 모집요강_심화과정.pdf",
-   "status": "limit"
-  },
-  {
-   "url": "https://gifted.cnu.ac.kr/gifted/program/selection.do?mode=download2&articleNo=594580&attachNo=503138",
-   "name": "(과기부)2027 충남대과학영재교육원 모집요강_사사연구과정.pdf",
-   "status": "limit"
-  },
-  {
-   "url": "https://gifted.cnu.ac.kr/gifted/program/selection.do?mode=download2&articleNo=594580&attachNo=503139",
-   "name": "(대전시교육청)2027 충남대과학영재교육원 모집요강_심화과정.pdf",
-   "status": "limit"
-  }
- ],
- "lines": [
-  {
-   "text": "심화과정 2차 전형 및 사사연구과정 면접전형 안내 | 1. 일 시 : 2026. 11. 14.(토) 09:00 ~ 12:20 [ * 입실시간 포함]",
-   "dates": [
-    "2026-11-14"
-   ],
-   "words": [
-    "전형",
-    "면접"
-   ],
-   "src": "https://gifted.cnu.ac.kr/gifted/program/selection.do?mode=view&articleNo=602936&article.offset=0&articleLimit=10"
-  },
-  {
-   "text": "- 사사연구과정 면접전형 대상자를 제외한 심화과정 2차 전형 대상자는 2차 전형료 납부 기간 내에(11월 6일(금) 18:00 ~ 11월 9일(월) 18:00) 2차 전형료 5만원을 지원자별 가상계좌에 납부(1차 전형료 납부한 가상계좌와 동일)해야 하며, 2차 전형료를 기간 내에 …",
-   "dates": [
-    "2026-11-06",
-    "2026-11-09"
-   ],
-   "words": [
-    "지원",
-    "전형",
-    "면접"
-   ],
-   "src": "https://gifted.cnu.ac.kr/gifted/program/selection.do?mode=view&articleNo=602936&article.offset=0&articleLimit=10"
-  },
-  {
-   "text": "- 합격자 발표 : 2026. 11. 27.(금) 18:00 이후,",
-   "dates": [
-    "2026-11-27"
-   ],
-   "words": [
-    "발표",
-    "합격"
-   ],
-   "src": "https://gifted.cnu.ac.kr/gifted/program/selection.do?mode=view&articleNo=602936&article.offset=0&articleLimit=10"
-  },
-  {
-   "text": "심화과정 2차 전형 및 사사연구과정 면접전형 안내 | 1. 일 시 : 2026. 11. 14.(토) 09:00 ~ 12:20 [ * 입실시간 포함]",
-   "dates": [
-    "2026-11-14"
-   ],
-   "words": [
-    "전형",
-    "면접"
-   ],
-   "src": "https://gifted.cnu.ac.kr/gifted/program/selection.do?mode=download2&articleNo=602936&attachNo=513625"
-  },
-  {
-   "text": "에(11월 6일(금) 18:00 ~ 11월 9일(월) 18:00) 2차 전형료 5만원을 지원자별 가상계좌에 납부(1차",
-   "dates": [
-    "2026-11-06",
-    "2026-11-09"
-   ],
-   "words": [
-    "지원",
-    "전형"
-   ],
-   "src": "https://gifted.cnu.ac.kr/gifted/program/selection.do?mode=download2&articleNo=602936&attachNo=513625"
-  },
-  {
-   "text": "- 합격자 발표 : 2026. 11. 27.(금) 18:00 이후,",
-   "dates": [
-    "2026-11-27"
-   ],
-   "words": [
-    "발표",
-    "합격"
-   ],
-   "src": "https://gifted.cnu.ac.kr/gifted/program/selection.do?mode=download2&articleNo=602936&attachNo=513625"
-  },
-  {
-   "text": "1. 관찰전형 일시 : 2026. 10. 24.(토) 10:30 ~ 12:30 [ * 입·퇴실시간 포함]",
-   "dates": [
-    "2026-10-24"
-   ],
-   "words": [
-    "전형"
-   ],
-   "src": "https://gifted.cnu.ac.kr/gifted/program/selection.do?mode=view&articleNo=600745&article.offset=0&articleLimit=10"
-  },
-  {
-   "text": "- 1차 전형 합격자 발표 : 2026. 11. 6.(금) 18:00 이후,",
-   "dates": [
-    "2026-11-06"
-   ],
-   "words": [
-    "전형",
-    "발표",
-    "합격"
-   ],
-   "src": "https://gifted.cnu.ac.kr/gifted/program/selection.do?mode=view&articleNo=600745&article.offset=0&articleLimit=10"
-  },
-  {
-   "text": "1. 관찰전형 일시 : 2026. 10. 24.(토) 10:30 ~ 12:30 [ * 입·퇴실시간 포함]",
-   "dates": [
-    "2026-10-24"
-   ],
-   "words": [
-    "전형"
-   ],
-   "src": "https://gifted.cnu.ac.kr/gifted/program/selection.do?mode=download2&articleNo=600745&attachNo=510883"
-  },
-  {
-   "text": "- 1차 전형 합격자 발표 : 2026. 11. 6.(금) 18:00 이후,",
-   "dates": [
-    "2026-11-06"
-   ],
-   "words": [
-    "전형",
-    "발표",
-    "합격"
-   ],
-   "src": "https://gifted.cnu.ac.kr/gifted/program/selection.do?mode=download2&articleNo=600745&attachNo=510883"
-  }
- ],
- "status": "dates",
+ "titles": [],
+ "files": [],
+ "lines": [],
+ "status": "blocked-all",
  "route": 2,
  "tried": [
   {
    "rank": 2,
-   "status": "dates"
+   "status": "robots"
+  },
+  {
+   "rank": 1,
+   "status": "robots"
+  },
+  {
+   "rank": 3,
+   "status": "robots"
   }
  ]
 }

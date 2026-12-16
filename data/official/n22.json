@@ -2,7 +2,7 @@
  "id": "n22",
  "org": "외대부고",
  "what": "앞으로 120일 안 일정 4단계",
- "checkedAt": "2026-12-16T11:49:08+09:00",
+ "checkedAt": "2026-12-16T12:24:06+09:00",
  "opened": [
   {
    "url": "https://admission.hafs.hs.kr/?act=board.read&code=1415&num=85&id=85",
@@ -69,12 +69,42 @@
  ],
  "lines": [
   {
+   "text": "2027학년도 인터넷원서접수 및 1,2단계 서류제출 안내 | 2026.11.23",
+   "dates": [
+    "2026-11-23"
+   ],
+   "words": [
+    "제출"
+   ],
+   "src": "https://admission.hafs.hs.kr/?act=board.read&code=1415&num=85&id=85"
+  },
+  {
    "text": "1단계 합격자 발표 | 2026.12.13.(일) 15:00예정 - 본교 홈페이지를 통해 확인함 [ http://hafs.hs.kr ]",
    "dates": [
     "2026-12-13"
    ],
    "words": [
     "발표"
+   ],
+   "src": "https://admission.hafs.hs.kr/?act=file_proxy&path=download/board/13910/1415/85/1/1.+2027%C7%D0%B3%E2%B5%B5+%BD%C5%C0%D4%BB%FD+%C0%D4%C7%D0%C0%FC%C7%FC%BF%E4%C7%D7.pdf"
+  },
+  {
+   "text": "2단계 서류 제출 | 2026.12.15.(화) 9:00",
+   "dates": [
+    "2026-12-15"
+   ],
+   "words": [
+    "제출"
+   ],
+   "src": "https://admission.hafs.hs.kr/?act=file_proxy&path=download/board/13910/1415/85/1/1.+2027%C7%D0%B3%E2%B5%B5+%BD%C5%C0%D4%BB%FD+%C0%D4%C7%D0%C0%FC%C7%FC%BF%E4%C7%D7.pdf"
+  },
+  {
+   "text": "후 제출함. | - 자기소개서 작성 및 결제는 12.15(화) 9시 부터 [ http://www.uwayapply.com ] 가능.",
+   "dates": [
+    "2026-12-15"
+   ],
+   "words": [
+    "제출"
    ],
    "src": "https://admission.hafs.hs.kr/?act=file_proxy&path=download/board/13910/1415/85/1/1.+2027%C7%D0%B3%E2%B5%B5+%BD%C5%C0%D4%BB%FD+%C0%D4%C7%D0%C0%FC%C7%FC%BF%E4%C7%D7.pdf"
   },
@@ -100,12 +130,42 @@
    "src": "https://admission.hafs.hs.kr/?act=file_proxy&path=download/board/13910/1415/85/1/1.+2027%C7%D0%B3%E2%B5%B5+%BD%C5%C0%D4%BB%FD+%C0%D4%C7%D0%C0%FC%C7%FC%BF%E4%C7%D7.pdf"
   },
   {
+   "text": "합격자 소집일 | 2027.01.09.(토) 예정",
+   "dates": [
+    "2027-01-09"
+   ],
+   "words": [
+    "소집"
+   ],
+   "src": "https://admission.hafs.hs.kr/?act=file_proxy&path=download/board/13910/1415/85/1/1.+2027%C7%D0%B3%E2%B5%B5+%BD%C5%C0%D4%BB%FD+%C0%D4%C7%D0%C0%FC%C7%FC%BF%E4%C7%D7.pdf"
+  },
+  {
+   "text": "1단계 서류 제출 | 2027.01.04.(월)",
+   "dates": [
+    "2027-01-04"
+   ],
+   "words": [
+    "제출"
+   ],
+   "src": "https://admission.hafs.hs.kr/?act=file_proxy&path=download/board/13910/1415/85/1/1.+2027%C7%D0%B3%E2%B5%B5+%BD%C5%C0%D4%BB%FD+%C0%D4%C7%D0%C0%FC%C7%FC%BF%E4%C7%D7.pdf"
+  },
+  {
    "text": "1단계 합격자 발표 | 2027.01.05.(화) 10:00예정 - 지원서에 기재한 연락처로 개별 통보함",
    "dates": [
     "2027-01-05"
    ],
    "words": [
     "발표"
+   ],
+   "src": "https://admission.hafs.hs.kr/?act=file_proxy&path=download/board/13910/1415/85/1/1.+2027%C7%D0%B3%E2%B5%B5+%BD%C5%C0%D4%BB%FD+%C0%D4%C7%D0%C0%FC%C7%FC%BF%E4%C7%D7.pdf"
+  },
+  {
+   "text": "2단계 서류 제출 | 2027.01.06.(수)",
+   "dates": [
+    "2027-01-06"
+   ],
+   "words": [
+    "제출"
    ],
    "src": "https://admission.hafs.hs.kr/?act=file_proxy&path=download/board/13910/1415/85/1/1.+2027%C7%D0%B3%E2%B5%B5+%BD%C5%C0%D4%BB%FD+%C0%D4%C7%D0%C0%FC%C7%FC%BF%E4%C7%D7.pdf"
   },
@@ -126,6 +186,46 @@
    ],
    "words": [
     "발표"
+   ],
+   "src": "https://admission.hafs.hs.kr/?act=file_proxy&path=download/board/13910/1415/85/1/1.+2027%C7%D0%B3%E2%B5%B5+%BD%C5%C0%D4%BB%FD+%C0%D4%C7%D0%C0%FC%C7%FC%BF%E4%C7%D7.pdf"
+  },
+  {
+   "text": "합격자 소집일 | 2027.01.14.(목) 예정",
+   "dates": [
+    "2027-01-14"
+   ],
+   "words": [
+    "소집"
+   ],
+   "src": "https://admission.hafs.hs.kr/?act=file_proxy&path=download/board/13910/1415/85/1/1.+2027%C7%D0%B3%E2%B5%B5+%BD%C5%C0%D4%BB%FD+%C0%D4%C7%D0%C0%FC%C7%FC%BF%E4%C7%D7.pdf"
+  },
+  {
+   "text": "② 단면 인쇄하여 소속 중학교장 원본대조필 및 간인을 받은 원본을 1부 제출함 | ③ 학교생활기록부Ⅱ는 작성 기준일(2026년 11월 30일) 이후 발급된 것에 한함",
+   "dates": [
+    "2026-11-30"
+   ],
+   "words": [
+    "제출"
+   ],
+   "src": "https://admission.hafs.hs.kr/?act=file_proxy&path=download/board/13910/1415/85/1/1.+2027%C7%D0%B3%E2%B5%B5+%BD%C5%C0%D4%BB%FD+%C0%D4%C7%D0%C0%FC%C7%FC%BF%E4%C7%D7.pdf"
+  },
+  {
+   "text": "① ~ ④ 항목은 전국단위 사회통합전형 제출 서류와 동일 | ※ 주민등록등본 및 초본은 2026년 3월 3일부터 주소이력을 포함하",
+   "dates": [
+    "2026-03-03"
+   ],
+   "words": [
+    "제출"
+   ],
+   "src": "https://admission.hafs.hs.kr/?act=file_proxy&path=download/board/13910/1415/85/1/1.+2027%C7%D0%B3%E2%B5%B5+%BD%C5%C0%D4%BB%FD+%C0%D4%C7%D0%C0%FC%C7%FC%BF%E4%C7%D7.pdf"
+  },
+  {
+   "text": "받은 원본을 1부 제출함 | ③ 학교생활기록부Ⅱ는 작성 기준일(2026년 11월 30일) 이",
+   "dates": [
+    "2026-11-30"
+   ],
+   "words": [
+    "제출"
    ],
    "src": "https://admission.hafs.hs.kr/?act=file_proxy&path=download/board/13910/1415/85/1/1.+2027%C7%D0%B3%E2%B5%B5+%BD%C5%C0%D4%BB%FD+%C0%D4%C7%D0%C0%FC%C7%FC%BF%E4%C7%D7.pdf"
   }

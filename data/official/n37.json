@@ -1,15 +1,15 @@
 {
  "id": "n37",
  "org": "충북 고입",
- "what": "앞으로 120일 안 일정 4단계",
- "checkedAt": "2026-12-17T02:49:51+09:00",
+ "what": "앞으로 120일 안 일정 3단계",
+ "checkedAt": "2026-12-17T08:12:24+09:00",
  "opened": [
   {
-   "url": "https://school.cbe.go.kr/daeje-m/M01030401/",
+   "url": "https://www.cbe.go.kr/cbe/na/ntt/selectNttInfo.do?mi=11465&bbsId=1779&nttSn=1579190",
    "status": "ok"
   },
   {
-   "url": "https://www.cbe.go.kr/cbe/na/ntt/selectNttInfo.do?mi=11465&bbsId=1779&nttSn=1579190",
+   "url": "https://school.cbe.go.kr/daeje-m/M01030401/",
    "status": "ok"
   },
   {
@@ -46,12 +46,12 @@
  "ged": [],
  "titles": [
   {
-   "url": "https://school.cbe.go.kr/daeje-m/M01030401/",
-   "title": "2027학년도 고입전형<진학안내<알림마당<대제중학교"
-  },
-  {
    "url": "https://www.cbe.go.kr/cbe/na/ntt/selectNttInfo.do?mi=11465&bbsId=1779&nttSn=1579190",
    "title": "고입시"
+  },
+  {
+   "url": "https://school.cbe.go.kr/daeje-m/M01030401/",
+   "title": "2027학년도 고입전형<진학안내<알림마당<대제중학교"
   },
   {
    "url": "https://www.cbe.go.kr/cbe/na/ntt/selectNttInfo.do?mi=11465&bbsId=1779&nttSn=1583041",

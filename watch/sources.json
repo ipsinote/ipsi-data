@@ -1,7 +1,7 @@
 {
-"note": "페이지(공개판 v28.396)가 근거로 쓰는 주소 목록. ipsi-site tools/build_sources.py가 만든다. 주소·이름만 있고 원문 내용은 없다.",
-"generated": "2026-12-17",
-"ver": "v28.396",
+"note": "페이지(공개판 v28.399)가 근거로 쓰는 주소 목록. ipsi-site tools/build_sources.py가 만든다. 주소·이름만 있고 원문 내용은 없다.",
+"generated": "2026-12-19",
+"ver": "v28.399",
 "count": 359,
 "sources": [
 {
@@ -68,6 +68,7 @@
 "q-hs-alimi",
 "q-hs-choose",
 "q-hs-easy-naesin",
+"q-hs-gifted-vs-sci",
 "q-hs-intl-vs-fl",
 "q-univ-hs-type-diff"
 ],
@@ -301,6 +302,7 @@
 "n22",
 "q-hs-assign",
 "q-hs-fl-other-region",
+"q-hs-gifted-vs-sci",
 "q-hs-local-list",
 "q-hs-national-jasa",
 "q-hs-vocational-apply"
@@ -354,6 +356,7 @@
 "kind": "공식",
 "cat": "교육청",
 "used": [
+"q-hs-gifted-vs-sci",
 "q-hs-intl-vs-fl"
 ],
 "dated": "",
@@ -448,6 +451,7 @@
 "cat": "교육청",
 "used": [
 "q-contest",
+"q-hs-gifted-vs-sci",
 "q-hs-types",
 "q-med",
 "q-med-gifted",
@@ -691,7 +695,7 @@
 "id": "997cb8ad04",
 "url": "https://home.pen.go.kr/hischool/cm/cntnts/cntntsView.do?mi=12734&cntntsId=1847",
 "host": "home.pen.go.kr",
-"name": "부산광역시교육청 고입포털 후기고(특목고·자사고·학교장전형고) 안내",
+"name": "후기고(특목고, 자사고, 학교장전형고), 부산광역시교육청 고입포털",
 "kind": "공식",
 "cat": "교육청",
 "used": [
@@ -2730,7 +2734,7 @@
 "id": "125121e6e5",
 "url": "https://oku.korea.ac.kr/oku/cms/FR_BBS_CON/BoardView.do?MENU_ID=750&CONTENTS_NO=2&SITE_NO=2&BOARD_SEQ=5&BBS_SEQ=1791",
 "host": "oku.korea.ac.kr",
-"name": "고려대 2028학년도 입학전형 시행계획(입학처 통합 공지, 첨부 PDF 10·11·14·23·25쪽)",
+"name": "고려대학교 2028학년도 입학전형시행계획(2026.04.30.) (대표가 받은 파일로 대조 · 드라이브 서울_고려대_2028_계획.pdf)",
 "kind": "공식",
 "cat": "대학 입학처",
 "used": [
@@ -2739,6 +2743,7 @@
 "q-susi",
 "q-univ-ged-susi",
 "q-univ-hs-type-diff",
+"q-univ-korea-jong-2028",
 "q-univ-nsu",
 "q-univ-susi-type-choose",
 "q-yk",
@@ -2891,6 +2896,7 @@
 "q-hs-alimi",
 "q-hs-easy-naesin",
 "q-hs-elective-grade-achieve",
+"q-hs-gifted-vs-sci",
 "q-naesin-grade-vs-achieve",
 "q-susi",
 "q-univ-attend",
@@ -3778,6 +3784,7 @@
 "kind": "공식",
 "cat": "법령·판례",
 "used": [
+"q-med",
 "q-med-local-move"
 ],
 "dated": "2026-09-04",
@@ -4203,6 +4210,7 @@
 "kind": "공식",
 "cat": "입시 공식 기관",
 "used": [
+"q-hs-gifted-vs-sci",
 "q-hs-intl-vs-fl"
 ],
 "dated": "2025-08-28",
@@ -4594,13 +4602,14 @@
 "id": "cc7e507361",
 "url": "https://admission.ksa.hs.kr",
 "host": "admission.ksa.hs.kr",
-"name": "한국과학영재학교 입학 누리집",
+"name": "한국과학영재학교 입학 누리집 첫 화면 — 2027학년도 신입생 입학 전형 모집 요강(공식 파일로 대조)",
 "kind": "공식",
 "cat": "학교",
 "used": [
 "OFFICIAL_LINKS",
 "ksa",
 "ksaSite",
+"q-hs-ksa-jangyeongsil",
 "q-hs-prep"
 ],
 "dated": "2026-10-18",

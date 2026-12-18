@@ -1,14 +1,9 @@
 {
  "id": "n56",
  "org": "전북 고입",
- "what": "앞으로 120일 안 일정 6단계",
- "checkedAt": "2026-12-18T22:42:48+09:00",
+ "what": "앞으로 120일 안 일정 5단계",
+ "checkedAt": "2026-12-19T00:49:30+09:00",
  "opened": [
-  {
-   "url": "https://www.jbe.go.kr/jinro/index.jbe?menuCd=DOM_000001104000000000",
-   "status": "robots",
-   "why": "unreachable"
-  },
   {
    "url": "https://www.jbe.go.kr/board/view.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1186835",
    "status": "robots",
@@ -21,6 +16,11 @@
   },
   {
    "url": "https://www.jbe.go.kr/board/view.jbe?boardId=BBS_0000004&menuCd=DOM_000000103002000000&searchOperation=AND&dataSid=1026755",
+   "status": "robots",
+   "why": "unreachable"
+  },
+  {
+   "url": "https://www.jbe.go.kr/jinro/board/list.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&contentsSid=946&cpath=%2Fjinro",
    "status": "robots",
    "why": "unreachable"
   }

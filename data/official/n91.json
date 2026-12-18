@@ -1,18 +1,18 @@
 {
  "id": "n91",
  "org": "김천고",
- "what": "앞으로 120일 안 일정 3단계",
- "checkedAt": "2026-12-19T00:51:55+09:00",
+ "what": "앞으로 120일 안 일정 2단계",
+ "checkedAt": "2026-12-19T08:12:58+09:00",
  "opened": [
   {
    "url": "https://school.gyo6.net/gimcheon/na/ntt/selectNttInfo.do?mi=125884&bbsId=33427&nttSn=16946574",
    "status": "robots",
-   "why": "unreachable"
+   "why": "rules"
   },
   {
    "url": "https://school.gyo6.net/gimcheon/main.do",
    "status": "robots",
-   "why": "unreachable"
+   "why": "rules"
   }
  ],
  "notices": [],

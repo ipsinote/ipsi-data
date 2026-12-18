@@ -2,34 +2,89 @@
  "id": "n56",
  "org": "전북 고입",
  "what": "앞으로 120일 안 일정 5단계",
- "checkedAt": "2026-12-19T00:49:30+09:00",
+ "checkedAt": "2026-12-19T08:10:42+09:00",
  "opened": [
   {
-   "url": "https://www.jbe.go.kr/board/view.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1186835",
-   "status": "robots",
-   "why": "unreachable"
-  },
-  {
-   "url": "https://www.jbe.go.kr/board/view.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1172773",
-   "status": "robots",
-   "why": "unreachable"
-  },
-  {
-   "url": "https://www.jbe.go.kr/board/view.jbe?boardId=BBS_0000004&menuCd=DOM_000000103002000000&searchOperation=AND&dataSid=1026755",
-   "status": "robots",
-   "why": "unreachable"
-  },
-  {
-   "url": "https://www.jbe.go.kr/jinro/board/list.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&contentsSid=946&cpath=%2Fjinro",
-   "status": "robots",
-   "why": "unreachable"
+   "url": "https://school.jbedu.kr/jeonbuk-fl/M010802/view/6875179.do",
+   "status": "ok"
   }
  ],
  "notices": [],
  "ged": [],
- "titles": [],
- "files": [],
- "lines": [],
- "status": "robots",
- "route": 1
+ "titles": [
+  {
+   "url": "https://school.jbedu.kr/jeonbuk-fl/M010802/view/6875179.do",
+   "title": "신입학전형요강<입학안내<전북외국어고등학교"
+  }
+ ],
+ "files": [
+  {
+   "url": "https://school.jbedu.kr/_cmm/fileDownload/jeonbuk-fl/M010802/b963d6801242a2799777feb333662f2a.do",
+   "name": "2027학년도 전북외국어고 신입생 입학전형 요강.hwpx",
+   "status": "robots",
+   "why": "rules"
+  },
+  {
+   "url": "https://school.jbedu.kr/_cmm/fileDownload/jeonbuk-fl/M010802/0faf5d899eca5f874b0294a7a11c5045.do",
+   "name": "2027학년도 전북외국어고 신입생 입학전형 요강.pdf",
+   "status": "robots",
+   "why": "rules"
+  }
+ ],
+ "lines": [
+  {
+   "text": "1. 원서작성 및 접수 | - 2026.12.15.(화) 09:00~12.17.(목) 17:00",
+   "dates": [
+    "2026-12-15",
+    "2026-12-17"
+   ],
+   "words": [
+    "원서",
+    "접수"
+   ],
+   "src": "https://school.jbedu.kr/jeonbuk-fl/M010802/view/6875179.do"
+  },
+  {
+   "text": "3. 1단계 전형 합격자 발표 | - 2026.12.23.(수) 16:00 본교 홈페이지",
+   "dates": [
+    "2026-12-23"
+   ],
+   "words": [
+    "발표"
+   ],
+   "src": "https://school.jbedu.kr/jeonbuk-fl/M010802/view/6875179.do"
+  },
+  {
+   "text": "4. 2단계 전형(면접) 전형일 | - 2026.12.28.(월) 09:00~ / 13:00",
+   "dates": [
+    "2026-12-28"
+   ],
+   "words": [
+    "면접"
+   ],
+   "src": "https://school.jbedu.kr/jeonbuk-fl/M010802/view/6875179.do"
+  },
+  {
+   "text": "5. 최종합격자 발표 | - 2026.12.30.(수) 16:00 본교 홈페이지 및 전북고입전형포털시스템",
+   "dates": [
+    "2026-12-30"
+   ],
+   "words": [
+    "발표"
+   ],
+   "src": "https://school.jbedu.kr/jeonbuk-fl/M010802/view/6875179.do"
+  }
+ ],
+ "status": "dates",
+ "route": 2,
+ "tried": [
+  {
+   "rank": 1,
+   "status": "robots"
+  },
+  {
+   "rank": 2,
+   "status": "dates"
+  }
+ ]
 }

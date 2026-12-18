@@ -1,7 +1,7 @@
 {
- "at": "2026-12-19T00:53:56+09:00",
+ "at": "2026-12-19T08:14:55+09:00",
  "targets": 68,
- "withDates": 31,
+ "withDates": 33,
  "blockedAll": [
   "n48",
   "n80",
@@ -238,15 +238,12 @@
   {
    "id": "n86",
    "org": "경북 교육지원청 영재원",
-   "status": "robots",
-   "lines": 0,
+   "status": "dates",
+   "lines": 1,
    "files": 0,
-   "opened": 3,
+   "opened": 5,
    "route": 1,
-   "tried": null,
-   "robotsWhy": [
-    "unreachable"
-   ]
+   "tried": null
   },
   {
    "id": "n10",
@@ -446,11 +443,14 @@
    "id": "n99",
    "org": "영훈국제중",
    "status": "dates",
-   "lines": 32,
-   "files": 3,
-   "opened": 5,
+   "lines": 9,
+   "files": 1,
+   "opened": 2,
    "route": 1,
-   "tried": null
+   "tried": null,
+   "robotsWhy": [
+    "unreachable"
+   ]
   },
   {
    "id": "n30",
@@ -535,7 +535,7 @@
    "route": 1,
    "tried": null,
    "robotsWhy": [
-    "unreachable"
+    "rules"
    ]
   },
   {
@@ -651,14 +651,20 @@
   {
    "id": "n56",
    "org": "전북 고입",
-   "status": "robots",
-   "lines": 0,
-   "files": 0,
-   "opened": 4,
-   "route": 1,
-   "tried": null,
-   "robotsWhy": [
-    "unreachable"
+   "status": "dates",
+   "lines": 4,
+   "files": 2,
+   "opened": 1,
+   "route": 2,
+   "tried": [
+    {
+     "rank": 1,
+     "status": "robots"
+    },
+    {
+     "rank": 2,
+     "status": "dates"
+    }
    ]
   },
   {
@@ -782,7 +788,7 @@
    "route": 1,
    "tried": null,
    "robotsWhy": [
-    "unreachable"
+    "rules"
    ]
   },
   {
@@ -795,7 +801,7 @@
    "route": 1,
    "tried": null,
    "robotsWhy": [
-    "unreachable"
+    "rules"
    ]
   },
   {
@@ -1019,7 +1025,7 @@
   },
   "http://www.dge.go.kr": {
    "http": "error",
-   "error": "HTTPConnectionPool(host='www.dge.go.kr', port=80): Read timed out. (read timeout=30)",
+   "error": "HTTPConnectionPool(host='www.dge.go.kr', port=80): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutE",
    "kind": "unreachable",
    "blockAt": "2026-11-23"
   },
@@ -1417,14 +1423,22 @@
    "blockAt": "2026-12-19"
   },
   "https://school.gyo6.net": {
-   "http": "error",
-   "error": "HTTPSConnectionPool(host='school.gyo6.net', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolut",
-   "kind": "unreachable",
-   "blockAt": "2026-12-17"
+   "http": 200,
+   "bytes": 282,
+   "sha": "6e8a5ae2",
+   "rules": 1,
+   "disallow": 1,
+   "kind": "rules",
+   "blockAt": "2026-12-19"
   },
   "https://school.jbedu.kr": {
-   "blockAt": "2026-12-09",
-   "kept": true
+   "http": 200,
+   "bytes": 108,
+   "sha": "ea0ea286",
+   "rules": 2,
+   "disallow": 2,
+   "kind": "rules",
+   "blockAt": "2026-12-19"
   },
   "https://school.jje.go.kr": {
    "http": 200,
@@ -1490,10 +1504,13 @@
    "blockAt": "2026-12-19"
   },
   "https://www.cncae.go.kr": {
-   "http": "error",
-   "error": "HTTPSConnectionPool(host='www.cncae.go.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTime",
-   "kind": "unreachable",
-   "blockAt": "2026-12-15"
+   "http": 200,
+   "bytes": 90,
+   "sha": "5e0c155e",
+   "rules": 1,
+   "disallow": 1,
+   "kind": "rules",
+   "blockAt": "2026-12-19"
   },
   "https://www.cne.go.kr": {
    "http": 200,
@@ -1541,9 +1558,12 @@
    "blockAt": "2026-12-19"
   },
   "https://www.gbe.kr": {
-   "http": "error",
-   "error": "HTTPSConnectionPool(host='www.gbe.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutionEr",
-   "kind": "unreachable"
+   "http": 200,
+   "bytes": 947,
+   "sha": "a75c7baa",
+   "rules": 0,
+   "disallow": 0,
+   "kind": "rules"
   },
   "https://www.geig.ac.kr": {
    "blockAt": "2026-12-09",
@@ -1668,12 +1688,9 @@
    "kind": "unreachable"
   },
   "https://www.younghoon.ms.kr": {
-   "http": 200,
-   "bytes": 96,
-   "sha": "c357a630",
-   "rules": 3,
-   "disallow": 3,
-   "kind": "rules",
+   "http": "error",
+   "error": "HTTPSConnectionPool(host='www.younghoon.ms.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by NameRes",
+   "kind": "unreachable",
    "blockAt": "2026-12-19"
   },
   "https://younghoon.ms.kr": {

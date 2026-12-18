@@ -2,7 +2,7 @@
  "id": "n96",
  "org": "창원과학고",
  "what": "앞으로 120일 안 일정 1단계",
- "checkedAt": "2026-12-19T00:52:22+09:00",
+ "checkedAt": "2026-12-19T08:13:21+09:00",
  "opened": [
   {
    "url": "https://csh-h.gne.go.kr/csh-h/na/ntt/selectNttInfo.do?nttSn=100271844&mi=503446",
@@ -73,13 +73,13 @@
  "files": [
   {
    "url": "https://csh-h.gne.go.kr/common/nttFileDownload.do?fileKey=6c43ee7cecbe99fb78266deb1ad18f80",
-   "name": "2026학년도 창원과학고 신입생 선발 면접 문항(과학중심융합).pdf (다운로드 : 2868회)",
+   "name": "2026학년도 창원과학고 신입생 선발 면접 문항(과학중심융합).pdf (다운로드 : 2871회)",
    "status": "robots",
    "why": "rules"
   },
   {
    "url": "https://csh-h.gne.go.kr/common/nttFileDownload.do?fileKey=d96d10a260af07b17275c42d3d94167a",
-   "name": "2026학년도 창원과학고 신입생 선발 면접 문항(수학중심융합).pdf (다운로드 : 3025회)",
+   "name": "2026학년도 창원과학고 신입생 선발 면접 문항(수학중심융합).pdf (다운로드 : 3028회)",
    "status": "robots",
    "why": "rules"
   },

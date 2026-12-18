@@ -1,13 +1,13 @@
 {
  "id": "n90",
  "org": "포항제철고",
- "what": "앞으로 120일 안 일정 9단계",
- "checkedAt": "2026-12-19T00:51:45+09:00",
+ "what": "앞으로 120일 안 일정 8단계",
+ "checkedAt": "2026-12-19T08:12:57+09:00",
  "opened": [
   {
    "url": "https://school.gyo6.net/pocheolhs/na/ntt/selectNttList.do?mi=10205955&bbsId=20000337",
    "status": "robots",
-   "why": "unreachable"
+   "why": "rules"
   }
  ],
  "notices": [],

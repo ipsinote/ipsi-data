@@ -1,5 +1,5 @@
 {
-"checkedAt": "2026-12-13T17:35+09:00",
+"checkedAt": "2026-12-20T08:02+09:00",
 "registry": {
 "updated": "2026-11-25",
 "rules": 60,
@@ -7,19 +7,36 @@
 },
 "run": {
 "auto": 59,
-"opened": 30,
-"ok": 29,
+"opened": 52,
+"ok": 50,
 "robots": 0,
 "failed": 0,
-"thin": 1,
-"notDue": 29
+"thin": 2,
+"notDue": 7
 },
 "summary": {
-"high": 0,
-"mid": 5,
+"high": 2,
+"mid": 12,
 "low": 0
 },
 "events": [
+{
+"source": "tool-cf",
+"rules": [
+"R-T3"
+],
+"level": "high",
+"what": "수정일 Last updated Nov 19, 2026 → Last updated Nov 28, 2026 · 바뀐 부분: (첫 부분) / Builds / Functions / Headers / Redirects / Users"
+},
+{
+"source": "yt-api-rev",
+"rules": [
+"R-YT5",
+"R-YT19"
+],
+"level": "high",
+"what": "수정일 Last updated 2026-12-04 → Last updated 2026-12-15 · 새 부분: December 15, 2026 · 없어진 부분: April 20, 2016"
+},
 {
 "source": "ai-code-changelog",
 "rules": [],
@@ -27,16 +44,28 @@
 "what": "바뀐 부분: (첫 부분)"
 },
 {
+"source": "ai-deprecations",
+"rules": [],
+"level": "mid",
+"what": "바뀐 부분: 2026-11-23: Claude Opus 4.5 model / 2026-09-30: Claude Sonnet 4.5 model / API parameter deprecations"
+},
+{
+"source": "ai-migration",
+"rules": [],
+"level": "mid",
+"what": "바뀐 부분: Get help"
+},
+{
 "source": "ai-models",
 "rules": [],
 "level": "mid",
-"what": "바뀐 부분: Using the Models API"
+"what": "바뀐 부분: Latest models / Prompt and output performance / Get started with Claude · 없어진 부분: (첫 부분)"
 },
 {
 "source": "ai-relnotes-platform",
 "rules": [],
 "level": "mid",
-"what": "바뀐 부분: December 3, 2026 / September 28, 2026 · 새 부분: December 11, 2026 / December 10, 2026 / December 9, 2026 / December 8, 2026 · 없어진 부분: May 27, 2026 / May 19, 2026 / May 18, 2026 / May 13, 2026"
+"what": "바뀐 부분: (첫 부분) / December 10, 2026 / December 3, 2026 · 새 부분: December 18, 2026 / December 17, 2026 / December 16, 2026 / December 15, 2026 / December 14, 2026 / November 24, 2026 · 없어진 부분: June 10, 2026 / June 9, 2026 / June 5, 2026 / June 2, 2026 / May 29, 2026 / May 28, 2026"
 },
 {
 "source": "g-status",
@@ -47,12 +76,52 @@
 "what": "바뀐 부분: 2026"
 },
 {
+"source": "meta-ai-label",
+"rules": [
+"R-META1"
+],
+"level": "mid",
+"what": "바뀐 부분: (첫 부분)"
+},
+{
 "source": "th-api",
 "rules": [
 "R-TH1"
 ],
 "level": "mid",
 "what": "바뀐 부분: (첫 부분)"
+},
+{
+"source": "tool-gh-actions",
+"rules": [
+"R-T5"
+],
+"level": "mid",
+"what": "바뀐 부분: GitHub Actions billing"
+},
+{
+"source": "tool-ghpages",
+"rules": [
+"R-T2"
+],
+"level": "mid",
+"what": "바뀐 부분: GitHub Pages limits"
+},
+{
+"source": "tool-vercel",
+"rules": [
+"R-T1"
+],
+"level": "mid",
+"what": "바뀐 부분: (첫 부분)"
+},
+{
+"source": "x-pricing",
+"rules": [
+"R-X1"
+],
+"level": "mid",
+"what": "바뀐 부분: Webhook events"
 }
 ],
 "sources": {
@@ -65,7 +134,7 @@
 "rules": [
 "R-YT1"
 ],
-"checkedAt": "2026-12-13T17:35+09:00",
+"checkedAt": "2026-12-20T08:02+09:00",
 "status": "ok",
 "final": "",
 "title": "YouTube channel monetization policies - YouTube Help",
@@ -167,7 +236,7 @@
 "slideshow": 1,
 "reused content": 11
 },
-"lastOk": "2026-12-13T17:35+09:00",
+"lastOk": "2026-12-20T08:02+09:00",
 "failStreak": 0,
 "watchMissing": []
 },
@@ -180,7 +249,7 @@
 "rules": [
 "R-YT2"
 ],
-"checkedAt": "2026-12-13T17:35+09:00",
+"checkedAt": "2026-12-20T08:02+09:00",
 "status": "ok",
 "final": "",
 "title": "Spam Policy - YouTube Help",
@@ -212,7 +281,7 @@
 "automat": 2,
 "strike": 4
 },
-"lastOk": "2026-12-13T17:35+09:00",
+"lastOk": "2026-12-20T08:02+09:00",
 "failStreak": 0,
 "watchMissing": [],
 "changedAt": "2026-10-24T06:19+09:00",
@@ -231,7 +300,7 @@
 "rules": [
 "R-YT3"
 ],
-"checkedAt": "2026-12-13T17:35+09:00",
+"checkedAt": "2026-12-20T08:02+09:00",
 "status": "ok",
 "final": "",
 "title": "Disclosing use of GenAI content - Android phone & tablet - YouTube Help",
@@ -296,7 +365,7 @@
 "realistic": 14,
 "voice": 3
 },
-"lastOk": "2026-12-13T17:35+09:00",
+"lastOk": "2026-12-20T08:02+09:00",
 "failStreak": 0,
 "watchMissing": [
 "altered or synthetic"
@@ -311,7 +380,7 @@
 "rules": [
 "R-YT4"
 ],
-"checkedAt": "2026-12-13T17:35+09:00",
+"checkedAt": "2026-12-20T08:02+09:00",
 "status": "ok",
 "final": "",
 "title": "YouTube Partner Program overview & eligibility - Computer - YouTube Help",
@@ -383,7 +452,7 @@
 "8,000": 0,
 "20 million": 0
 },
-"lastOk": "2026-12-13T17:35+09:00",
+"lastOk": "2026-12-20T08:02+09:00",
 "failStreak": 0,
 "watchMissing": [
 "8,000",
@@ -399,7 +468,7 @@
 "rules": [
 "R-YT6"
 ],
-"checkedAt": "2026-11-22T09:21+09:00",
+"checkedAt": "2026-12-20T08:02+09:00",
 "status": "ok",
 "final": "",
 "title": "Determining if your content is \"made for kids\" - YouTube Help",
@@ -432,7 +501,7 @@
 "made for kids": 21,
 "primary audience": 5
 },
-"lastOk": "2026-11-22T09:21+09:00",
+"lastOk": "2026-12-20T08:02+09:00",
 "failStreak": 0,
 "watchMissing": []
 },
@@ -445,7 +514,7 @@
 "rules": [
 "R-YT7"
 ],
-"checkedAt": "2026-11-22T09:21+09:00",
+"checkedAt": "2026-12-20T08:02+09:00",
 "status": "ok",
 "final": "",
 "title": "Sharing links with your audiences - YouTube Help",
@@ -478,7 +547,7 @@
 "clickable": 6,
 "link": 16
 },
-"lastOk": "2026-11-22T09:21+09:00",
+"lastOk": "2026-12-20T08:02+09:00",
 "failStreak": 0,
 "watchMissing": []
 },
@@ -492,7 +561,7 @@
 "R-YT5",
 "R-YT19"
 ],
-"checkedAt": "2026-12-13T17:35+09:00",
+"checkedAt": "2026-12-20T08:02+09:00",
 "status": "ok",
 "final": "https://developers.google.com/youtube/data/reference/rest/v3/videos/insert?hl=en",
 "title": "Method: videos.insert  |  YouTube Data API  |  Google for Developers",
@@ -538,7 +607,7 @@
 "quota": 2,
 "paidProductPlacementDetails": 2
 },
-"lastOk": "2026-12-13T17:35+09:00",
+"lastOk": "2026-12-20T08:02+09:00",
 "failStreak": 0,
 "watchMissing": [
 "not restricted to private viewing mode",
@@ -593,13 +662,13 @@
 "R-YT5",
 "R-YT19"
 ],
-"checkedAt": "2026-12-13T17:35+09:00",
+"checkedAt": "2026-12-20T08:02+09:00",
 "status": "ok",
 "final": "https://developers.google.com/youtube/data/revision_history?hl=en",
 "title": "Revision History  |  YouTube Data API  |  Google for Developers",
-"updated": "Last updated 2026-12-04",
-"chars": 164604,
-"hash": "e9db8003e04d",
+"updated": "Last updated 2026-12-15",
+"chars": 164792,
+"hash": "d988528aa4f0",
 "sections": [
 [
 "(첫 부분)",
@@ -608,6 +677,10 @@
 [
 "Revision History Stay organized with collections Save and categorize content bas",
 "121df49ab15e"
+],
+[
+"December 15, 2026",
+"ba042bafb0f5"
 ],
 [
 "November 16, 2026",
@@ -916,10 +989,6 @@
 [
 "April 28, 2016",
 "13d8e4535c21"
-],
-[
-"April 20, 2016",
-"f0e38f396711"
 ]
 ],
 "watch": {
@@ -927,17 +996,20 @@
 "private": 19,
 "hasPaidProductPlacement": 2
 },
-"lastOk": "2026-12-13T17:35+09:00",
+"lastOk": "2026-12-20T08:02+09:00",
 "failStreak": 0,
 "watchMissing": [],
-"changedAt": "2026-12-06T10:41+09:00",
+"changedAt": "2026-12-20T08:02+09:00",
 "changes": {
-"changed": [
-"Revision History Stay organized with collections Save and categorize content bas"
+"added": [
+"December 15, 2026"
+],
+"removed": [
+"April 20, 2016"
 ],
 "updated": [
-"Last updated 2026-11-24",
-"Last updated 2026-12-04"
+"Last updated 2026-12-04",
+"Last updated 2026-12-15"
 ]
 }
 },
@@ -950,7 +1022,7 @@
 "rules": [
 "R-IG1"
 ],
-"checkedAt": "2026-12-13T17:35+09:00",
+"checkedAt": "2026-12-20T08:02+09:00",
 "status": "ok",
 "final": "",
 "title": "Helping Creators Find New Audiences | Instagram for Creators | Instagram for Creators",
@@ -996,7 +1068,7 @@
 "aggregator": 5,
 "watermark": 1
 },
-"lastOk": "2026-12-13T17:35+09:00",
+"lastOk": "2026-12-20T08:02+09:00",
 "failStreak": 0,
 "watchMissing": [],
 "changedAt": "2026-11-15T08:55+09:00",
@@ -1019,7 +1091,7 @@
 "rules": [
 "R-IG2"
 ],
-"checkedAt": "2026-12-13T17:35+09:00",
+"checkedAt": "2026-12-20T08:02+09:00",
 "status": "ok",
 "final": "https://developers.facebook.com/documentation/instagram-platform/content-publishing",
 "title": "",
@@ -1037,7 +1109,7 @@
 "24 hour": 1,
 "is_ai_generated": 3
 },
-"lastOk": "2026-12-13T17:35+09:00",
+"lastOk": "2026-12-20T08:02+09:00",
 "failStreak": 0,
 "watchMissing": [],
 "changedAt": "2026-11-06T22:06+09:00",
@@ -1056,27 +1128,27 @@
 "rules": [
 "R-TH1"
 ],
-"checkedAt": "2026-12-13T17:35+09:00",
+"checkedAt": "2026-12-20T08:02+09:00",
 "status": "ok",
 "final": "https://developers.facebook.com/documentation/threads/posts",
 "title": "",
 "updated": "",
-"chars": 19807,
-"hash": "2b98c4ad8a20",
+"chars": 19442,
+"hash": "eede7bc0d3d0",
 "sections": [
 [
 "(첫 부분)",
-"2b98c4ad8a20"
+"eede7bc0d3d0"
 ]
 ],
 "watch": {
 "250": 1,
 "tester": 2
 },
-"lastOk": "2026-12-13T17:35+09:00",
+"lastOk": "2026-12-20T08:02+09:00",
 "failStreak": 0,
 "watchMissing": [],
-"changedAt": "2026-12-13T17:35+09:00",
+"changedAt": "2026-12-20T08:02+09:00",
 "changes": {
 "changed": [
 "(첫 부분)"
@@ -1092,17 +1164,17 @@
 "rules": [
 "R-META1"
 ],
-"checkedAt": "2026-11-22T09:21+09:00",
+"checkedAt": "2026-12-20T08:02+09:00",
 "status": "ok",
 "final": "",
 "title": "Our Approach to Labeling AI-Generated Content and Manipulated Media",
 "updated": "Updated on July 1, 2024",
-"chars": 7520,
-"hash": "1b830224228a",
+"chars": 8682,
+"hash": "68d7379df307",
 "sections": [
 [
 "(첫 부분)",
-"20684eca39b0"
+"9adb9b721923"
 ],
 [
 "Policy Process Informed By Global Experts and Public Surveys",
@@ -1111,12 +1183,18 @@
 ],
 "watch": {
 "AI info": 4,
-"audio": 4,
-"Update": 4
+"audio": 6,
+"Update": 5
 },
-"lastOk": "2026-11-22T09:21+09:00",
+"lastOk": "2026-12-20T08:02+09:00",
 "failStreak": 0,
-"watchMissing": []
+"watchMissing": [],
+"changedAt": "2026-12-20T08:02+09:00",
+"changes": {
+"changed": [
+"(첫 부분)"
+]
+}
 },
 "tt-share": {
 "name": "Content Sharing Guidelines(감사·나만 보기)",
@@ -1127,9 +1205,9 @@
 "rules": [
 "R-TT1"
 ],
-"checkedAt": "2026-12-13T17:35+09:00",
+"checkedAt": "2026-12-20T08:02+09:00",
 "status": "ok",
-"final": "https://developers.tiktok.com/docs/en/content-sharing-guidelines?enter_method=left_navigation",
+"final": "https://developers.tiktok.com/docs/en/content-sharing-guidelines",
 "title": "Content Sharing Guidelines | TikTok for Developers",
 "updated": "Last updated November 30, 2026",
 "chars": 8713,
@@ -1170,7 +1248,7 @@
 "internal": 1,
 "5 users": 1
 },
-"lastOk": "2026-12-13T17:35+09:00",
+"lastOk": "2026-12-20T08:02+09:00",
 "failStreak": 0,
 "watchMissing": [],
 "changedAt": "2026-12-06T10:41+09:00",
@@ -1193,7 +1271,7 @@
 "rules": [
 "R-TT2"
 ],
-"checkedAt": "2026-12-13T17:35+09:00",
+"checkedAt": "2026-12-20T08:02+09:00",
 "status": "ok",
 "final": "https://www.tiktok.com/safety/en/policies-and-engagement/integrity-authenticity",
 "title": "Policies & engagement | TikTok",
@@ -1231,7 +1309,7 @@
 "label": 6,
 "unoriginal": 1
 },
-"lastOk": "2026-12-13T17:35+09:00",
+"lastOk": "2026-12-20T08:02+09:00",
 "failStreak": 0,
 "watchMissing": []
 },
@@ -1244,13 +1322,13 @@
 "rules": [
 "R-X1"
 ],
-"checkedAt": "2026-11-22T09:21+09:00",
+"checkedAt": "2026-12-20T08:02+09:00",
 "status": "ok",
 "final": "",
 "title": "X API pay-per-usage pricing and credits - X",
 "updated": "",
-"chars": 8573,
-"hash": "6f8a6b523a8e",
+"chars": 8831,
+"hash": "3d095b81fbed",
 "sections": [
 [
 "(첫 부분)",
@@ -1286,7 +1364,7 @@
 ],
 [
 "Webhook events",
-"bd81f6dc0a0b"
+"ec294801b75f"
 ],
 [
 "Owned Reads",
@@ -1345,44 +1423,13 @@
 "Free": 7,
 "credits": 17
 },
-"lastOk": "2026-11-22T09:21+09:00",
+"lastOk": "2026-12-20T08:02+09:00",
 "failStreak": 0,
 "watchMissing": [],
-"changedAt": "2026-11-22T09:21+09:00",
+"changedAt": "2026-12-20T08:02+09:00",
 "changes": {
-"added": [
-"Credit consumption details",
-"Read operations",
-"Write operations",
-"Webhook events",
-"Owned Reads",
-"Deduplication",
-"Credit balance",
-"Auto-recharge",
-"When the trigger fires",
-"Auto-recharge safeguards",
-"Spending limits",
-"Free xAI API credits",
-"How it works",
-"Example",
-"Monitoring usage"
-],
-"removed": [
-"​ Credit consumption details",
-"​ Read operations",
-"​ Write operations",
-"​ Webhook events",
-"​ Owned Reads",
-"​ Deduplication",
-"​ Credit balance",
-"​ Auto-recharge",
-"​ When the trigger fires",
-"​ Auto-recharge safeguards",
-"​ Spending limits",
-"​ Free xAI API credits",
-"​ How it works",
-"​ Example",
-"​ Monitoring usage"
+"changed": [
+"Webhook events"
 ]
 }
 },
@@ -1395,7 +1442,7 @@
 "rules": [
 "R-G1"
 ],
-"checkedAt": "2026-12-13T17:35+09:00",
+"checkedAt": "2026-12-20T08:02+09:00",
 "status": "ok",
 "final": "",
 "title": "Spam Policies for Google Web Search | Google Search Central  |  Documentation  |  Google for Developers",
@@ -1537,7 +1584,7 @@
 "doorway": 2,
 "site reputation abuse": 0
 },
-"lastOk": "2026-12-13T17:35+09:00",
+"lastOk": "2026-12-20T08:02+09:00",
 "failStreak": 0,
 "watchMissing": [
 "site reputation abuse"
@@ -1566,7 +1613,7 @@
 "rules": [
 "R-G2"
 ],
-"checkedAt": "2026-12-13T17:35+09:00",
+"checkedAt": "2026-12-20T08:02+09:00",
 "status": "ok",
 "final": "",
 "title": "Google Search's Guidance on Generative AI Content on Your Website | Google Search Central  |  Documentation  |  Google f",
@@ -1596,7 +1643,7 @@
 "scaled content abuse": 2,
 "metadata": 4
 },
-"lastOk": "2026-12-13T17:35+09:00",
+"lastOk": "2026-12-20T08:02+09:00",
 "failStreak": 0,
 "watchMissing": []
 },
@@ -1609,7 +1656,7 @@
 "rules": [
 "R-G2"
 ],
-"checkedAt": "2026-11-22T09:21+09:00",
+"checkedAt": "2026-12-20T08:02+09:00",
 "status": "ok",
 "final": "",
 "title": "Creating Helpful, Reliable, People-First Content | Google Search Central  |  Documentation  |  Google for Developers",
@@ -1684,7 +1731,7 @@
 "Why": 6,
 "automation": 8
 },
-"lastOk": "2026-11-22T09:21+09:00",
+"lastOk": "2026-12-20T08:02+09:00",
 "failStreak": 0,
 "watchMissing": []
 },
@@ -1697,13 +1744,13 @@
 "rules": [
 "R-G3"
 ],
-"checkedAt": "2026-12-13T17:35+09:00",
+"checkedAt": "2026-12-20T08:02+09:00",
 "status": "ok",
 "final": "",
 "title": "History for Ranking | Google Search Status Dashboard",
 "updated": "",
-"chars": 4179,
-"hash": "094086a1c042",
+"chars": 4259,
+"hash": "21e8a8daff92",
 "sections": [
 [
 "(첫 부분)",
@@ -1715,7 +1762,7 @@
 ],
 [
 "2026",
-"b659ef0b2028"
+"3f900da57d95"
 ],
 [
 "2025",
@@ -1736,12 +1783,12 @@
 ],
 "watch": {
 "spam update": 24,
-"core update": 34
+"core update": 36
 },
-"lastOk": "2026-12-13T17:35+09:00",
+"lastOk": "2026-12-20T08:02+09:00",
 "failStreak": 0,
 "watchMissing": [],
-"changedAt": "2026-12-13T17:35+09:00",
+"changedAt": "2026-12-20T08:02+09:00",
 "changes": {
 "changed": [
 "2026"
@@ -1867,7 +1914,7 @@
 "R-NV3",
 "R-NV5"
 ],
-"checkedAt": "2026-11-22T09:21+09:00",
+"checkedAt": "2026-12-20T08:02+09:00",
 "status": "ok",
 "final": "",
 "title": "웹 검색 미노출 - 네이버 서치어드바이저",
@@ -1905,7 +1952,7 @@
 "품질": 1,
 "자동": 0
 },
-"lastOk": "2026-11-22T09:21+09:00",
+"lastOk": "2026-12-20T08:02+09:00",
 "failStreak": 0,
 "watchMissing": [
 "자동"
@@ -1920,12 +1967,12 @@
 "rules": [
 "R-NV4"
 ],
-"checkedAt": "2026-11-22T09:21+09:00",
+"checkedAt": "2026-12-20T08:02+09:00",
 "status": "thin",
 "final": "",
 "title": "등록 예약/비공개 예약 안내 : 클립 고객센터",
 "updated": "",
-"chars": 600,
+"chars": 597,
 "hash": "bbcb8edb75b1",
 "sections": [
 [
@@ -2087,35 +2134,32 @@
 "rules": [
 "R-T1"
 ],
-"checkedAt": "2026-11-22T09:21+09:00",
+"checkedAt": "2026-12-20T08:02+09:00",
 "status": "ok",
 "final": "",
 "title": "",
 "updated": "",
-"chars": 7638,
-"hash": "5672aaae80b7",
+"chars": 6494,
+"hash": "997c6a0f9ce2",
 "sections": [
 [
 "(첫 부분)",
-"5672aaae80b7"
+"997c6a0f9ce2"
 ]
 ],
 "watch": {
 "commercial": 0,
-"Hobby": 4
+"Hobby": 10
 },
-"lastOk": "2026-11-22T09:21+09:00",
+"lastOk": "2026-12-20T08:02+09:00",
 "failStreak": 0,
 "watchMissing": [
 "commercial"
 ],
-"changedAt": "2026-11-22T09:21+09:00",
+"changedAt": "2026-12-20T08:02+09:00",
 "changes": {
 "changed": [
 "(첫 부분)"
-],
-"lost": [
-"commercial"
 ]
 }
 },
@@ -2128,17 +2172,17 @@
 "rules": [
 "R-T2"
 ],
-"checkedAt": "2026-11-22T09:21+09:00",
+"checkedAt": "2026-12-20T08:02+09:00",
 "status": "ok",
 "final": "",
 "title": "GitHub Pages limits - GitHub Docs",
 "updated": "",
-"chars": 2699,
-"hash": "b2f0cd2554ef",
+"chars": 2821,
+"hash": "2814047e9e9a",
 "sections": [
 [
 "GitHub Pages limits",
-"c9d61e864891"
+"445da7bf2d22"
 ],
 [
 "Who can use this feature?",
@@ -2157,9 +2201,15 @@
 "commercial": 2,
 "business": 1
 },
-"lastOk": "2026-11-22T09:21+09:00",
+"lastOk": "2026-12-20T08:02+09:00",
 "failStreak": 0,
-"watchMissing": []
+"watchMissing": [],
+"changedAt": "2026-12-20T08:02+09:00",
+"changes": {
+"changed": [
+"GitHub Pages limits"
+]
+}
 },
 "tool-cf": {
 "name": "Cloudflare Pages 한도",
@@ -2170,21 +2220,21 @@
 "rules": [
 "R-T3"
 ],
-"checkedAt": "2026-11-22T09:21+09:00",
+"checkedAt": "2026-12-20T08:02+09:00",
 "status": "ok",
 "final": "",
 "title": "Limits · Cloudflare Pages docs",
-"updated": "Last updated Nov 19, 2026",
-"chars": 4044,
-"hash": "5fd11b1f9628",
+"updated": "Last updated Nov 28, 2026",
+"chars": 4174,
+"hash": "c22274c16246",
 "sections": [
 [
 "(첫 부분)",
-"3724a5515c24"
+"abb059504cba"
 ],
 [
 "Builds",
-"fc86b4267ba5"
+"d11dab9022aa"
 ],
 [
 "Custom domains",
@@ -2204,11 +2254,11 @@
 ],
 [
 "Functions",
-"c25dbb642a3c"
+"b8ec9e4bae23"
 ],
 [
 "Headers",
-"7b318ce65af0"
+"e16b8bde4451"
 ],
 [
 "Preview deployments",
@@ -2216,11 +2266,11 @@
 ],
 [
 "Redirects",
-"f0316e6231e0"
+"55fe21bd2483"
 ],
 [
 "Users",
-"3dd88cfd9702"
+"2d73c703ed08"
 ],
 [
 "Projects",
@@ -2236,20 +2286,22 @@
 "20,000": 2,
 "25 MiB": 1
 },
-"lastOk": "2026-11-22T09:21+09:00",
+"lastOk": "2026-12-20T08:02+09:00",
 "failStreak": 0,
 "watchMissing": [],
-"changedAt": "2026-11-22T09:21+09:00",
+"changedAt": "2026-12-20T08:02+09:00",
 "changes": {
 "changed": [
-"Preview deployments"
-],
-"added": [
-"Deployments"
+"(첫 부분)",
+"Builds",
+"Functions",
+"Headers",
+"Redirects",
+"Users"
 ],
 "updated": [
-"Last updated Sep 5, 2026",
-"Last updated Nov 19, 2026"
+"Last updated Nov 19, 2026",
+"Last updated Nov 28, 2026"
 ]
 }
 },
@@ -2262,7 +2314,7 @@
 "rules": [
 "R-T4"
 ],
-"checkedAt": "2026-11-22T09:21+09:00",
+"checkedAt": "2026-12-20T08:02+09:00",
 "status": "ok",
 "final": "",
 "title": "CloudFront flat-rate pricing plans - Amazon CloudFront",
@@ -2411,7 +2463,7 @@
 "Free": 16,
 "100 GB": 1
 },
-"lastOk": "2026-11-22T09:21+09:00",
+"lastOk": "2026-12-20T08:02+09:00",
 "failStreak": 0,
 "watchMissing": [],
 "changedAt": "2026-11-22T09:21+09:00",
@@ -2439,17 +2491,17 @@
 "rules": [
 "R-T5"
 ],
-"checkedAt": "2026-11-22T09:21+09:00",
+"checkedAt": "2026-12-20T08:02+09:00",
 "status": "ok",
 "final": "",
 "title": "GitHub Actions billing - GitHub Docs",
 "updated": "",
-"chars": 12629,
-"hash": "dba8347219ee",
+"chars": 12751,
+"hash": "e199f22aa797",
 "sections": [
 [
 "GitHub Actions billing",
-"067422309aad"
+"eec652816444"
 ],
 [
 "How use of GitHub Actions is measured",
@@ -2525,29 +2577,13 @@
 "public repositories": 6,
 "free": 8
 },
-"lastOk": "2026-11-22T09:21+09:00",
+"lastOk": "2026-12-20T08:02+09:00",
 "failStreak": 0,
 "watchMissing": [],
-"changedAt": "2026-11-22T09:21+09:00",
+"changedAt": "2026-12-20T08:02+09:00",
 "changes": {
 "changed": [
-"GitHub Actions billing",
-"How use of GitHub Actions is measured",
-"Examples of how usage is measured",
-"Paying for additional GitHub Actions use",
-"Baseline minute costs"
-],
-"added": [
-"Copilot code review and GitHub Actions usage",
-"Included compute usage and storage",
-"Using more than your included compute usage",
-"Example additional runner cost calculation"
-],
-"removed": [
-"Copilot code review and GitHub Actions minutes",
-"Free use of GitHub Actions",
-"Using more than your included quota",
-"Example minutes cost calculation for GitHub-hosted runners"
+"GitHub Actions billing"
 ]
 }
 },
@@ -2580,7 +2616,7 @@
 "rules": [
 "R-G5"
 ],
-"checkedAt": "2026-11-22T09:21+09:00",
+"checkedAt": "2026-12-20T08:02+09:00",
 "status": "ok",
 "final": "",
 "title": "How to Specify a Canonical with rel=\"canonical\" and Other Methods | Google Search Central  |  Documentation  |  Google f",
@@ -2646,7 +2682,7 @@
 "duplicate": 14,
 "noindex": 1
 },
-"lastOk": "2026-11-22T09:21+09:00",
+"lastOk": "2026-12-20T08:02+09:00",
 "failStreak": 0,
 "watchMissing": []
 },
@@ -2659,7 +2695,7 @@
 "rules": [
 "R-G4"
 ],
-"checkedAt": "2026-11-22T09:21+09:00",
+"checkedAt": "2026-12-20T08:02+09:00",
 "status": "ok",
 "final": "",
 "title": "Block Search Indexing with noindex | Google Search Central  |  Documentation  |  Google for Developers",
@@ -2696,7 +2732,7 @@
 "noindex": 20,
 "robots.txt": 3
 },
-"lastOk": "2026-11-22T09:21+09:00",
+"lastOk": "2026-12-20T08:02+09:00",
 "failStreak": 0,
 "watchMissing": []
 },
@@ -2730,7 +2766,7 @@
 "rules": [
 "R-YT8"
 ],
-"checkedAt": "2026-11-22T09:21+09:00",
+"checkedAt": "2026-12-20T08:02+09:00",
 "status": "ok",
 "final": "",
 "failStreak": 0,
@@ -2762,7 +2798,7 @@
 "from your channel": 1,
 "advanced feature": 1
 },
-"lastOk": "2026-11-22T09:21+09:00",
+"lastOk": "2026-12-20T08:02+09:00",
 "watchMissing": []
 },
 "yt-chapters": {
@@ -2774,7 +2810,7 @@
 "rules": [
 "R-YT9"
 ],
-"checkedAt": "2026-11-22T09:21+09:00",
+"checkedAt": "2026-12-20T08:02+09:00",
 "status": "ok",
 "final": "",
 "title": "Video Chapters - YouTube Help",
@@ -2812,7 +2848,7 @@
 "three": 1,
 "10 seconds": 1
 },
-"lastOk": "2026-11-22T09:21+09:00",
+"lastOk": "2026-12-20T08:02+09:00",
 "failStreak": 0,
 "watchMissing": []
 },
@@ -2825,7 +2861,7 @@
 "rules": [
 "R-YT10"
 ],
-"checkedAt": "2026-11-22T09:21+09:00",
+"checkedAt": "2026-12-20T08:02+09:00",
 "status": "ok",
 "final": "",
 "title": "Find playlists & videos using hashtags - YouTube Help",
@@ -2855,7 +2891,7 @@
 "60": 1,
 "Misleading": 4
 },
-"lastOk": "2026-11-22T09:21+09:00",
+"lastOk": "2026-12-20T08:02+09:00",
 "failStreak": 0,
 "watchMissing": []
 },
@@ -2868,7 +2904,7 @@
 "rules": [
 "R-YT11"
 ],
-"checkedAt": "2026-11-22T09:21+09:00",
+"checkedAt": "2026-12-20T08:02+09:00",
 "status": "ok",
 "final": "",
 "title": "Customize your Premiere - YouTube Help",
@@ -2902,7 +2938,7 @@
 "Two minutes": 1,
 "live chat": 2
 },
-"lastOk": "2026-11-22T09:21+09:00",
+"lastOk": "2026-12-20T08:02+09:00",
 "failStreak": 0,
 "watchMissing": []
 },
@@ -2915,7 +2951,7 @@
 "rules": [
 "R-YT12"
 ],
-"checkedAt": "2026-11-22T09:21+09:00",
+"checkedAt": "2026-12-20T08:02+09:00",
 "status": "ok",
 "final": "",
 "title": "Reply to comments with your YouTube Shorts - Android phone & tablet - YouTube Help",
@@ -2944,7 +2980,7 @@
 "sticker": 4,
 "commenter": 1
 },
-"lastOk": "2026-11-22T09:21+09:00",
+"lastOk": "2026-12-20T08:02+09:00",
 "failStreak": 0,
 "watchMissing": []
 },
@@ -2957,7 +2993,7 @@
 "rules": [
 "R-YT13"
 ],
-"checkedAt": "2026-11-22T09:21+09:00",
+"checkedAt": "2026-12-20T08:02+09:00",
 "status": "ok",
 "final": "",
 "title": "Terms of Service",
@@ -3046,7 +3082,7 @@
 "download": 5,
 "automated means": 1
 },
-"lastOk": "2026-11-22T09:21+09:00",
+"lastOk": "2026-12-20T08:02+09:00",
 "failStreak": 0,
 "watchMissing": []
 },
@@ -3060,7 +3096,7 @@
 "R-YT14",
 "R-YT15"
 ],
-"checkedAt": "2026-12-13T17:35+09:00",
+"checkedAt": "2026-12-20T08:02+09:00",
 "status": "ok",
 "final": "",
 "title": "YouTube API Services - Developer Policies  |  Google for Developers",
@@ -3144,7 +3180,7 @@
 "independently calculated": 1,
 "30 days": 7
 },
-"lastOk": "2026-12-13T17:35+09:00",
+"lastOk": "2026-12-20T08:02+09:00",
 "failStreak": 0,
 "watchMissing": [
 "Last updated"
@@ -3182,7 +3218,7 @@
 "R-YT6",
 "R-YT19"
 ],
-"checkedAt": "2026-12-13T17:35+09:00",
+"checkedAt": "2026-12-20T08:02+09:00",
 "status": "ok",
 "final": "https://developers.google.com/youtube/data/reference/rest/v3/videos?hl=en",
 "title": "REST Resource: videos  |  YouTube Data API  |  Google for Developers",
@@ -3241,7 +3277,7 @@
 "defaults to public": 0,
 "paidProductPlacementDetails": 7
 },
-"lastOk": "2026-12-13T17:35+09:00",
+"lastOk": "2026-12-20T08:02+09:00",
 "failStreak": 0,
 "watchMissing": [
 "defaults to public"
@@ -3281,7 +3317,7 @@
 "rules": [
 "R-YT15"
 ],
-"checkedAt": "2026-12-13T17:35+09:00",
+"checkedAt": "2026-12-20T08:02+09:00",
 "status": "ok",
 "final": "",
 "title": "YouTube API Services Terms of Service  |  Google for Developers",
@@ -3405,7 +3441,7 @@
 "watch": {
 "Last updated": 0
 },
-"lastOk": "2026-12-13T17:35+09:00",
+"lastOk": "2026-12-20T08:02+09:00",
 "failStreak": 0,
 "watchMissing": [
 "Last updated"
@@ -3426,7 +3462,7 @@
 "rules": [
 "R-YT5"
 ],
-"checkedAt": "2026-12-13T17:35+09:00",
+"checkedAt": "2026-12-20T08:02+09:00",
 "status": "ok",
 "final": "https://developers.google.com/youtube/data/guides/quota_and_compliance_audits?hl=en",
 "title": "Quota and Compliance Audits  |  YouTube Data API  |  Google for Developers",
@@ -3466,7 +3502,7 @@
 "watch": {
 "100 videos.insert": 0
 },
-"lastOk": "2026-12-13T17:35+09:00",
+"lastOk": "2026-12-20T08:02+09:00",
 "failStreak": 0,
 "watchMissing": [
 "100 videos.insert"
@@ -3491,7 +3527,7 @@
 "rules": [
 "R-YT6"
 ],
-"checkedAt": "2026-12-13T17:35+09:00",
+"checkedAt": "2026-12-20T08:02+09:00",
 "status": "ok",
 "final": "",
 "title": "Set your channel or video’s audience - Computer - YouTube Help",
@@ -3543,7 +3579,7 @@
 "watch": {
 "override the channel setting": 1
 },
-"lastOk": "2026-12-13T17:35+09:00",
+"lastOk": "2026-12-20T08:02+09:00",
 "failStreak": 0,
 "watchMissing": []
 },
@@ -3556,7 +3592,7 @@
 "rules": [
 "R-YT17"
 ],
-"checkedAt": "2026-12-13T17:35+09:00",
+"checkedAt": "2026-12-20T08:02+09:00",
 "status": "ok",
 "final": "",
 "title": "Understand three-minute YouTube Shorts - YouTube Help",
@@ -3609,7 +3645,7 @@
 "three minutes": 4,
 "blocked globally": 2
 },
-"lastOk": "2026-12-13T17:35+09:00",
+"lastOk": "2026-12-20T08:02+09:00",
 "failStreak": 0,
 "watchMissing": []
 },
@@ -3622,7 +3658,7 @@
 "rules": [
 "R-YT16"
 ],
-"checkedAt": "2026-12-13T17:35+09:00",
+"checkedAt": "2026-12-20T08:02+09:00",
 "status": "ok",
 "final": "",
 "title": "Using OAuth 2.0 to Access Google APIs  |  Authorization  |  Google for Developers",
@@ -3706,7 +3742,7 @@
 "watch": {
 "expiring in 7 days": 1
 },
-"lastOk": "2026-12-13T17:35+09:00",
+"lastOk": "2026-12-20T08:02+09:00",
 "failStreak": 0,
 "watchMissing": []
 },
@@ -3719,7 +3755,7 @@
 "rules": [
 "R-YT2"
 ],
-"checkedAt": "2026-12-13T17:35+09:00",
+"checkedAt": "2026-12-20T08:02+09:00",
 "status": "ok",
 "final": "",
 "title": "Community Guidelines strike basics on YouTube - YouTube Help",
@@ -3768,7 +3804,7 @@
 "warning": 9,
 "90 days": 5
 },
-"lastOk": "2026-12-13T17:35+09:00",
+"lastOk": "2026-12-20T08:02+09:00",
 "failStreak": 0,
 "watchMissing": []
 },
@@ -3781,7 +3817,7 @@
 "rules": [
 "R-YT3"
 ],
-"checkedAt": "2026-12-13T17:35+09:00",
+"checkedAt": "2026-12-20T08:02+09:00",
 "status": "ok",
 "final": "https://blog.youtube/news-and-events/improving-ai-labels-viewers-creators/",
 "title": "Improving AI labels for viewers and creators\n            \n          \n           - YouTube Insider",
@@ -3822,7 +3858,7 @@
 "Shorts": 1,
 "label": 9
 },
-"lastOk": "2026-12-13T17:35+09:00",
+"lastOk": "2026-12-20T08:02+09:00",
 "failStreak": 0,
 "watchMissing": []
 },
@@ -4270,7 +4306,7 @@
 "rules": [
 "R-M2"
 ],
-"checkedAt": "2026-11-22T09:21+09:00",
+"checkedAt": "2026-12-20T08:02+09:00",
 "status": "ok",
 "final": "",
 "title": "Ad placement policies - Google AdSense Help",
@@ -4360,7 +4396,7 @@
 "Advertisements": 2,
 "Sponsored Links": 1
 },
-"lastOk": "2026-11-22T09:21+09:00",
+"lastOk": "2026-12-20T08:02+09:00",
 "failStreak": 0,
 "watchMissing": []
 },
@@ -4383,7 +4419,7 @@
 "rules": [
 "R-T8"
 ],
-"checkedAt": "2026-11-22T09:21+09:00",
+"checkedAt": "2026-12-20T08:02+09:00",
 "status": "ok",
 "final": "https://www.goatcounter.com/help/terms",
 "title": "GoatCounter documentation",
@@ -4425,7 +4461,7 @@
 "Commercial": 0,
 "reasonable": 1
 },
-"lastOk": "2026-11-22T09:21+09:00",
+"lastOk": "2026-12-20T08:02+09:00",
 "failStreak": 0,
 "watchMissing": [
 "Commercial"
@@ -4438,12 +4474,12 @@
 "method": "auto",
 "cycle": "w",
 "rules": [],
-"checkedAt": "2026-12-13T17:35+09:00",
+"checkedAt": "2026-12-20T08:02+09:00",
 "status": "thin",
 "final": "https://claude.com/changelog",
 "title": "Changelog | Claude by Anthropic",
 "updated": "",
-"chars": 170,
+"chars": 129,
 "hash": "8f90c12b6663",
 "sections": [
 [
@@ -4737,17 +4773,37 @@
 "method": "auto",
 "cycle": "w",
 "rules": [],
-"checkedAt": "2026-12-13T17:35+09:00",
+"checkedAt": "2026-12-20T08:02+09:00",
 "status": "ok",
 "final": "",
 "title": "Claude Platform release notes - Claude Platform Docs",
 "updated": "",
-"chars": 113297,
-"hash": "14110a78162e",
+"chars": 119313,
+"hash": "6164a15fee5f",
 "sections": [
 [
 "(첫 부분)",
-"b35f05f7a7fd"
+"2cabd75a9f05"
+],
+[
+"December 18, 2026",
+"942ce9590dce"
+],
+[
+"December 17, 2026",
+"2a10a7665177"
+],
+[
+"December 16, 2026",
+"5099c52d2a85"
+],
+[
+"December 15, 2026",
+"50bd6644de4c"
+],
+[
+"December 14, 2026",
+"bf92010b9721"
 ],
 [
 "December 11, 2026",
@@ -4755,7 +4811,7 @@
 ],
 [
 "December 10, 2026",
-"66c1fa0b3c33"
+"e95b28da3ea7"
 ],
 [
 "December 9, 2026",
@@ -4771,7 +4827,7 @@
 ],
 [
 "December 3, 2026",
-"beb6308fd793"
+"86c633975d0e"
 ],
 [
 "December 1, 2026",
@@ -4780,6 +4836,10 @@
 [
 "November 30, 2026",
 "1356ff11cffb"
+],
+[
+"November 24, 2026",
+"6b5ff347c221"
 ],
 [
 "November 23, 2026",
@@ -5040,53 +5100,34 @@
 [
 "June 11, 2026",
 "4f02a6a4589b"
-],
-[
-"June 10, 2026",
-"ca035aa18a5b"
-],
-[
-"June 9, 2026",
-"b40fb148d0bf"
-],
-[
-"June 5, 2026",
-"d1f8c5eb7d5e"
-],
-[
-"June 2, 2026",
-"f678f502f4af"
-],
-[
-"May 29, 2026",
-"ea71b5a0ffdb"
-],
-[
-"May 28, 2026",
-"124ef8bada51"
 ]
 ],
 "watch": {},
-"lastOk": "2026-12-13T17:35+09:00",
+"lastOk": "2026-12-20T08:02+09:00",
 "failStreak": 0,
 "watchMissing": [],
-"changedAt": "2026-12-13T17:35+09:00",
+"changedAt": "2026-12-20T08:02+09:00",
 "changes": {
 "changed": [
-"December 3, 2026",
-"September 28, 2026"
+"(첫 부분)",
+"December 10, 2026",
+"December 3, 2026"
 ],
 "added": [
-"December 11, 2026",
-"December 10, 2026",
-"December 9, 2026",
-"December 8, 2026"
+"December 18, 2026",
+"December 17, 2026",
+"December 16, 2026",
+"December 15, 2026",
+"December 14, 2026",
+"November 24, 2026"
 ],
 "removed": [
-"May 27, 2026",
-"May 19, 2026",
-"May 18, 2026",
-"May 13, 2026"
+"June 10, 2026",
+"June 9, 2026",
+"June 5, 2026",
+"June 2, 2026",
+"May 29, 2026",
+"May 28, 2026"
 ]
 }
 },
@@ -5097,24 +5138,24 @@
 "method": "auto",
 "cycle": "w",
 "rules": [],
-"checkedAt": "2026-12-13T17:35+09:00",
+"checkedAt": "2026-12-20T08:02+09:00",
 "status": "ok",
 "final": "",
 "title": "Claude Code changelog - Claude Code Docs",
 "updated": "",
-"chars": 1591771,
-"hash": "5465e8251d42",
+"chars": 1672745,
+"hash": "969b148c96ec",
 "sections": [
 [
 "(첫 부분)",
-"5465e8251d42"
+"969b148c96ec"
 ]
 ],
 "watch": {},
-"lastOk": "2026-12-13T17:35+09:00",
+"lastOk": "2026-12-20T08:02+09:00",
 "failStreak": 0,
 "watchMissing": [],
-"changedAt": "2026-12-13T17:35+09:00",
+"changedAt": "2026-12-20T08:02+09:00",
 "changes": {
 "changed": [
 "(첫 부분)"
@@ -5128,7 +5169,7 @@
 "method": "auto",
 "cycle": "w",
 "rules": [],
-"checkedAt": "2026-12-13T17:35+09:00",
+"checkedAt": "2026-12-20T08:02+09:00",
 "status": "ok",
 "final": "",
 "title": "What's new - Claude Code Docs",
@@ -5142,7 +5183,7 @@
 ]
 ],
 "watch": {},
-"lastOk": "2026-12-13T17:35+09:00",
+"lastOk": "2026-12-20T08:02+09:00",
 "failStreak": 0,
 "watchMissing": []
 },
@@ -5153,21 +5194,17 @@
 "method": "auto",
 "cycle": "w",
 "rules": [],
-"checkedAt": "2026-12-13T17:35+09:00",
+"checkedAt": "2026-12-20T08:02+09:00",
 "status": "ok",
 "final": "",
 "title": "Models overview - Claude Platform Docs",
 "updated": "",
-"chars": 9402,
-"hash": "0bdb48ba8bce",
+"chars": 9267,
+"hash": "cc49382e68b4",
 "sections": [
 [
-"(첫 부분)",
-"26cae0c61389"
-],
-[
 "Latest models",
-"38baad40c2d2"
+"cfbff974136c"
 ],
 [
 "All models",
@@ -5179,23 +5216,28 @@
 ],
 [
 "Prompt and output performance",
-"463f7bf7765d"
+"39525e8c787a"
 ],
 [
 "Get started with Claude",
-"1d9da54e5f01"
+"28e23a840823"
 ]
 ],
 "watch": {
 "claude-opus-5-5": 7
 },
-"lastOk": "2026-12-13T17:35+09:00",
+"lastOk": "2026-12-20T08:02+09:00",
 "failStreak": 0,
 "watchMissing": [],
-"changedAt": "2026-12-13T17:35+09:00",
+"changedAt": "2026-12-20T08:02+09:00",
 "changes": {
 "changed": [
-"Using the Models API"
+"Latest models",
+"Prompt and output performance",
+"Get started with Claude"
+],
+"removed": [
+"(첫 부분)"
 ]
 }
 },
@@ -5206,13 +5248,13 @@
 "method": "auto",
 "cycle": "w",
 "rules": [],
-"checkedAt": "2026-12-13T17:35+09:00",
+"checkedAt": "2026-12-20T08:02+09:00",
 "status": "ok",
 "final": "",
 "title": "Model deprecations - Claude Platform Docs",
 "updated": "",
-"chars": 9467,
-"hash": "5fad848deeda",
+"chars": 9452,
+"hash": "23ca46ce6cb4",
 "sections": [
 [
 "(첫 부분)",
@@ -5252,11 +5294,11 @@
 ],
 [
 "2026-11-23: Claude Opus 4.5 model",
-"200600811aa4"
+"633d14242f80"
 ],
 [
 "2026-09-30: Claude Sonnet 4.5 model",
-"0a49781be936"
+"a6b2945e913f"
 ],
 [
 "2026-06-05: Claude Opus 4.1 model",
@@ -5296,19 +5338,19 @@
 ],
 [
 "API parameter deprecations",
-"4b3608646c83"
+"0c04d06149f9"
 ]
 ],
 "watch": {},
-"lastOk": "2026-12-13T17:35+09:00",
+"lastOk": "2026-12-20T08:02+09:00",
 "failStreak": 0,
 "watchMissing": [],
-"changedAt": "2026-12-06T10:41+09:00",
+"changedAt": "2026-12-20T08:02+09:00",
 "changes": {
 "changed": [
-"(첫 부분)",
-"Notifications",
-"Model status"
+"2026-11-23: Claude Opus 4.5 model",
+"2026-09-30: Claude Sonnet 4.5 model",
+"API parameter deprecations"
 ]
 }
 },
@@ -5319,14 +5361,14 @@
 "method": "auto",
 "cycle": "w",
 "rules": [],
-"checkedAt": "2026-12-13T17:35+09:00",
+"checkedAt": "2026-12-20T08:02+09:00",
 "status": "ok",
 "final": "",
-"chars": 399,
+"chars": 438,
 "title": "Migration guides - Claude Platform Docs",
 "failStreak": 0,
 "updated": "",
-"hash": "81d27419b62b",
+"hash": "4b4852ae2951",
 "sections": [
 [
 "(첫 부분)",
@@ -5334,12 +5376,18 @@
 ],
 [
 "Get help",
-"da70aff63853"
+"4679e026ffcb"
 ]
 ],
 "watch": {},
-"lastOk": "2026-12-13T17:35+09:00",
-"watchMissing": []
+"lastOk": "2026-12-20T08:02+09:00",
+"watchMissing": [],
+"changedAt": "2026-12-20T08:02+09:00",
+"changes": {
+"changed": [
+"Get help"
+]
+}
 }
 }
 }

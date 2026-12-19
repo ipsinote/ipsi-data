@@ -1,14 +1,14 @@
 {
-"note": "페이지(공개판 v28.400)가 근거로 쓰는 주소 목록. ipsi-site tools/build_sources.py가 만든다. 주소·이름만 있고 원문 내용은 없다.",
-"generated": "2026-12-19",
-"ver": "v28.400",
-"count": 368,
+"note": "페이지(공개판 v28.405)가 근거로 쓰는 주소 목록. ipsi-site tools/build_sources.py가 만든다. 주소·이름만 있고 원문 내용은 없다.",
+"generated": "2026-12-20",
+"ver": "v28.405",
+"count": 369,
 "sources": [
 {
 "id": "1084a42981",
 "url": "https://www.academyinfo.go.kr",
 "host": "academyinfo.go.kr",
-"name": "대학알리미(대학정보공시 — 대학별 신입생 현황)",
+"name": "대학알리미 누리집 첫 화면 — 대학별 신입생 현황을 대학마다 보는 곳",
 "kind": "공식",
 "cat": "공공 데이터·API",
 "used": [
@@ -285,6 +285,34 @@
 "q-sch-test-ratio"
 ],
 "dated": "2026-10-21",
+"cycle": "w"
+},
+{
+"id": "f533a15aca",
+"url": "https://goe.go.kr/goe/na/ntt/selectNttInfo.do?mi=10102&nttSn=1053850",
+"host": "goe.go.kr",
+"name": "경기도교육청 보도자료 — 경기형 과학고 예비지정 결과(2024-12-11)",
+"kind": "공식",
+"cat": "교육청",
+"used": [
+"n19",
+"n20"
+],
+"dated": "",
+"cycle": "w"
+},
+{
+"id": "33fbbbd51b",
+"url": "https://www.goe.go.kr/goe/na/ntt/selectNttInfo.do?nttSn=1057129&mi=10102",
+"host": "goe.go.kr",
+"name": "경기도교육청 보도자료 — 새로운 미래형 과학고 4곳 지정(2025-02-28)",
+"kind": "공식",
+"cat": "교육청",
+"used": [
+"n19",
+"n20"
+],
+"dated": "",
 "cycle": "w"
 },
 {
@@ -736,27 +764,27 @@
 "id": "08494f1fef",
 "url": "https://home.pen.go.kr/hischool/main.do",
 "host": "home.pen.go.kr",
-"name": "부산광역시교육청 고입포털 자료실((변경) 2027학년도 부산광역시 고등학교 입학전형 기본 계획 게시)",
+"name": "부산교육청 고입포털",
 "kind": "공식",
 "cat": "교육청",
 "used": [
-"OFFICIAL_LINKS",
-"q-sch-grade"
+"OFFICIAL_LINKS"
 ],
 "dated": "2026-10-18",
-"cycle": "w"
+"cycle": "m"
 },
 {
 "id": "612338c45c",
 "url": "https://home.pen.go.kr/hischool/na/ntt/selectNttList.do?mi=12446&bbsId=4006",
 "host": "home.pen.go.kr",
-"name": "고입포털 자료실((변경) 2027 기본계획 2026-06-18)",
+"name": "부산광역시교육청 고입포털 자료실 › 고입전형((변경) 2027학년도 부산광역시 고등학교 입학전형 기본 계획 게시)",
 "kind": "공식",
 "cat": "교육청",
 "used": [
-"n74"
+"n74",
+"q-sch-grade"
 ],
-"dated": "",
+"dated": "2026-06-18",
 "cycle": "w"
 },
 {
@@ -4895,8 +4923,8 @@
 "cycle": "m"
 },
 {
-"id": "b9531db280",
-"url": "https://dshs.dge.hs.kr",
+"id": "9dd380522a",
+"url": "https://dshs.dge.hs.kr/dshsh/na/ntt/selectNttList.do?mi=10018631&bbsId=10018631",
 "host": "dshs.dge.hs.kr",
 "name": "",
 "kind": "공식",
@@ -4915,22 +4943,10 @@
 "kind": "공식",
 "cat": "학교",
 "used": [
-"n03"
-],
-"dated": "2026-11-15",
-"cycle": "w"
-},
-{
-"id": "8ab901529d",
-"url": "https://www.dwfl.hs.kr",
-"host": "dwfl.hs.kr",
-"name": "대원외국어고등학교 2027학년도 입학전형 요강 (대표가 받은 파일로 대조 · 드라이브 서울_대원외고_2027_요강.pdf)",
-"kind": "공식",
-"cat": "학교",
-"used": [
+"n03",
 "q-hs-intl-vs-fl"
 ],
-"dated": "",
+"dated": "2026-11-15",
 "cycle": "w"
 },
 {
@@ -5161,7 +5177,7 @@
 "id": "f15a1ad844",
 "url": "https://samyook.jge.ms.kr/xboard/board.php?mode=downpost&tbnum=31&sCat=0&page=1&keyset=&searchword=&number=9314&file_num=23366",
 "host": "samyook.jge.ms.kr",
-"name": "'2027학년도 광주광역시 고등학교 신입생 입학전형 주요 일정'(PDF, 열 대응 확인 필요)",
+"name": "'2027학년도 광주광역시 고등학교 신입생 입학전형 주요 일정'(중학교 누리집 게시 PDF)",
 "kind": "공식",
 "cat": "학교",
 "used": [
@@ -5187,7 +5203,7 @@
 "id": "0a5a08cae4",
 "url": "https://sghs.sen.hs.kr",
 "host": "sghs.sen.hs.kr",
-"name": "서울국제고등학교 2027학년도 입학 전형 요강 (대표가 받은 파일로 대조 · 드라이브 서울_서울국제고_2027_요강.pdf)",
+"name": "서울국제고등학교 누리집 첫 화면 — 2027학년도 입학 전형 요강은 '입학요강' 메뉴",
 "kind": "공식",
 "cat": "학교",
 "used": [

@@ -31,12 +31,20 @@ jobs:
         run: |
           fail=0
           rows=""
+          ver=""
           for u in https://ipsinote.com/ https://ipsinote.com/app/; do
             code=$(curl -sS -L -o page.html -w '%{http_code}' --max-time 30 -A 'ipsinote-site-check' "$u" || echo 000)
             code=${code: -3}
             if [ "$code" = "200" ] && grep -q '입시노트' page.html; then
               echo "열림 $u ($code)" | tee -a "$GITHUB_STEP_SUMMARY"
               one=true
+              # 2026-12-19 실행 1 창(대표 18:16 '회의 한 장 빨간불') — 첫 화면(서비스 페이지)의 버전 번호도 남긴다.
+              #   회의 준비 한 장 도구가 공개 버전과 견줘 뒤처지면 빨강(12/19 10:32~16:22 자체 주소가 3버전 뒤였는데 아무도 몰랐음).
+              #   못 찾으면 빈칸 — 열림·안 열림 판정은 그대로.
+              if [ "$u" = "https://ipsinote.com/" ]; then
+                ver=$(grep -oE "PAGE_VER *= *'v[0-9]+\.[0-9]+'" page.html | head -1 | grep -oE 'v[0-9]+\.[0-9]+' || true)
+                echo "첫 화면 버전 ${ver:-못 찾음}" | tee -a "$GITHUB_STEP_SUMMARY"
+              fi
             else
               echo "안 열림 $u (응답 $code)" | tee -a "$GITHUB_STEP_SUMMARY"
               one=false
@@ -46,8 +54,8 @@ jobs:
           done
           ok=true
           if [ "$fail" != "0" ]; then ok=false; fi
-          printf '{"ok": %s, "at": "%s", "checks": [%s], "run": "%s", "by": "site_check.yml"}\n' \
-            "$ok" "$(date -u +%Y-%m-%dT%H:%M:%SZ)" "$rows" "$GITHUB_RUN_ID" > site.json
+          printf '{"ok": %s, "at": "%s", "checks": [%s], "ver": "%s", "run": "%s", "by": "site_check.yml"}\n' \
+            "$ok" "$(date -u +%Y-%m-%dT%H:%M:%SZ)" "$rows" "$ver" "$GITHUB_RUN_ID" > site.json
           cat site.json
           echo "fail=$fail" >> "$GITHUB_OUTPUT"
       - name: 결과 파일 남기기(status 가지 site.json)

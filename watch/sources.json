@@ -1,8 +1,8 @@
 {
-"note": "페이지(공개판 v28.405)가 근거로 쓰는 주소 목록. ipsi-site tools/build_sources.py가 만든다. 주소·이름만 있고 원문 내용은 없다.",
-"generated": "2026-12-20",
-"ver": "v28.405",
-"count": 369,
+"note": "페이지(공개판 v28.408)가 근거로 쓰는 주소 목록. ipsi-site tools/build_sources.py가 만든다. 주소·이름만 있고 원문 내용은 없다.",
+"generated": "2026-12-21",
+"ver": "v28.408",
+"count": 366,
 "sources": [
 {
 "id": "1084a42981",
@@ -70,9 +70,10 @@
 "q-hs-easy-naesin",
 "q-hs-gifted-vs-sci",
 "q-hs-intl-vs-fl",
+"q-hs-peer-level",
 "q-univ-hs-type-diff"
 ],
-"dated": "2026-12-01",
+"dated": "2026-12-18",
 "cycle": "w"
 },
 {
@@ -363,6 +364,7 @@
 "q-hs-choose",
 "q-hs-easy-naesin",
 "q-hs-elective-grade-achieve",
+"q-hs-peer-level",
 "q-naesin",
 "q-naesin-grade-vs-achieve",
 "q-sch-joint",
@@ -386,6 +388,19 @@
 "used": [
 "q-hs-gifted-vs-sci",
 "q-hs-intl-vs-fl"
+],
+"dated": "",
+"cycle": "w"
+},
+{
+"id": "1643b70154",
+"url": "https://www.goe.go.kr/resource/goe/na/bbs_2675/2026/02/f74e1051-ac96-4bd4-979d-6d9d79e5a564.pdf",
+"host": "goe.go.kr",
+"name": "2026학년도 중학교 학업성적관리 시행지침, 경기도교육청",
+"kind": "공식",
+"cat": "교육청",
+"used": [
+"q-hs-peer-level"
 ],
 "dated": "",
 "cycle": "w"
@@ -723,7 +738,7 @@
 "id": "997cb8ad04",
 "url": "https://home.pen.go.kr/hischool/cm/cntnts/cntntsView.do?mi=12734&cntntsId=1847",
 "host": "home.pen.go.kr",
-"name": "후기고(특목고, 자사고, 학교장전형고), 부산광역시교육청 고입포털",
+"name": "부산광역시교육청 고입포털 후기고(특목고·자사고·학교장전형고) 안내",
 "kind": "공식",
 "cat": "교육청",
 "used": [
@@ -2004,19 +2019,6 @@
 "cycle": "w"
 },
 {
-"id": "510529f60b",
-"url": "https://admission.cau.ac.kr",
-"host": "admission.cau.ac.kr",
-"name": "중앙대학교 2028학년도 입학전형시행계획 (대표가 받은 파일로 대조 · 드라이브 서울_중앙대_2028_계획.pdf)",
-"kind": "공식",
-"cat": "대학 입학처",
-"used": [
-"q-univ-nonsul"
-],
-"dated": "2026-04-30",
-"cycle": "w"
-},
-{
 "id": "afce812d08",
 "url": "https://admission.cau.ac.kr/",
 "host": "admission.cau.ac.kr",
@@ -2037,9 +2039,10 @@
 "kind": "공식",
 "cat": "대학 입학처",
 "used": [
-"q-hs-easy-naesin"
+"q-hs-easy-naesin",
+"q-univ-nonsul"
 ],
-"dated": "",
+"dated": "2026-04-30",
 "cycle": "w"
 },
 {
@@ -2069,10 +2072,10 @@
 "cycle": "m"
 },
 {
-"id": "ee6d7b2f64",
-"url": "https://admission.gachon.ac.kr",
+"id": "0ff3670aac",
+"url": "https://admission.gachon.ac.kr/admission/html/counsel/noticeView.asp?BOARD_IDX=29980",
 "host": "admission.gachon.ac.kr",
-"name": "가천대학교 2028학년도 대학입학전형시행계획 (대표가 받은 파일로 대조 · 드라이브 경기_가천대_2028_계획.pdf)",
+"name": "가천대학교 2028학년도 대학입학전형시행계획",
 "kind": "공식",
 "cat": "대학 입학처",
 "used": [
@@ -2085,7 +2088,7 @@
 "id": "8e253c5749",
 "url": "https://admission.inha.ac.kr",
 "host": "admission.inha.ac.kr",
-"name": "인하대학교 2028학년도 대학입학전형 시행계획 (대표가 받은 파일로 대조 · 드라이브 인천_인하대_2028_계획.pdf)",
+"name": "인하대학교 입학처 누리집 첫 화면(2028학년도 대학입학전형 시행계획 바로가기)",
 "kind": "공식",
 "cat": "대학 입학처",
 "used": [
@@ -2175,19 +2178,6 @@
 "cycle": "w"
 },
 {
-"id": "d53fdfd5cb",
-"url": "https://admission.snu.ac.kr",
-"host": "admission.snu.ac.kr",
-"name": "서울대학교 2028학년도 대학 신입학생 입학전형 시행계획(2026.4.) (대표가 받은 파일로 대조 · 드라이브 서울_서울대_2028_계획.pdf)",
-"kind": "공식",
-"cat": "대학 입학처",
-"used": [
-"q-univ-nonsul"
-],
-"dated": "2026-04-30",
-"cycle": "w"
-},
-{
 "id": "a2d8d66493",
 "url": "https://admission.snu.ac.kr/materials/downloads/samples",
 "host": "admission.snu.ac.kr",
@@ -2258,6 +2248,7 @@
 "q-univ-jungsi-only",
 "q-univ-last-year",
 "q-univ-naesin-compare",
+"q-univ-nonsul",
 "q-univ-nsu",
 "q-univ-rural",
 "q-univ-susi-type-choose",
@@ -2312,19 +2303,6 @@
 "cycle": "w"
 },
 {
-"id": "af374e6207",
-"url": "https://admission.sogang.ac.kr",
-"host": "admission.sogang.ac.kr",
-"name": "서강대학교 2028학년도 신입학 전형시행계획(2026.04.30.) (대표가 받은 파일로 대조 · 드라이브 서울_서강대_2028_계획.pdf)",
-"kind": "공식",
-"cat": "대학 입학처",
-"used": [
-"q-univ-nonsul"
-],
-"dated": "2026-04-30",
-"cycle": "w"
-},
-{
 "id": "8220387a9e",
 "url": "https://admission.sogang.ac.kr/enter/html/counsel/notice.asp",
 "host": "admission.sogang.ac.kr",
@@ -2345,7 +2323,8 @@
 "kind": "공식",
 "cat": "대학 입학처",
 "used": [
-"q-hs-easy-naesin"
+"q-hs-easy-naesin",
+"q-univ-nonsul"
 ],
 "dated": "2026-04-30",
 "cycle": "w"
@@ -2470,19 +2449,6 @@
 "cycle": "m"
 },
 {
-"id": "4dbe56daeb",
-"url": "http://go.hanyang.ac.kr",
-"host": "go.hanyang.ac.kr",
-"name": "한양대학교 2028학년도 신입학 전형계획 (대표가 받은 파일로 대조 · 드라이브 서울_한양대_2028_계획.pdf)",
-"kind": "공식",
-"cat": "대학 입학처",
-"used": [
-"q-univ-nonsul"
-],
-"dated": "2026-04-30",
-"cycle": "w"
-},
-{
 "id": "7f9b6b09bd",
 "url": "https://go.hanyang.ac.kr/resources/upload_data/mojib/20260818042807559_.pdf",
 "host": "go.hanyang.ac.kr",
@@ -2591,6 +2557,19 @@
 "cycle": "w"
 },
 {
+"id": "29a17d0367",
+"url": "https://i.chosun.ac.kr/main/menu?gc=1042YGJI&do=view&bwrite_id=VU1kbaNh3NOH",
+"host": "i.chosun.ac.kr",
+"name": "조선대학교 2028학년도 대학입학전형 기본계획",
+"kind": "공식",
+"cat": "대학 입학처",
+"used": [
+"q-univ-nonsul"
+],
+"dated": "2026-04-30",
+"cycle": "w"
+},
+{
 "id": "cd37b2c9a5",
 "url": "https://www.iajou.ac.kr/_common/new_download_file.php?menu=boardfile&file_no=4631",
 "host": "iajou.ac.kr",
@@ -2601,6 +2580,19 @@
 "q-med-jungsi-interview"
 ],
 "dated": "2026-11-13",
+"cycle": "w"
+},
+{
+"id": "e793a9787a",
+"url": "https://ibsi.jejunu.ac.kr/10000048?mode=view&bbs_seq=45629&categorycode=57&search_key=title&value=2028",
+"host": "ibsi.jejunu.ac.kr",
+"name": "제주대학교 2028학년도 대학입학전형 시행계획",
+"kind": "공식",
+"cat": "대학 입학처",
+"used": [
+"q-univ-nonsul"
+],
+"dated": "2026-04-30",
 "cycle": "w"
 },
 {
@@ -2697,23 +2689,10 @@
 "cycle": "w"
 },
 {
-"id": "e444428e93",
-"url": "https://ipsi.chosun.ac.kr",
-"host": "ipsi.chosun.ac.kr",
-"name": "조선대학교 2028학년도 대학입학전형 기본계획 (대표가 받은 파일로 대조 · 드라이브 광주_조선대_2028_계획.pdf)",
-"kind": "공식",
-"cat": "대학 입학처",
-"used": [
-"q-univ-nonsul"
-],
-"dated": "2026-04-30",
-"cycle": "w"
-},
-{
-"id": "f950ab3759",
-"url": "https://ipsi.chungbuk.ac.kr",
+"id": "0ada50559a",
+"url": "https://ipsi.chungbuk.ac.kr/kor/BBSMSTR_000000000001/23621/view.do",
 "host": "ipsi.chungbuk.ac.kr",
-"name": "충북대학교 2028학년도 대학입학전형 시행계획 (대표가 받은 파일로 대조 · 드라이브 충북_충북대_2028_계획.pdf)",
+"name": "충북대학교 2028학년도 대학입학전형 시행계획",
 "kind": "공식",
 "cat": "대학 입학처",
 "used": [
@@ -2733,19 +2712,6 @@
 "q-med-jungsi-interview"
 ],
 "dated": "2026-11-13",
-"cycle": "w"
-},
-{
-"id": "2bc3e5e7bd",
-"url": "https://ipsi.jejunu.ac.kr",
-"host": "ipsi.jejunu.ac.kr",
-"name": "제주대학교 2028학년도 대학입학전형 시행계획 (대표가 받은 파일로 대조 · 드라이브 제주_제주대_2028_계획.pdf)",
-"kind": "공식",
-"cat": "대학 입학처",
-"used": [
-"q-univ-nonsul"
-],
-"dated": "2026-04-30",
 "cycle": "w"
 },
 {
@@ -2879,7 +2845,7 @@
 "id": "125121e6e5",
 "url": "https://oku.korea.ac.kr/oku/cms/FR_BBS_CON/BoardView.do?MENU_ID=750&CONTENTS_NO=2&SITE_NO=2&BOARD_SEQ=5&BBS_SEQ=1791",
 "host": "oku.korea.ac.kr",
-"name": "고려대학교 2028학년도 입학전형시행계획(2026.04.30.) (대표가 받은 파일로 대조 · 드라이브 서울_고려대_2028_계획.pdf)",
+"name": "고려대 2028학년도 입학전형 시행계획(입학처 통합 공지, 첨부 PDF 10·11·14·23·25쪽)",
 "kind": "공식",
 "cat": "대학 입학처",
 "used": [
@@ -2915,11 +2881,12 @@
 "id": "78fabbf03b",
 "url": "https://site.hanyang.ac.kr/documents/11081467/664542580/2028%ED%95%99%EB%85%84%EB%8F%84+%ED%95%9C%EC%96%91%EB%8C%80%ED%95%99%EA%B5%90+%EC%8B%A0%EC%9E%85%ED%95%99+%EC%A0%84%ED%98%95%EA%B3%84%ED%9A%8D(4.30.).pdf/76d2915e-2d98-32dd-191f-f61e5d458b3d?t=1777512208890",
 "host": "site.hanyang.ac.kr",
-"name": "한양대 2028학년도 신입학 전형계획(9·10쪽 추천형)",
+"name": "한양대학교 2028학년도 신입학 전형계획 주요사항(2026.4.30.)",
 "kind": "공식",
 "cat": "대학 입학처",
 "used": [
-"q-hs-easy-naesin"
+"q-hs-easy-naesin",
+"q-univ-nonsul"
 ],
 "dated": "2026-04-30",
 "cycle": "w"

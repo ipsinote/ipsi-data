@@ -2,38 +2,107 @@
  "id": "n12",
  "org": "인천 고입",
  "what": "앞으로 120일 안 일정 4단계",
- "checkedAt": "2026-12-20T22:05:35+09:00",
+ "checkedAt": "2026-12-21T08:11:42+09:00",
  "opened": [
   {
    "url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?nttSn=3382895&mi=10889",
-   "status": "robots",
-   "why": "ambiguous"
+   "status": "ok"
   },
   {
    "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10889&bbsId=1618",
-   "status": "robots",
-   "why": "ambiguous"
+   "status": "ok"
+  },
+  {
+   "url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?mi=10889&bbsId=1618&nttSn=3389147",
+   "status": "ok"
+  },
+  {
+   "url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?mi=10889&bbsId=1618&nttSn=3388539",
+   "status": "ok"
+  },
+  {
+   "url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?mi=10889&bbsId=1618&nttSn=3388308",
+   "status": "ok"
   }
  ],
- "notices": [],
+ "notices": [
+  {
+   "title": "2027학년도 고등학교 입학 선호도 조사(3차) 결과 알림",
+   "url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?mi=10889&bbsId=1618&nttSn=3389147"
+  },
+  {
+   "title": "[특례 유형 1] 2027 고등학교 입학전형 원서 접수 방법",
+   "url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?mi=10889&bbsId=1618&nttSn=3388539"
+  },
+  {
+   "title": "[타시도 전국단위 중학교/각종학교 졸업예정자] 2027 고등학교 입학전형 원서 접수 방법",
+   "url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?mi=10889&bbsId=1618&nttSn=3388308"
+  }
+ ],
  "ged": [],
- "titles": [],
- "files": [],
+ "titles": [
+  {
+   "url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?nttSn=3382895&mi=10889",
+   "title": "고등학교입학자료실 < 입학/전입학/편입학안내 < 교육 | 인천광역시교육청"
+  },
+  {
+   "url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?mi=10889&bbsId=1618&nttSn=3389147",
+   "title": "고등학교입학자료실 < 입학/전입학/편입학안내 < 교육 | 인천광역시교육청"
+  },
+  {
+   "url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?mi=10889&bbsId=1618&nttSn=3388539",
+   "title": "고등학교입학자료실 < 입학/전입학/편입학안내 < 교육 | 인천광역시교육청"
+  },
+  {
+   "url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?mi=10889&bbsId=1618&nttSn=3388308",
+   "title": "고등학교입학자료실 < 입학/전입학/편입학안내 < 교육 | 인천광역시교육청"
+  }
+ ],
+ "files": [
+  {
+   "url": "https://www.ice.go.kr/comm/nttFileDownload.do?file=%28%EB%B6%99%EC%9E%84%29%202027%ED%95%99%EB%85%84%EB%8F%84%20%EC%9D%B8%EC%B2%9C%EA%B4%91%EC%97%AD%EC%8B%9C%20%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90%20%EC%9E%85%ED%95%99%EC%A0%84%ED%98%95%20%EC%8B%A4%EC%8B%9C%EA%B3%84%ED%9A%8D.hwpx",
+   "name": "(붙임) 2027학년도 인천광역시 고등학교 입학전형 실시계획.hwpx",
+   "status": "robots",
+   "why": "rules"
+  },
+  {
+   "url": "https://www.ice.go.kr/comm/nttFileDownload.do?file=%28%EB%B6%99%EC%9E%84%29%202027%ED%95%99%EB%85%84%EB%8F%84%20%EC%9D%B8%EC%B2%9C%EA%B4%91%EC%97%AD%EC%8B%9C%20%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90%20%EC%9E%85%ED%95%99%EC%A0%84%ED%98%95%20%EC%8B%A4%EC%8B%9C%EA%B3%84%ED%9A%8D.pdf",
+   "name": "(붙임) 2027학년도 인천광역시 고등학교 입학전형 실시계획.pdf",
+   "status": "robots",
+   "why": "rules"
+  },
+  {
+   "url": "https://www.ice.go.kr/comm/nttFileDownload.do?file=2027%ED%95%99%EB%85%84%EB%8F%84%20%EA%B3%A0%EC%9E%85%EC%9D%84%20%EC%9C%84%ED%95%9C%20%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90%20%EC%9E%85%ED%95%99%20%EC%84%A0%ED%98%B8%EB%8F%84%20%EC%A1%B0%EC%82%AC%283%EC%B0%A8%29%20%EA%B2%B0%EA%B3%BC.xlsx",
+   "name": "2027학년도 고입을 위한 고등학교 입학 선호도 조사(3차) 결과.xlsx",
+   "status": "robots",
+   "why": "rules"
+  },
+  {
+   "url": "https://www.ice.go.kr/comm/nttFileDownload.do?file=2027%ED%95%99%EB%85%84%EB%8F%84%20%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90%20%EC%9E%85%ED%95%99%EC%A0%84%ED%98%95%20%EC%9B%90%EC%84%9C%20%EC%A0%91%EC%88%98%20%EB%B0%A9%EB%B2%95%20%EC%95%88%EB%82%B4%28%ED%8A%B9%EB%A1%801_%EC%99%B8%EA%B5%AD%ED%95%99%EA%B5%90_9%EB%85%84_%EC%B4%88%EC%A4%91%29.hwpx",
+   "name": "2027학년도 고등학교 입학전형 원서 접수 방법 안내(특례1_외국학교_9년_초중).hwpx",
+   "status": "robots",
+   "why": "rules"
+  },
+  {
+   "url": "https://www.ice.go.kr/comm/nttFileDownload.do?file=2027%ED%95%99%EB%85%84%EB%8F%84%20%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90%20%EC%9E%85%ED%95%99%EC%A0%84%ED%98%95%20%EC%9B%90%EC%84%9C%20%EC%A0%91%EC%88%98%20%EB%B0%A9%EB%B2%95%20%EC%95%88%EB%82%B4%28%ED%8A%B9%EB%A1%801_%EC%99%B8%EA%B5%AD%ED%95%99%EA%B5%90_9%EB%85%84_%EC%B4%88%EC%A4%91%29.pdf",
+   "name": "2027학년도 고등학교 입학전형 원서 접수 방법 안내(특례1_외국학교_9년_초중).pdf",
+   "status": "robots",
+   "why": "rules"
+  },
+  {
+   "url": "https://www.ice.go.kr/comm/nttFileDownload.do?file=2027%ED%95%99%EB%85%84%EB%8F%84%20%EC%9D%B8%EC%B2%9C%20%EA%B3%A0%EC%9E%85%ED%8F%AC%ED%84%B8%20%EC%82%AC%EC%9A%A9%EC%9E%90%20%EC%84%A4%EB%AA%85%EC%84%9C%28%ED%83%80%EC%8B%9C%EB%8F%84%20%EC%A4%91%ED%95%99%EA%B5%90%20%EA%B5%90%EC%82%AC%EC%9A%A9%29.hwp",
+   "name": "2027학년도 인천 고입포털 사용자 설명서(타시도 중학교 교사용).hwp",
+   "status": "robots",
+   "why": "rules"
+  }
+ ],
  "lines": [],
- "status": "blocked-all",
+ "status": "found-no-dates",
  "route": 1,
  "tried": [
   {
    "rank": 1,
-   "status": "robots"
-  },
-  {
-   "rank": 2,
-   "status": "robots"
-  },
-  {
-   "rank": 3,
-   "status": "robots"
+   "status": "found-no-dates"
   }
  ]
 }

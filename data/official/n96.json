@@ -2,7 +2,7 @@
  "id": "n96",
  "org": "창원과학고",
  "what": "공식 공고(경로 대장)",
- "checkedAt": "2026-12-20T08:12:49+09:00",
+ "checkedAt": "2026-12-20T22:10:17+09:00",
  "opened": [
   {
    "url": "https://csh-h.gne.go.kr/csh-h/main.do",
@@ -87,13 +87,13 @@
   },
   {
    "url": "https://csh-h.gne.go.kr/common/nttFileDownload.do?fileKey=8021e291b39376545f81706c790f9120",
-   "name": "경남고입_원서접수_사용자매뉴얼_창원과학고 지원자용.pdf (다운로드 : 1686회)",
+   "name": "경남고입_원서접수_사용자매뉴얼_창원과학고 지원자용.pdf (다운로드 : 1690회)",
    "status": "robots",
    "why": "rules"
   },
   {
    "url": "https://csh-h.gne.go.kr/common/nttFileDownload.do?fileKey=57d8f83923f91299f01d1cb7082fc288",
-   "name": "경남고입_추천서_추천인매뉴얼_창원과학고 추천인용.pdf (다운로드 : 829회)",
+   "name": "경남고입_추천서_추천인매뉴얼_창원과학고 추천인용.pdf (다운로드 : 831회)",
    "status": "robots",
    "why": "rules"
   }

@@ -2,12 +2,11 @@
  "id": "n99",
  "org": "영훈국제중",
  "what": "2027학년도 전형요강(학교 입학안내 — 요강 PDF) · 2027 신입학 자료 게시판",
- "checkedAt": "2026-12-20T08:06:38+09:00",
+ "checkedAt": "2026-12-20T22:03:39+09:00",
  "opened": [
   {
    "url": "https://younghoon.ms.kr/younghoon_m/admission/basic-status02.do",
-   "status": "robots",
-   "why": "unreachable"
+   "status": "ok"
   },
   {
    "url": "https://www.younghoon.ms.kr/younghoon_m/education-intro/admission-current-year.do?mode=list&article.offset=0",
@@ -43,6 +42,10 @@
  "ged": [],
  "titles": [
   {
+   "url": "https://younghoon.ms.kr/younghoon_m/admission/basic-status02.do",
+   "title": "2027학년도 전형요강"
+  },
+  {
    "url": "https://www.younghoon.ms.kr/younghoon_m/admission/basic-status02.do",
    "title": "2027학년도 전형요강"
   },
@@ -56,6 +59,14 @@
   }
  ],
  "files": [
+  {
+   "url": "https://younghoon.ms.kr/cms/etcResourceDown.do?site=%24cms%24J4ewrgdg5gFiIQPoFsg&key=%24cms%24EwBmHYE0AkEkFkDKA6ADgEwGZA",
+   "name": "2027 전형요강 download.pdf",
+   "status": "ok",
+   "type": "pdf",
+   "bytes": 779666,
+   "sha1": "1af00f4e6bb6"
+  },
   {
    "url": "https://www.younghoon.ms.kr/cms/etcResourceDown.do?site=%24cms%24J4ewrgdg5gFiIQPoFsg&key=%24cms%24EwBmHYE0AkEkFkDKA6ADgEwGZA",
    "name": "2027 전형요강 download.pdf",
@@ -74,6 +85,101 @@
   }
  ],
  "lines": [
+  {
+   "text": "증빙 서류 사전 검토 | 2026. 7. 22.(수)",
+   "dates": [
+    "2026-07-22"
+   ],
+   "words": [
+    "서류"
+   ],
+   "src": "https://younghoon.ms.kr/cms/etcResourceDown.do?site=%24cms%24J4ewrgdg5gFiIQPoFsg&key=%24cms%24EwBmHYE0AkEkFkDKA6ADgEwGZA"
+  },
+  {
+   "text": "증빙 서류 접수 | 2026. 10. 28.(수)",
+   "dates": [
+    "2026-10-28"
+   ],
+   "words": [
+    "서류"
+   ],
+   "src": "https://younghoon.ms.kr/cms/etcResourceDown.do?site=%24cms%24J4ewrgdg5gFiIQPoFsg&key=%24cms%24EwBmHYE0AkEkFkDKA6ADgEwGZA"
+  },
+  {
+   "text": "증빙 서류 접수 | ~ 10. 30.(금)",
+   "dates": [
+    "2026-10-30"
+   ],
+   "words": [
+    "서류"
+   ],
+   "src": "https://younghoon.ms.kr/cms/etcResourceDown.do?site=%24cms%24J4ewrgdg5gFiIQPoFsg&key=%24cms%24EwBmHYE0AkEkFkDKA6ADgEwGZA"
+  },
+  {
+   "text": "전산 추첨 및 당첨자 발표 | 2026. 11. 24.(화)",
+   "dates": [
+    "2026-11-24"
+   ],
+   "words": [
+    "추첨",
+    "발표"
+   ],
+   "src": "https://younghoon.ms.kr/cms/etcResourceDown.do?site=%24cms%24J4ewrgdg5gFiIQPoFsg&key=%24cms%24EwBmHYE0AkEkFkDKA6ADgEwGZA"
+  },
+  {
+   "text": "최종 합격자 발표 | 2026. 12. 1.(화)",
+   "dates": [
+    "2026-12-01"
+   ],
+   "words": [
+    "발표",
+    "합격"
+   ],
+   "src": "https://younghoon.ms.kr/cms/etcResourceDown.do?site=%24cms%24J4ewrgdg5gFiIQPoFsg&key=%24cms%24EwBmHYE0AkEkFkDKA6ADgEwGZA"
+  },
+  {
+   "text": "합격자 등록 | 2026. 12. 3.(목)",
+   "dates": [
+    "2026-12-03"
+   ],
+   "words": [
+    "합격",
+    "등록"
+   ],
+   "src": "https://younghoon.ms.kr/cms/etcResourceDown.do?site=%24cms%24J4ewrgdg5gFiIQPoFsg&key=%24cms%24EwBmHYE0AkEkFkDKA6ADgEwGZA"
+  },
+  {
+   "text": "합격자 등록 | ~ 12. 4.(금)",
+   "dates": [
+    "2026-12-04"
+   ],
+   "words": [
+    "합격",
+    "등록"
+   ],
+   "src": "https://younghoon.ms.kr/cms/etcResourceDown.do?site=%24cms%24J4ewrgdg5gFiIQPoFsg&key=%24cms%24EwBmHYE0AkEkFkDKA6ADgEwGZA"
+  },
+  {
+   "text": "합격자 예비소집 | 2026. 12. 15.(화)",
+   "dates": [
+    "2026-12-15"
+   ],
+   "words": [
+    "합격",
+    "예비소집"
+   ],
+   "src": "https://younghoon.ms.kr/cms/etcResourceDown.do?site=%24cms%24J4ewrgdg5gFiIQPoFsg&key=%24cms%24EwBmHYE0AkEkFkDKA6ADgEwGZA"
+  },
+  {
+   "text": "합격여부와 관계없이 1개교만 지원할 수 있음” | [2027학년도 국제중학교 입학전형 기본계획] (서울특별시성북강북·성동광진교육지원청 행정지원과, 2026.3.27.)",
+   "dates": [
+    "2026-03-27"
+   ],
+   "words": [
+    "합격"
+   ],
+   "src": "https://younghoon.ms.kr/cms/etcResourceDown.do?site=%24cms%24J4ewrgdg5gFiIQPoFsg&key=%24cms%24EwBmHYE0AkEkFkDKA6ADgEwGZA"
+  },
   {
    "text": "증빙 서류 사전 검토 | 2026. 7. 22.(수)",
    "dates": [

@@ -2,6 +2,38 @@
 
 나이스 학교기본정보를 매일 받아 지난번과 비교한 결과입니다. 최신이 위에 있습니다.
 
+## 2026-12-20
+
+- 새로 생김: 부산 부산진구 한국과학영재학교 (고등학교)
+- 목록에서 빠짐: 대구 군위군 대구군위초등학교송원캠퍼스 (초등학교)
+- 목록에서 빠짐: 대구 군위군 대구부계초등학교석산캠퍼스 (초등학교)
+- 목록에서 빠짐: 대구 군위군 대구부계초등학교효령캠퍼스 (초등학교)
+- 목록에서 빠짐: 대구 군위군 대구우보초등학교 (초등학교)
+- 목록에서 빠짐: 대구 군위군 효령고등학교 (고등학교)
+- 목록에서 빠짐: 대구 군위군 군위중학교우보캠퍼스 (중학교)
+- 목록에서 빠짐: 대구 군위군 의흥중학교 (중학교)
+- 목록에서 빠짐: 부산  한국과학영재학교 (고등학교)
+- 목록에서 빠짐: 인천 서해구 인천도담고등학교 (고등학교)
+- 바뀜: 전남광주 광주서초등학교 — home: http://seo.jge.es.kr → https://nseo.jge.es.kr
+- 바뀜: 전남광주 광주중앙초등학교 — home: http://nk-jungang.jge.es.kr → https://nk-jungang.jge.es.kr/
+- 바뀜: 전남광주 대촌중앙초등학교 — home: http://daechon-j.jge.es.kr → http://ndaechon-j.jge.es.kr
+- 바뀜: 전남광주 문흥중학교 — home: http://nmunhung.gen.ms.kr → https://nmunhung.jge.ms.kr/
+- 바뀜: 전남광주 서강중학교 — home: http://nseokang.gen.ms.kr → http://nseokang.jge.ms.kr
+- 바뀜: 전남광주 송정초등학교 — home: http://k-songjeong.gen.es.kr → https://nk-songjeong.jge.es.kr/
+- 바뀜: 전남광주 신암초등학교 — home: http://nsinarm.gen.es.kr → http://nsinarm.jge.es.kr
+- 바뀜: 전남광주 신용초등학교 — home: http://nhi-sinyong.gen.es.kr → http://nhi-sinyong.jge.es.kr
+- 바뀜: 전남광주 영천중학교 — home: http://nychun.gen.ms.kr/ → http://nychun.jge.ms.kr/
+- 바뀜: 전남광주 운수초등학교 — home: http://nunsu.jpe.es.kr → http://nunsu.jge.es.kr
+- 바뀜: 전남광주 풍암고등학교 — home: http://pungam.gen.hs.kr → https://npungam.jge.hs.kr/
+- 바뀜: 전남광주 하백초등학교 — home: http://habaek.gen.es.kr → http://nhabaek.gen.es.kr
+- 바뀜: 전남광주 한울초등학교 — home: http://nhanul.gen.es.kr → https://nhanul.jge.es.kr
+- 바뀜: 경기 고봉초등학교 — home: http://www.gobong.es.kr → http://www.gobong-e.goegy.kr/
+- 바뀜: 경기 남양중학교 — address: 경기도 화성시 남양읍 시청로45번길 9-12 → 경기도 화성시 만세구 남양읍 시청로45번길 9-12
+- 바뀜: 경기 둔대초등학교 — home: https://dundaecho.goegu.kr/index.do → https://dundaecho.goegu.kr/dundaecho/main.do
+- 바뀜: 경기 배양초등학교 — address: 경기도 화성시 융건로 90 → 경기도 화성시 효행구 융건로 90
+- 바뀜: 경기 소안초등학교 — address: 경기도 부천시 소사동로72번길 29 → 경기도 부천시 소사구 소사동로72번길 29
+- 바뀜: 경북 양서초등학교 — address: 경상북도 포항시 북구 천마로 89 → 경상북도 포항시 북구 천마로89번길 18-10
+
 ## 2026-12-17
 
 - 목록에서 빠짐: 경기 광주시 청아고등학교 (고등학교)

@@ -1,12 +1,12 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-22",
  "mode": "rotate",
- "planned": 1722,
- "fetched": 1722,
+ "planned": 2500,
+ "fetched": 2500,
  "errors": 0,
- "with_exams_today": 9,
+ "with_exams_today": 1486,
  "schools_total": 12043,
- "schools_with_exams": 4074,
+ "schools_with_exams": 3710,
  "limit_hit": false,
  "error_samples": []
 }

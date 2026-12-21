@@ -2,12 +2,11 @@
  "id": "n03",
  "org": "서울 고입",
  "what": "앞으로 120일 안 일정 20단계",
- "checkedAt": "2026-12-21T08:10:59+09:00",
+ "checkedAt": "2026-12-22T01:27:20+09:00",
  "opened": [
   {
    "url": "https://dwfl.hs.kr/?act=doc&mcode=131010",
-   "status": "robots",
-   "why": "unreachable"
+   "status": "ok"
   },
   {
    "url": "https://ewha-gfh.hs.kr/0401",
@@ -49,6 +48,10 @@
  "ged": [],
  "titles": [
   {
+   "url": "https://dwfl.hs.kr/?act=doc&mcode=131010",
+   "title": "대원외국어고등학교 ::: - 신입생모집"
+  },
+  {
    "url": "https://ewha-gfh.hs.kr/0201/1345",
    "title": "[외부장학금] 2027학년도 20기 MBK장학생 선발 안내(※해당학생만 신청가능) > 공지사항 | 이화여자외국어고등학교"
   },
@@ -59,13 +62,21 @@
  ],
  "files": [
   {
-   "url": "https://ewha-gfh.hs.kr/bbs/download.php?bo_table=0201&wr_id=1345&no=0&nonce=2e7469e012cca95c68b5|1797815516|b288c8f7785ace71371abd901c1165999c05f0a5",
+   "url": "https://dwfl.hs.kr/hosts/dwflhs.nitroeye.co.kr/link_doc/2027학년도 신입생 전형 요강(PDF).pdf",
+   "name": "2027학년도 신입생 전형 요강(PDF)",
+   "status": "ok",
+   "type": "pdf",
+   "bytes": 579030,
+   "sha1": "9949974491e6"
+  },
+  {
+   "url": "https://ewha-gfh.hs.kr/bbs/download.php?bo_table=0201&wr_id=1345&no=0&nonce=7c317da8d075b0dce7bd|1797877652|00e6dd1865d8486478fd856100b0643100860595",
    "name": "개인정보 수집이용 동의서_지원자용.pdf",
    "status": "robots",
    "why": "rules"
   },
   {
-   "url": "https://ewha-gfh.hs.kr/bbs/download.php?bo_table=0201&wr_id=1345&no=1&nonce=2e7469e012cca95c68b5|1797815516|b288c8f7785ace71371abd901c1165999c05f0a5",
+   "url": "https://ewha-gfh.hs.kr/bbs/download.php?bo_table=0201&wr_id=1345&no=1&nonce=7c317da8d075b0dce7bd|1797877652|00e6dd1865d8486478fd856100b0643100860595",
    "name": "개인정보 수집이용 동의서_보호자용.pdf",
    "status": "robots",
    "why": "rules"
@@ -81,19 +92,198 @@
    "lines": 0
   },
   {
-   "url": "https://ewha-gfh.hs.kr/bbs/download.php?bo_table=0201&wr_id=1343&no=0&nonce=e4f666deb842fa2524fa|1797815521|28e345649e81e66df33c18d9395f54d7699c8413",
+   "url": "https://ewha-gfh.hs.kr/bbs/download.php?bo_table=0201&wr_id=1343&no=0&nonce=51880ac688f74f915dea|1797877656|ce8fa45a0a07ae275926371a3ca7fa49b2d0026f",
    "name": "2027년도 제14기 한성노벨영_수재장학생 선발 공고.pdf",
    "status": "robots",
    "why": "rules"
   },
   {
-   "url": "https://ewha-gfh.hs.kr/bbs/download.php?bo_table=0201&wr_id=1343&no=1&nonce=e4f666deb842fa2524fa|1797815521|28e345649e81e66df33c18d9395f54d7699c8413",
+   "url": "https://ewha-gfh.hs.kr/bbs/download.php?bo_table=0201&wr_id=1343&no=1&nonce=51880ac688f74f915dea|1797877656|ce8fa45a0a07ae275926371a3ca7fa49b2d0026f",
    "name": "2027년도 제14기 한성노벨영_수재장학생 추천의뢰서.pdf",
    "status": "robots",
    "why": "rules"
   }
  ],
  "lines": [
+  {
+   "text": "인터넷 원서 접수 | 2026.12.3.(목)~12.7.(월)",
+   "dates": [
+    "2026-12-03",
+    "2026-12-07"
+   ],
+   "words": [
+    "원서",
+    "접수"
+   ],
+   "src": "https://dwfl.hs.kr/hosts/dwflhs.nitroeye.co.kr/link_doc/2027학년도 신입생 전형 요강(PDF).pdf"
+  },
+  {
+   "text": "▸접수기간 중 24시간 운영 | ▸단, 12.7.(월)은 13:00까지",
+   "dates": [
+    "2026-12-07"
+   ],
+   "words": [
+    "접수"
+   ],
+   "src": "https://dwfl.hs.kr/hosts/dwflhs.nitroeye.co.kr/link_doc/2027학년도 신입생 전형 요강(PDF).pdf"
+  },
+  {
+   "text": "제반 서류 접수 | 2026.12.3.(목)~12.7.(월)",
+   "dates": [
+    "2026-12-03",
+    "2026-12-07"
+   ],
+   "words": [
+    "접수"
+   ],
+   "src": "https://dwfl.hs.kr/hosts/dwflhs.nitroeye.co.kr/link_doc/2027학년도 신입생 전형 요강(PDF).pdf"
+  },
+  {
+   "text": "▸12.5.(토), 12.6.(일) 접수 불가",
+   "dates": [
+    "2026-12-05",
+    "2026-12-06"
+   ],
+   "words": [
+    "접수"
+   ],
+   "src": "https://dwfl.hs.kr/hosts/dwflhs.nitroeye.co.kr/link_doc/2027학년도 신입생 전형 요강(PDF).pdf"
+  },
+  {
+   "text": "▸접수시간: 09:00~17:00 | ▸단, 12.7.(월)은 09:00~15:00",
+   "dates": [
+    "2026-12-07"
+   ],
+   "words": [
+    "접수"
+   ],
+   "src": "https://dwfl.hs.kr/hosts/dwflhs.nitroeye.co.kr/link_doc/2027학년도 신입생 전형 요강(PDF).pdf"
+  },
+  {
+   "text": "o 우편 접수 불가 | o 단, 12.7.(월) 마감일은 15:00까지",
+   "dates": [
+    "2026-12-07"
+   ],
+   "words": [
+    "접수"
+   ],
+   "src": "https://dwfl.hs.kr/hosts/dwflhs.nitroeye.co.kr/link_doc/2027학년도 신입생 전형 요강(PDF).pdf"
+  },
+  {
+   "text": "면접 대상자 발표 | 2026.12.9.(수) 15:00",
+   "dates": [
+    "2026-12-09"
+   ],
+   "words": [
+    "면접",
+    "발표"
+   ],
+   "src": "https://dwfl.hs.kr/hosts/dwflhs.nitroeye.co.kr/link_doc/2027학년도 신입생 전형 요강(PDF).pdf"
+  },
+  {
+   "text": "면접 대상자 | 2026.12.9.(수) 15:00~",
+   "dates": [
+    "2026-12-09"
+   ],
+   "words": [
+    "면접"
+   ],
+   "src": "https://dwfl.hs.kr/hosts/dwflhs.nitroeye.co.kr/link_doc/2027학년도 신입생 전형 요강(PDF).pdf"
+  },
+  {
+   "text": "면접 전형일 | 2026.12.21.(월)",
+   "dates": [
+    "2026-12-21"
+   ],
+   "words": [
+    "면접"
+   ],
+   "src": "https://dwfl.hs.kr/hosts/dwflhs.nitroeye.co.kr/link_doc/2027학년도 신입생 전형 요강(PDF).pdf"
+  },
+  {
+   "text": "최종 합격자 발표 | 2026.12.24.(목) 15:00",
+   "dates": [
+    "2026-12-24"
+   ],
+   "words": [
+    "발표"
+   ],
+   "src": "https://dwfl.hs.kr/hosts/dwflhs.nitroeye.co.kr/link_doc/2027학년도 신입생 전형 요강(PDF).pdf"
+  },
+  {
+   "text": "원서 접수 | 2027.1.11.(월)~1.12.(화)",
+   "dates": [
+    "2027-01-11",
+    "2027-01-12"
+   ],
+   "words": [
+    "원서",
+    "접수"
+   ],
+   "src": "https://dwfl.hs.kr/hosts/dwflhs.nitroeye.co.kr/link_doc/2027학년도 신입생 전형 요강(PDF).pdf"
+  },
+  {
+   "text": "면접 전형일 | 2027.1.14.(목)",
+   "dates": [
+    "2027-01-14"
+   ],
+   "words": [
+    "면접"
+   ],
+   "src": "https://dwfl.hs.kr/hosts/dwflhs.nitroeye.co.kr/link_doc/2027학년도 신입생 전형 요강(PDF).pdf"
+  },
+  {
+   "text": "합격자 발표 | 2027.1.15.(금)",
+   "dates": [
+    "2027-01-15"
+   ],
+   "words": [
+    "발표"
+   ],
+   "src": "https://dwfl.hs.kr/hosts/dwflhs.nitroeye.co.kr/link_doc/2027학년도 신입생 전형 요강(PDF).pdf"
+  },
+  {
+   "text": "합격자 등록금 납부 | 2027.1.20.(수)~1.22.(금)",
+   "dates": [
+    "2027-01-20",
+    "2027-01-22"
+   ],
+   "words": [
+    "등록"
+   ],
+   "src": "https://dwfl.hs.kr/hosts/dwflhs.nitroeye.co.kr/link_doc/2027학년도 신입생 전형 요강(PDF).pdf"
+  },
+  {
+   "text": "※ 2019년 7월 1일 이전 발급 장애인 등록증: 장애 1~3급",
+   "dates": [
+    "2019-07-01"
+   ],
+   "words": [
+    "등록"
+   ],
+   "src": "https://dwfl.hs.kr/hosts/dwflhs.nitroeye.co.kr/link_doc/2027학년도 신입생 전형 요강(PDF).pdf"
+  },
+  {
+   "text": "※ 2019년 7월 1일 이후 발급 장애인 등록증: 심한 장애",
+   "dates": [
+    "2019-07-01"
+   ],
+   "words": [
+    "등록"
+   ],
+   "src": "https://dwfl.hs.kr/hosts/dwflhs.nitroeye.co.kr/link_doc/2027학년도 신입생 전형 요강(PDF).pdf"
+  },
+  {
+   "text": "※ 증빙서류는 원서접수 시작일로부터 30일 이내(2026. 11. 3. (화) 이후) 발급한 서류여야 함(단, 증빙서류 자체에 별도 유효",
+   "dates": [
+    "2026-11-03"
+   ],
+   "words": [
+    "원서",
+    "접수"
+   ],
+   "src": "https://dwfl.hs.kr/hosts/dwflhs.nitroeye.co.kr/link_doc/2027학년도 신입생 전형 요강(PDF).pdf"
+  },
   {
    "text": "가. 서류 접수 2027. 1. 19.(화) ~ 1. 25.(월) ∙마감일 우체국 소인 유효",
    "dates": [

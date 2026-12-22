@@ -2,41 +2,31 @@
  "id": "n69",
  "org": "제주 고입",
  "what": "앞으로 120일 안 일정 3단계",
- "checkedAt": "2026-12-22T08:15:01+09:00",
+ "checkedAt": "2026-12-22T23:53:50+09:00",
  "opened": [
   {
-   "url": "https://school.jje.go.kr/jejufl/na/ntt/selectNttList.do?mi=109223&bbsId=129168",
-   "status": "ok"
+   "url": "https://www.jje.go.kr/board/view.jje?menuCd=DOM_000000104007002001&boardId=BBS_0000485&dataSid=1478269",
+   "status": "robots",
+   "why": "rules"
   },
   {
-   "url": "https://school.jje.go.kr/jejufl/na/ntt/selectNttInfo.do?mi=109223&bbsId=129168&nttSn=40749161",
-   "status": "ok"
-  }
- ],
- "notices": [
+   "url": "https://www.jje.go.kr/board/view.jje?menuCd=DOM_000000104007002001&boardId=BBS_0000485&dataSid=1463546",
+   "status": "robots",
+   "why": "rules"
+  },
   {
-   "title": "2027학년도 제주외국어고등학교 자기주도학습전형 요강",
-   "url": "https://school.jje.go.kr/jejufl/na/ntt/selectNttInfo.do?mi=109223&bbsId=129168&nttSn=40749161"
-  }
- ],
- "ged": [],
- "titles": [
-  {
-   "url": "https://school.jje.go.kr/jejufl/na/ntt/selectNttInfo.do?mi=109223&bbsId=129168&nttSn=40749161",
-   "title": "제주외국어고등학교 > 입학안내 > 신입생 > 모집요강 상세"
-  }
- ],
- "files": [
-  {
-   "url": "https://school.jje.go.kr/common/nttFileDownload.do?fileKey=43bd400d951a91edbd9857c9679508e8",
-   "name": "2027학년도 제주외국어고등학교 자기주도학습전형 요강.hwp",
+   "url": "https://www.jje.go.kr/board/view.jje?menuCd=DOM_000000104007002001&boardId=BBS_0000485&dataSid=1478269",
    "status": "robots",
    "why": "rules"
   }
  ],
+ "notices": [],
+ "ged": [],
+ "titles": [],
+ "files": [],
  "lines": [],
- "status": "found-no-dates",
- "route": 2,
+ "status": "blocked-all",
+ "route": 1,
  "tried": [
   {
    "rank": 1,
@@ -44,7 +34,11 @@
   },
   {
    "rank": 2,
-   "status": "found-no-dates"
+   "status": "error"
+  },
+  {
+   "rank": 3,
+   "status": "error"
   }
  ]
 }

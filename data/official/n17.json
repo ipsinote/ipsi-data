@@ -2,7 +2,7 @@
  "id": "n17",
  "org": "경기 교육지원청 영재교육원",
  "what": "2027 교육지원청 부설 영재교육원 선발 요강(성남 — 교육지원청마다 다름)",
- "checkedAt": "2026-12-22T23:49:46+09:00",
+ "checkedAt": "2026-12-23T14:11:12+09:00",
  "opened": [
   {
    "url": "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?mi=23444&nttSn=1724578&bbsId=17768",
@@ -10,6 +10,10 @@
   },
   {
    "url": "https://www.goesn.kr/goesn/na/ntt/selectNttList.do?mi=23589&bbsId=17863",
+   "status": "ok"
+  },
+  {
+   "url": "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?mi=23589&bbsId=17863&nttSn=1978122",
    "status": "ok"
   },
   {
@@ -22,6 +26,10 @@
   }
  ],
  "notices": [
+  {
+   "title": "2027학년도 경기도성남교육지원청부설 영재교육원 영재교육대상자 선발 결과 발표 일정 및 결과 확인 방법 안내 새로운 글",
+   "url": "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?mi=23589&bbsId=17863&nttSn=1978122"
+  },
   {
    "title": "2027학년도 성남교육지원청부설 영재교육원 영재교육대상자 선발평가 일정 안내",
    "url": "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?mi=23589&bbsId=17863&nttSn=1972052"
@@ -38,6 +46,10 @@
    "title": "시스템안내"
   },
   {
+   "url": "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?mi=23589&bbsId=17863&nttSn=1978122",
+   "title": "공지사항 < 영재교육원 | 경기도성남교육지원청"
+  },
+  {
    "url": "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?mi=23589&bbsId=17863&nttSn=1972052",
    "title": "공지사항 < 영재교육원 | 경기도성남교육지원청"
   },
@@ -48,6 +60,26 @@
  ],
  "files": [],
  "lines": [
+  {
+   "text": "1. 발표 일시: 2026. 12. 24.(목) 17시 [발표 일시(24일 17시) 이후 결과 확인 가능]",
+   "dates": [
+    "2026-12-24"
+   ],
+   "words": [
+    "발표"
+   ],
+   "src": "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?mi=23589&bbsId=17863&nttSn=1978122"
+  },
+  {
+   "text": "[등록기간: 2026. 12. 29.(화) 12시까지]",
+   "dates": [
+    "2026-12-29"
+   ],
+   "words": [
+    "등록"
+   ],
+   "src": "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?mi=23589&bbsId=17863&nttSn=1978122"
+  },
   {
    "text": "1. 영재선발평가 일시 : 2026. 12. 5.(토) 10:30~11:20 (10:00까지 학생 입실 완료)",
    "dates": [

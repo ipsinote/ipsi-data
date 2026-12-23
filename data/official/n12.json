@@ -1,8 +1,8 @@
 {
  "id": "n12",
  "org": "인천 고입",
- "what": "앞으로 120일 안 일정 3단계",
- "checkedAt": "2026-12-23T23:35:46+09:00",
+ "what": "앞으로 120일 안 일정 5단계",
+ "checkedAt": "2026-12-24T08:14:50+09:00",
  "opened": [
   {
    "url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?nttSn=3382895&mi=10889",
@@ -96,13 +96,36 @@
    "why": "rules"
   }
  ],
- "lines": [],
- "status": "found-no-dates",
+ "lines": [
+  {
+   "text": "[특례 유형 1] 2027 고등학교 입학전형 원서 접수 방법 | 2026.11.10.",
+   "dates": [
+    "2026-11-10"
+   ],
+   "words": [
+    "원서",
+    "접수"
+   ],
+   "src": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?mi=10889&bbsId=1618&nttSn=3388539"
+  },
+  {
+   "text": "[타시도 전국단위 중학교/각종학교 졸업예정자] 2027 고등학교 입학전형 원서 접수 방법 | 2026.11.06.",
+   "dates": [
+    "2026-11-06"
+   ],
+   "words": [
+    "원서",
+    "접수"
+   ],
+   "src": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?mi=10889&bbsId=1618&nttSn=3388308"
+  }
+ ],
+ "status": "dates",
  "route": 1,
  "tried": [
   {
    "rank": 1,
-   "status": "found-no-dates"
+   "status": "dates"
   }
  ]
 }

@@ -2,7 +2,7 @@
  "id": "n34",
  "org": "세종 인근 대학부설 영재원(세종 학생 지원 가능 기관)",
  "what": "공식 공고(경로 대장)",
- "checkedAt": "2026-12-23T23:42:29+09:00",
+ "checkedAt": "2026-12-24T08:19:31+09:00",
  "opened": [
   {
    "url": "https://gifted.cnu.ac.kr/gifted/program/selection.do",
@@ -62,8 +62,10 @@
   {
    "url": "https://gifted.cnu.ac.kr/gifted/program/selection.do?mode=download2&articleNo=600745&attachNo=510883",
    "name": "1차 전형_관찰전형 홈페이지 공지_2027.pdf",
-   "status": "error",
-   "error": "HTTPSConnectionPool(host='gifted.cnu.ac.kr', port=443): Read timed out. (read timeout=30)"
+   "status": "ok",
+   "type": "pdf",
+   "bytes": 911664,
+   "sha1": "691c71bc4a85"
   },
   {
    "url": "https://gifted.cnu.ac.kr/gifted/program/selection.do?mode=download2&articleNo=594580&attachNo=503137",
@@ -172,6 +174,28 @@
     "합격"
    ],
    "src": "https://gifted.cnu.ac.kr/gifted/program/selection.do?mode=view&articleNo=600745&article.offset=0&articleLimit=10"
+  },
+  {
+   "text": "1. 관찰전형 일시 : 2026. 10. 24.(토) 10:30 ~ 12:30 [ * 입·퇴실시간 포함]",
+   "dates": [
+    "2026-10-24"
+   ],
+   "words": [
+    "전형"
+   ],
+   "src": "https://gifted.cnu.ac.kr/gifted/program/selection.do?mode=download2&articleNo=600745&attachNo=510883"
+  },
+  {
+   "text": "- 1차 전형 합격자 발표 : 2026. 11. 6.(금) 18:00 이후,",
+   "dates": [
+    "2026-11-06"
+   ],
+   "words": [
+    "전형",
+    "발표",
+    "합격"
+   ],
+   "src": "https://gifted.cnu.ac.kr/gifted/program/selection.do?mode=download2&articleNo=600745&attachNo=510883"
   }
  ],
  "status": "dates",

@@ -1,8 +1,8 @@
 {
  "id": "n97",
  "org": "경남 고입",
- "what": "앞으로 120일 안 일정 5단계",
- "checkedAt": "2026-12-23T23:39:17+09:00",
+ "what": "앞으로 120일 안 일정 6단계",
+ "checkedAt": "2026-12-24T08:18:47+09:00",
  "opened": [
   {
    "url": "https://highschool.gne.go.kr/s10/hsa/admission/processSchedule.do",
@@ -61,6 +61,46 @@
  "files": [],
  "lines": [
   {
+   "text": "(전국 모집 - 경남자영고, 경남정보고, 경남항공고, 경남해양과학고, 김해건설공고) | 2026. 11. 20.(금)",
+   "dates": [
+    "2026-11-20"
+   ],
+   "words": [
+    "모집"
+   ],
+   "src": "https://highschool.gne.go.kr/s10/hsa/admission/processSchedule.do"
+  },
+  {
+   "text": "(전국 모집 - 경남자영고, 경남정보고, 경남항공고, 경남해양과학고, 김해건설공고) | - 11. 24.(화)",
+   "dates": [
+    "2026-11-24"
+   ],
+   "words": [
+    "모집"
+   ],
+   "src": "https://highschool.gne.go.kr/s10/hsa/admission/processSchedule.do"
+  },
+  {
+   "text": "태봉고, (전국 모집 - 간디고, 지리산고, 합천평화고) | 2026. 11. 27.(금)",
+   "dates": [
+    "2026-11-27"
+   ],
+   "words": [
+    "모집"
+   ],
+   "src": "https://highschool.gne.go.kr/s10/hsa/admission/processSchedule.do"
+  },
+  {
+   "text": "태봉고, (전국 모집 - 간디고, 지리산고, 합천평화고) | - 12. 1.(화)",
+   "dates": [
+    "2026-12-01"
+   ],
+   "words": [
+    "모집"
+   ],
+   "src": "https://highschool.gne.go.kr/s10/hsa/admission/processSchedule.do"
+  },
+  {
    "text": "합격자 발표 | 2027. 1. 8.(금)",
    "dates": [
     "2027-01-08"
@@ -78,6 +118,26 @@
    "words": [
     "발표",
     "배정"
+   ],
+   "src": "https://highschool.gne.go.kr/s10/hsa/admission/processSchedule.do"
+  },
+  {
+   "text": "추가모집 미달학교 | 2027. 1. 25.(월)",
+   "dates": [
+    "2027-01-25"
+   ],
+   "words": [
+    "모집"
+   ],
+   "src": "https://highschool.gne.go.kr/s10/hsa/admission/processSchedule.do"
+  },
+  {
+   "text": "추가모집 미달학교 | - 5. 21.(금)",
+   "dates": [
+    "2027-05-21"
+   ],
+   "words": [
+    "모집"
    ],
    "src": "https://highschool.gne.go.kr/s10/hsa/admission/processSchedule.do"
   }

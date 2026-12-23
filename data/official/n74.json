@@ -1,8 +1,8 @@
 {
  "id": "n74",
  "org": "부산 고입",
- "what": "앞으로 120일 안 일정 5단계",
- "checkedAt": "2026-12-23T23:38:38+09:00",
+ "what": "앞으로 120일 안 일정 7단계",
+ "checkedAt": "2026-12-24T08:17:42+09:00",
  "opened": [
   {
    "url": "https://home.pen.go.kr/hischool/cm/cntnts/cntntsView.do?mi=12453&cntntsId=1853",
@@ -50,7 +50,18 @@
   }
  ],
  "files": [],
- "lines": [],
- "status": "found-no-dates",
+ "lines": [
+  {
+   "text": "'27.2.10.(수) ~2.26.(금), 학교 자체 계획에 의거 모집, 수시 모집",
+   "dates": [
+    "2027-02-26"
+   ],
+   "words": [
+    "모집"
+   ],
+   "src": "https://home.pen.go.kr/hischool/cm/cntnts/cntntsView.do?mi=12453&cntntsId=1853"
+  }
+ ],
+ "status": "dates",
  "route": 1
 }

@@ -2,7 +2,7 @@
  "id": "n31",
  "org": "충남대학교 과학영재교육원",
  "what": "공식 공고(경로 대장)",
- "checkedAt": "2026-12-23T14:15:11+09:00",
+ "checkedAt": "2026-12-23T23:39:24+09:00",
  "opened": [
   {
    "url": "https://gifted.cnu.ac.kr/gifted/program/selection.do",
@@ -62,10 +62,8 @@
   {
    "url": "https://gifted.cnu.ac.kr/gifted/program/selection.do?mode=download2&articleNo=600745&attachNo=510883",
    "name": "1차 전형_관찰전형 홈페이지 공지_2027.pdf",
-   "status": "ok",
-   "type": "pdf",
-   "bytes": 911664,
-   "sha1": "691c71bc4a85"
+   "status": "error",
+   "error": "HTTPSConnectionPool(host='gifted.cnu.ac.kr', port=443): Read timed out. (read timeout=30)"
   },
   {
    "url": "https://gifted.cnu.ac.kr/gifted/program/selection.do?mode=download2&articleNo=594580&attachNo=503137",
@@ -183,28 +181,6 @@
     "합격"
    ],
    "src": "https://gifted.cnu.ac.kr/gifted/program/selection.do?mode=view&articleNo=600745&article.offset=0&articleLimit=10"
-  },
-  {
-   "text": "1. 관찰전형 일시 : 2026. 10. 24.(토) 10:30 ~ 12:30 [ * 입·퇴실시간 포함]",
-   "dates": [
-    "2026-10-24"
-   ],
-   "words": [
-    "전형"
-   ],
-   "src": "https://gifted.cnu.ac.kr/gifted/program/selection.do?mode=download2&articleNo=600745&attachNo=510883"
-  },
-  {
-   "text": "- 1차 전형 합격자 발표 : 2026. 11. 6.(금) 18:00 이후,",
-   "dates": [
-    "2026-11-06"
-   ],
-   "words": [
-    "전형",
-    "발표",
-    "합격"
-   ],
-   "src": "https://gifted.cnu.ac.kr/gifted/program/selection.do?mode=download2&articleNo=600745&attachNo=510883"
   },
   {
    "text": "지원자 | 2026. 9. 17.(목) 10:00",
@@ -725,6 +701,27 @@
    ],
    "words": [
     "전형"
+   ],
+   "src": "https://gifted.cnu.ac.kr/gifted/program/selection.do?mode=download2&articleNo=594580&attachNo=503138"
+  },
+  {
+   "text": "- 면접전형 안내(공지예정일): 2026. 11. 6.(금) 18:00 이후",
+   "dates": [
+    "2026-11-06"
+   ],
+   "words": [
+    "전형",
+    "면접"
+   ],
+   "src": "https://gifted.cnu.ac.kr/gifted/program/selection.do?mode=download2&articleNo=594580&attachNo=503138"
+  },
+  {
+   "text": "수험번호가 기재된 수험표는 2026. 10. 12.(월) 18:00 이후 GED(https://ged.kedi.re.kr) ‘나의 지원보기’에서 출력",
+   "dates": [
+    "2026-10-12"
+   ],
+   "words": [
+    "지원"
    ],
    "src": "https://gifted.cnu.ac.kr/gifted/program/selection.do?mode=download2&articleNo=594580&attachNo=503138"
   }

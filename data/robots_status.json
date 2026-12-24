@@ -1,5 +1,5 @@
 {
-"checkedAt": "2026-12-23T19:06+09:00",
+"checkedAt": "2026-12-24T12:27+09:00",
 "ua": "ipsi-data-bot/1.0 (+https://github.com/ipsinote/ipsi-data; public admission notice dates)",
 "tokens": {
 "main": [
@@ -14,28 +14,33 @@
 },
 "note": "공식 누리집 robots 판정(우리 이름·* 규칙만) — 판정 도구 ipsi-site tools/robots_allow.py · 규칙 scripts/robots_status.py 머리말",
 "summary": {
-"ambiguous": 8,
-"denied": 3,
-"html": 18,
+"denied": 1,
+"html": 17,
 "none": 30,
-"rules": 158,
-"unreachable": 55,
-"hosts": 272
+"rules": 186,
+"unreachable": 47,
+"hosts": 281
 },
 "hosts": {
 "http://dongbu.ice.go.kr": {
-"at": "2026-12-23T19:01+09:00",
+"at": "2026-12-24T12:23+09:00",
 "http": 200,
-"sha": "2a849da1",
+"sha": "3b579ef7",
 "bytes": 68,
-"kind": "ambiguous",
-"blockAt": "2026-12-23",
+"kind": "rules",
+"star": [
+[
+0,
+"/"
+]
+],
+"blockAt": "2026-12-24",
 "from": [
 "targets"
 ]
 },
 "http://gbgt.daegu.ac.kr": {
-"at": "2026-12-23T19:01+09:00",
+"at": "2026-12-24T12:23+09:00",
 "http": 200,
 "sha": "d2fde952",
 "bytes": 172,
@@ -62,13 +67,13 @@
 "/views/member/"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "targets"
 ]
 },
 "http://gbit.daegu.ac.kr": {
-"at": "2026-12-23T19:01+09:00",
+"at": "2026-12-24T12:23+09:00",
 "http": 200,
 "sha": "576e330f",
 "bytes": 179,
@@ -95,13 +100,21 @@
 "/views/member/"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "targets"
 ]
 },
+"http://m.ggg.hs.kr": {
+"at": "2026-12-24T12:23+09:00",
+"http": 404,
+"kind": "none",
+"from": [
+"sources"
+]
+},
 "http://seit.kr": {
-"at": "2026-12-23T19:01+09:00",
+"at": "2026-12-24T12:23+09:00",
 "http": 200,
 "final": "http://errdoc.gabia.io/404.html",
 "sha": "775e0ce0",
@@ -112,7 +125,7 @@
 ]
 },
 "http://www.cnfl.cnehs.kr": {
-"at": "2026-12-23T19:01+09:00",
+"at": "2026-12-24T12:23+09:00",
 "http": 200,
 "sha": "d8cfb862",
 "bytes": 36,
@@ -123,14 +136,14 @@
 "/boardCnts/"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "sources",
 "targets"
 ]
 },
 "http://www.cnsh.cnehs.kr": {
-"at": "2026-12-23T19:01+09:00",
+"at": "2026-12-24T12:23+09:00",
 "http": 200,
 "sha": "d8cfb862",
 "bytes": 36,
@@ -141,13 +154,13 @@
 "/boardCnts/"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "sources"
 ]
 },
 "http://www.hcu.hs.kr": {
-"at": "2026-12-23T19:01+09:00",
+"at": "2026-12-24T12:23+09:00",
 "http": 200,
 "sha": "aeae703f",
 "bytes": 149,
@@ -158,7 +171,7 @@
 ]
 },
 "https://adm-u.postech.ac.kr": {
-"at": "2026-12-23T19:01+09:00",
+"at": "2026-12-24T12:23+09:00",
 "http": 200,
 "sha": "ecb4e0f9",
 "bytes": 67,
@@ -173,14 +186,30 @@
 "/wp-admin/admin-ajax.php"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "hosts",
 "sources"
 ]
 },
+"https://adm-u.unist.ac.kr": {
+"at": "2026-12-24T12:23+09:00",
+"http": 200,
+"sha": "9dee4ada",
+"bytes": 123,
+"kind": "rules",
+"star": [
+[
+1,
+"/"
+]
+],
+"from": [
+"sources"
+]
+},
 "https://admission-sshs.info": {
-"at": "2026-12-23T19:01+09:00",
+"at": "2026-12-24T12:23+09:00",
 "http": 200,
 "sha": "8b0ea518",
 "bytes": 160,
@@ -207,13 +236,13 @@
 "/?mode*"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "sources"
 ]
 },
 "https://admission.catholic.ac.kr": {
-"at": "2026-12-23T19:01+09:00",
+"at": "2026-12-24T12:23+09:00",
 "http": "error",
 "kind": "unreachable",
 "error": "HTTPSConnectionPool(host='admission.catholic.ac.kr', port=443): Max retries exceeded with url: /robo",
@@ -222,7 +251,7 @@
 ]
 },
 "https://admission.cau.ac.kr": {
-"at": "2026-12-23T19:01+09:00",
+"at": "2026-12-24T12:23+09:00",
 "http": 200,
 "sha": "977175c3",
 "bytes": 691,
@@ -233,22 +262,22 @@
 "/"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "hosts",
 "sources"
 ]
 },
 "https://admission.cha.ac.kr": {
-"at": "2026-12-23T19:01+09:00",
-"http": 403,
-"kind": "denied",
+"at": "2026-12-24T12:23+09:00",
+"http": 503,
+"kind": "unreachable",
 "from": [
 "hosts"
 ]
 },
 "https://admission.csia.hs.kr": {
-"at": "2026-12-23T19:01+09:00",
+"at": "2026-12-24T12:23+09:00",
 "http": 200,
 "sha": "469588aa",
 "bytes": 25,
@@ -259,7 +288,7 @@
 ]
 },
 "https://admission.dg1s.hs.kr": {
-"at": "2026-12-23T19:01+09:00",
+"at": "2026-12-24T12:23+09:00",
 "http": 404,
 "kind": "none",
 "from": [
@@ -269,15 +298,16 @@
 ]
 },
 "https://admission.eulji.ac.kr": {
-"at": "2026-12-23T19:01+09:00",
+"at": "2026-12-24T12:23+09:00",
 "http": 404,
 "kind": "none",
 "from": [
-"hosts"
+"hosts",
+"sources"
 ]
 },
 "https://admission.ewha.ac.kr": {
-"at": "2026-12-23T19:01+09:00",
+"at": "2026-12-24T12:23+09:00",
 "http": 200,
 "final": "http://admission.ewha.ac.kr/enter/doc/error404.asp",
 "sha": "0c0fc785",
@@ -289,7 +319,7 @@
 ]
 },
 "https://admission.gachon.ac.kr": {
-"at": "2026-12-23T19:01+09:00",
+"at": "2026-12-24T12:23+09:00",
 "http": "error",
 "kind": "unreachable",
 "error": "HTTPSConnectionPool(host='admission.gachon.ac.kr', port=443): Max retries exceeded with url: /robots",
@@ -299,7 +329,7 @@
 ]
 },
 "https://admission.hafs.hs.kr": {
-"at": "2026-12-23T19:01+09:00",
+"at": "2026-12-24T12:23+09:00",
 "http": 200,
 "sha": "073522e1",
 "bytes": 61,
@@ -312,7 +342,7 @@
 ]
 },
 "https://admission.inha.ac.kr": {
-"at": "2026-12-23T19:01+09:00",
+"at": "2026-12-24T12:23+09:00",
 "http": 200,
 "sha": "12e63375",
 "bytes": 2035,
@@ -323,10 +353,10 @@
 ]
 },
 "https://admission.jnu.ac.kr": {
-"at": "2026-12-23T19:01+09:00",
+"at": "2026-12-24T12:23+09:00",
 "http": "error",
 "kind": "unreachable",
-"error": "HTTPSConnectionPool(host='admission.jnu.ac.kr', port=443): Read timed out. (read timeout=15)",
+"error": "HTTPSConnectionPool(host='admission.jnu.ac.kr', port=443): Max retries exceeded with url: /robots.tx",
 "blockAt": "2026-12-18",
 "from": [
 "hosts",
@@ -334,17 +364,19 @@
 ]
 },
 "https://admission.kaist.ac.kr": {
-"at": "2026-12-23T19:01+09:00",
-"http": "error",
-"kind": "unreachable",
-"error": "HTTPSConnectionPool(host='admission.kaist.ac.kr', port=443): Max retries exceeded with url: /robots.",
+"at": "2026-12-24T12:23+09:00",
+"http": 200,
+"sha": "49ab31ef",
+"bytes": 125,
+"kind": "rules",
+"star": [],
 "from": [
 "hosts",
 "sources"
 ]
 },
 "https://admission.kangwon.ac.kr": {
-"at": "2026-12-23T19:01+09:00",
+"at": "2026-12-24T12:23+09:00",
 "http": 200,
 "sha": "be3e70fa",
 "bytes": 994,
@@ -451,14 +483,14 @@
 "/neibis-api/"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "hosts",
 "sources"
 ]
 },
 "https://admission.konkuk.ac.kr": {
-"at": "2026-12-23T19:01+09:00",
+"at": "2026-12-24T12:23+09:00",
 "http": 200,
 "sha": "67c6aba8",
 "bytes": 32,
@@ -469,13 +501,13 @@
 "/*/*Mngr"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "sources"
 ]
 },
 "https://admission.ksa.hs.kr": {
-"at": "2026-12-23T19:01+09:00",
+"at": "2026-12-24T12:23+09:00",
 "http": "error",
 "kind": "unreachable",
 "error": "HTTPSConnectionPool(host='admission.ksa.hs.kr', port=443): Max retries exceeded with url: /robots.tx",
@@ -485,7 +517,7 @@
 ]
 },
 "https://admission.skku.edu": {
-"at": "2026-12-23T19:01+09:00",
+"at": "2026-12-24T12:23+09:00",
 "http": 503,
 "kind": "unreachable",
 "from": [
@@ -494,7 +526,7 @@
 ]
 },
 "https://admission.snu.ac.kr": {
-"at": "2026-12-23T19:01+09:00",
+"at": "2026-12-24T12:23+09:00",
 "http": 200,
 "sha": "550f010f",
 "bytes": 1791,
@@ -511,7 +543,7 @@
 ]
 },
 "https://admission.snue.ac.kr": {
-"at": "2026-12-23T19:01+09:00",
+"at": "2026-12-24T12:23+09:00",
 "http": 200,
 "sha": "c3969572",
 "bytes": 1384,
@@ -521,7 +553,7 @@
 ]
 },
 "https://admission.sogang.ac.kr": {
-"at": "2026-12-23T19:01+09:00",
+"at": "2026-12-24T12:24+09:00",
 "http": "error",
 "kind": "unreachable",
 "error": "HTTPSConnectionPool(host='admission.sogang.ac.kr', port=443): Max retries exceeded with url: /robots",
@@ -529,8 +561,16 @@
 "sources"
 ]
 },
+"https://admission.sookmyung.ac.kr": {
+"at": "2026-12-24T12:24+09:00",
+"http": 500,
+"kind": "unreachable",
+"from": [
+"sources"
+]
+},
 "https://admission.yonsei.ac.kr": {
-"at": "2026-12-23T19:01+09:00",
+"at": "2026-12-24T12:24+09:00",
 "http": 404,
 "kind": "none",
 "from": [
@@ -539,7 +579,7 @@
 ]
 },
 "https://adms.hufs.ac.kr": {
-"at": "2026-12-23T19:01+09:00",
+"at": "2026-12-24T12:24+09:00",
 "http": 200,
 "sha": "c30950a9",
 "bytes": 27,
@@ -550,22 +590,24 @@
 "/"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "sources"
 ]
 },
 "https://advising.snu.ac.kr": {
-"at": "2026-12-23T19:01+09:00",
-"http": "error",
-"kind": "unreachable",
-"error": "HTTPSConnectionPool(host='advising.snu.ac.kr', port=443): Max retries exceeded with url: /robots.txt",
+"at": "2026-12-24T12:24+09:00",
+"http": 200,
+"sha": "16ed329e",
+"bytes": 176,
+"kind": "rules",
+"star": [],
 "from": [
 "sources"
 ]
 },
 "https://alumni.hknu.ac.kr": {
-"at": "2026-12-23T19:01+09:00",
+"at": "2026-12-24T12:24+09:00",
 "http": 200,
 "sha": "10c3e5c1",
 "bytes": 6385,
@@ -575,7 +617,7 @@
 ]
 },
 "https://b-ingang.pen.go.kr": {
-"at": "2026-12-23T19:01+09:00",
+"at": "2026-12-24T12:24+09:00",
 "http": 200,
 "sha": "d805da1e",
 "bytes": 120,
@@ -592,7 +634,7 @@
 ]
 },
 "https://bdja-h.goesn.kr": {
-"at": "2026-12-23T19:01+09:00",
+"at": "2026-12-24T12:24+09:00",
 "http": 200,
 "sha": "4aa1eb21",
 "bytes": 162,
@@ -605,18 +647,19 @@
 ]
 },
 "https://bukbu.ice.go.kr": {
-"at": "2026-12-23T19:02+09:00",
+"at": "2026-12-24T12:24+09:00",
 "http": 200,
-"sha": "2a849da1",
-"bytes": 68,
-"kind": "html",
+"sha": "309ee8b9",
+"bytes": 412,
+"kind": "rules",
+"star": [],
 "from": [
 "hosts",
 "targets"
 ]
 },
 "https://cgesc.ajou.ac.kr": {
-"at": "2026-12-23T19:02+09:00",
+"at": "2026-12-24T12:24+09:00",
 "http": "error",
 "kind": "unreachable",
 "error": "HTTPSConnectionPool(host='cgesc.ajou.ac.kr', port=443): Max retries exceeded with url: /robots.txt (",
@@ -625,7 +668,7 @@
 ]
 },
 "https://chsl.cne.go.kr": {
-"at": "2026-12-23T19:02+09:00",
+"at": "2026-12-24T12:24+09:00",
 "http": 200,
 "sha": "a3f13c1d",
 "bytes": 60,
@@ -636,7 +679,7 @@
 ]
 },
 "https://clik.nanet.go.kr": {
-"at": "2026-12-23T19:02+09:00",
+"at": "2026-12-24T12:24+09:00",
 "http": 200,
 "sha": "c2d05dd9",
 "bytes": 72,
@@ -652,7 +695,7 @@
 ]
 },
 "https://csatcdn.kice.re.kr": {
-"at": "2026-12-23T19:02+09:00",
+"at": "2026-12-24T12:24+09:00",
 "http": 404,
 "kind": "none",
 "from": [
@@ -661,15 +704,16 @@
 ]
 },
 "https://csge.jnu.ac.kr": {
-"at": "2026-12-23T19:02+09:00",
-"http": 403,
-"kind": "denied",
+"at": "2026-12-24T12:24+09:00",
+"http": "error",
+"kind": "unreachable",
+"error": "HTTPSConnectionPool(host='csge.jnu.ac.kr', port=443): Max retries exceeded with url: /robots.txt (Ca",
 "from": [
 "hosts"
 ]
 },
 "https://csh-h.gne.go.kr": {
-"at": "2026-12-23T19:02+09:00",
+"at": "2026-12-24T12:24+09:00",
 "http": 200,
 "sha": "5578767f",
 "bytes": 702,
@@ -736,14 +780,14 @@
 "/*%EB%A7%88%EC%95%BD*"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "hosts",
 "sources"
 ]
 },
 "https://cstt.dge.go.kr": {
-"at": "2026-12-23T19:02+09:00",
+"at": "2026-12-24T12:24+09:00",
 "http": 200,
 "sha": "a8673ae9",
 "bytes": 484,
@@ -770,13 +814,13 @@
 "/*.do"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "hosts"
 ]
 },
 "https://cucocr.cje.ac.kr": {
-"at": "2026-12-23T19:02+09:00",
+"at": "2026-12-24T12:24+09:00",
 "http": "error",
 "kind": "unreachable",
 "error": "HTTPSConnectionPool(host='cucocr.cje.ac.kr', port=443): Max retries exceeded with url: /robots.txt (",
@@ -785,7 +829,7 @@
 ]
 },
 "https://curri.gyo6.net": {
-"at": "2026-12-23T19:02+09:00",
+"at": "2026-12-24T12:24+09:00",
 "http": 200,
 "sha": "aa1139dd",
 "bytes": 52,
@@ -796,7 +840,7 @@
 ]
 },
 "https://cwedu.gne.go.kr": {
-"at": "2026-12-23T19:02+09:00",
+"at": "2026-12-24T12:24+09:00",
 "http": 200,
 "sha": "79db538e",
 "bytes": 781,
@@ -867,14 +911,14 @@
 "/*%EB%A7%88%EC%95%BD*"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "hosts",
 "targets"
 ]
 },
 "https://daeil.or.kr": {
-"at": "2026-12-23T19:02+09:00",
+"at": "2026-12-24T12:24+09:00",
 "http": 200,
 "sha": "073522e1",
 "bytes": 61,
@@ -884,8 +928,53 @@
 "sources"
 ]
 },
+"https://daejeon.go.kr": {
+"at": "2026-12-24T12:24+09:00",
+"http": 200,
+"sha": "ade3ecfc",
+"bytes": 1241,
+"kind": "rules",
+"star": [
+[
+0,
+"/"
+],
+[
+0,
+"/RSA"
+],
+[
+0,
+"/drh/part/board"
+],
+[
+0,
+"/cmm/Download.do"
+],
+[
+1,
+"/english"
+],
+[
+1,
+"/japanese"
+],
+[
+1,
+"/chinese"
+],
+[
+1,
+"/drh"
+]
+],
+"blockAt": "2026-12-24",
+"from": [
+"sources"
+]
+},
 "https://daeseong.hs.kr": {
-"at": "2026-12-23T19:02+09:00",
+"at": "2026-12-24T12:24+09:00",
 "http": 404,
 "kind": "none",
 "from": [
@@ -895,7 +984,7 @@
 ]
 },
 "https://daewon.ms.kr": {
-"at": "2026-12-23T19:02+09:00",
+"at": "2026-12-24T12:24+09:00",
 "http": "error",
 "kind": "unreachable",
 "error": "HTTPSConnectionPool(host='daewon.ms.kr', port=443): Max retries exceeded with url: /robots.txt (Caus",
@@ -904,7 +993,7 @@
 ]
 },
 "https://dbedu.sen.go.kr": {
-"at": "2026-12-23T19:02+09:00",
+"at": "2026-12-24T12:24+09:00",
 "http": 200,
 "sha": "5e9447f2",
 "bytes": 339,
@@ -975,13 +1064,13 @@
 "/FUS/RE/"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "hosts"
 ]
 },
 "https://ddsciencehs.djsch.kr": {
-"at": "2026-12-23T19:02+09:00",
+"at": "2026-12-24T12:24+09:00",
 "http": 200,
 "sha": "0c5ef46c",
 "bytes": 117,
@@ -996,14 +1085,14 @@
 "/boardCnts/"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "hosts",
 "sources"
 ]
 },
 "https://dei.djsch.kr": {
-"at": "2026-12-23T19:02+09:00",
+"at": "2026-12-24T12:24+09:00",
 "http": 200,
 "sha": "0c5ef46c",
 "bytes": 117,
@@ -1018,14 +1107,14 @@
 "/boardCnts/"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "hosts",
 "targets"
 ]
 },
 "https://dgist.ac.kr": {
-"at": "2026-12-23T19:02+09:00",
+"at": "2026-12-24T12:24+09:00",
 "http": "error",
 "kind": "unreachable",
 "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
@@ -1035,7 +1124,7 @@
 ]
 },
 "https://djflhs.djsch.kr": {
-"at": "2026-12-23T19:02+09:00",
+"at": "2026-12-24T12:24+09:00",
 "http": 200,
 "sha": "0c5ef46c",
 "bytes": 117,
@@ -1050,7 +1139,7 @@
 "/boardCnts/"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "hosts",
 "sources",
@@ -1058,7 +1147,7 @@
 ]
 },
 "https://djshs.djsch.kr": {
-"at": "2026-12-23T19:02+09:00",
+"at": "2026-12-24T12:24+09:00",
 "http": 200,
 "sha": "0c5ef46c",
 "bytes": 117,
@@ -1073,24 +1162,30 @@
 "/boardCnts/"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "sources"
 ]
 },
 "https://dongbu.ice.go.kr": {
-"at": "2026-12-23T19:02+09:00",
+"at": "2026-12-24T12:24+09:00",
 "http": 200,
-"sha": "2a849da1",
+"sha": "3b579ef7",
 "bytes": 68,
-"kind": "ambiguous",
-"blockAt": "2026-12-23",
+"kind": "rules",
+"star": [
+[
+0,
+"/"
+]
+],
+"blockAt": "2026-12-24",
 "from": [
 "hosts"
 ]
 },
 "https://dongpyung.dge.es.kr": {
-"at": "2026-12-23T19:02+09:00",
+"at": "2026-12-24T12:24+09:00",
 "http": 200,
 "sha": "aa974429",
 "bytes": 375,
@@ -1153,14 +1248,14 @@
 "/*/lo/login/"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "hosts",
 "targets"
 ]
 },
 "https://dshs.dge.hs.kr": {
-"at": "2026-12-23T19:02+09:00",
+"at": "2026-12-24T12:24+09:00",
 "http": 200,
 "sha": "aa974429",
 "bytes": 375,
@@ -1223,13 +1318,13 @@
 "/*/lo/login/"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "sources"
 ]
 },
 "https://dswes.djsch.kr": {
-"at": "2026-12-23T19:02+09:00",
+"at": "2026-12-24T12:24+09:00",
 "http": 200,
 "sha": "0c5ef46c",
 "bytes": 117,
@@ -1244,14 +1339,14 @@
 "/boardCnts/"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "hosts",
 "targets"
 ]
 },
 "https://dwfl.hs.kr": {
-"at": "2026-12-23T19:02+09:00",
+"at": "2026-12-24T12:24+09:00",
 "http": 200,
 "sha": "073522e1",
 "bytes": 61,
@@ -1264,7 +1359,7 @@
 ]
 },
 "https://edu.ginue.ac.kr": {
-"at": "2026-12-23T19:02+09:00",
+"at": "2026-12-24T12:24+09:00",
 "http": 200,
 "sha": "14f0195a",
 "bytes": 194,
@@ -1275,7 +1370,7 @@
 ]
 },
 "https://eiec.kdi.re.kr": {
-"at": "2026-12-23T19:02+09:00",
+"at": "2026-12-24T12:24+09:00",
 "http": 200,
 "sha": "b3836c56",
 "bytes": 22,
@@ -1291,7 +1386,7 @@
 ]
 },
 "https://enews.sen.go.kr": {
-"at": "2026-12-23T19:02+09:00",
+"at": "2026-12-24T12:24+09:00",
 "http": 200,
 "sha": "cdb1740d",
 "bytes": 177,
@@ -1326,14 +1421,14 @@
 "/images/"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "hosts",
 "sources"
 ]
 },
 "https://ent.donga.ac.kr": {
-"at": "2026-12-23T19:02+09:00",
+"at": "2026-12-24T12:24+09:00",
 "http": 200,
 "sha": "8816d3a6",
 "bytes": 71,
@@ -1350,7 +1445,7 @@
 ]
 },
 "https://enter.bnue.ac.kr": {
-"at": "2026-12-23T19:02+09:00",
+"at": "2026-12-24T12:24+09:00",
 "http": 200,
 "sha": "c8700366",
 "bytes": 25,
@@ -1366,7 +1461,7 @@
 ]
 },
 "https://enter.jbnu.ac.kr": {
-"at": "2026-12-23T19:02+09:00",
+"at": "2026-12-24T12:24+09:00",
 "http": 200,
 "sha": "63657cbb",
 "bytes": 26,
@@ -1377,14 +1472,14 @@
 "/"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "hosts",
 "sources"
 ]
 },
 "https://enter.kku.ac.kr": {
-"at": "2026-12-23T19:02+09:00",
+"at": "2026-12-24T12:24+09:00",
 "http": 200,
 "sha": "2ab58ea4",
 "bytes": 56,
@@ -1399,14 +1494,14 @@
 "/briefing/"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "hosts",
 "sources"
 ]
 },
 "https://enter.yu.ac.kr": {
-"at": "2026-12-23T19:02+09:00",
+"at": "2026-12-24T12:24+09:00",
 "http": 200,
 "sha": "63657cbb",
 "bytes": 26,
@@ -1417,13 +1512,14 @@
 "/"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
-"hosts"
+"hosts",
+"sources"
 ]
 },
 "https://ewha-gfh.hs.kr": {
-"at": "2026-12-23T19:02+09:00",
+"at": "2026-12-24T12:24+09:00",
 "http": 200,
 "sha": "b8510ba6",
 "bytes": 526,
@@ -1454,7 +1550,7 @@
 "/bbs/link.php"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "hosts",
 "sources",
@@ -1462,7 +1558,7 @@
 ]
 },
 "https://friend.sen.go.kr": {
-"at": "2026-12-23T19:02+09:00",
+"at": "2026-12-24T12:24+09:00",
 "http": 200,
 "sha": "fcc20d78",
 "bytes": 36,
@@ -1473,13 +1569,13 @@
 "/program/"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "hosts"
 ]
 },
 "https://gasuwones.djsch.kr": {
-"at": "2026-12-23T19:02+09:00",
+"at": "2026-12-24T12:24+09:00",
 "http": 200,
 "sha": "0c5ef46c",
 "bytes": 117,
@@ -1494,14 +1590,14 @@
 "/boardCnts/"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "hosts",
 "targets"
 ]
 },
 "https://gbgt.daegu.ac.kr": {
-"at": "2026-12-23T19:02+09:00",
+"at": "2026-12-24T12:24+09:00",
 "http": 200,
 "sha": "d2fde952",
 "bytes": 172,
@@ -1528,13 +1624,13 @@
 "/views/member/"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "hosts"
 ]
 },
 "https://gbit.daegu.ac.kr": {
-"at": "2026-12-23T19:02+09:00",
+"at": "2026-12-24T12:24+09:00",
 "http": 200,
 "sha": "576e330f",
 "bytes": 179,
@@ -1561,13 +1657,13 @@
 "/views/member/"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "hosts"
 ]
 },
 "https://gbs-h.goeujb.kr": {
-"at": "2026-12-23T19:02+09:00",
+"at": "2026-12-24T12:24+09:00",
 "http": 200,
 "sha": "62923458",
 "bytes": 188,
@@ -1579,7 +1675,7 @@
 ]
 },
 "https://gen.jge.go.kr": {
-"at": "2026-12-23T19:02+09:00",
+"at": "2026-12-24T12:24+09:00",
 "http": 200,
 "sha": "592f48d9",
 "bytes": 100,
@@ -1602,13 +1698,13 @@
 "/static/html/comm/"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "hosts"
 ]
 },
 "https://gf.gwe.hs.kr": {
-"at": "2026-12-23T19:02+09:00",
+"at": "2026-12-24T12:24+09:00",
 "http": "error",
 "kind": "unreachable",
 "error": "HTTPSConnectionPool(host='gf.gwe.hs.kr', port=443): Max retries exceeded with url: /robots.txt (Caus",
@@ -1620,7 +1716,7 @@
 ]
 },
 "https://gice.gen.go.kr": {
-"at": "2026-12-23T19:02+09:00",
+"at": "2026-12-24T12:24+09:00",
 "http": 404,
 "kind": "none",
 "from": [
@@ -1628,7 +1724,7 @@
 ]
 },
 "https://gifted.cbnu.ac.kr": {
-"at": "2026-12-23T19:02+09:00",
+"at": "2026-12-24T12:24+09:00",
 "http": "error",
 "kind": "unreachable",
 "error": "HTTPSConnectionPool(host='gifted.cbnu.ac.kr', port=443): Max retries exceeded with url: /robots.txt ",
@@ -1637,17 +1733,52 @@
 ]
 },
 "https://gifted.cnu.ac.kr": {
-"at": "2026-12-23T19:02+09:00",
-"http": "error",
-"kind": "unreachable",
-"error": "HTTPSConnectionPool(host='gifted.cnu.ac.kr', port=443): Read timed out. (read timeout=15)",
-"blockAt": "2026-12-23",
+"at": "2026-12-24T12:24+09:00",
+"http": 200,
+"sha": "309bad70",
+"bytes": 150,
+"kind": "rules",
+"star": [
+[
+0,
+"/_at"
+],
+[
+0,
+"/_cu"
+],
+[
+0,
+"/_re"
+],
+[
+0,
+"/templ"
+],
+[
+0,
+"/new-t"
+],
+[
+0,
+"/backu"
+],
+[
+0,
+"/economic-b"
+],
+[
+1,
+"/"
+]
+],
+"blockAt": "2026-12-24",
 "from": [
 "hosts"
 ]
 },
 "https://gifted.dnue.ac.kr": {
-"at": "2026-12-23T19:02+09:00",
+"at": "2026-12-24T12:24+09:00",
 "http": 200,
 "final": "https://gifted.dnue.ac.kr/resources/Error/404.html",
 "sha": "b8481f2e",
@@ -1659,7 +1790,7 @@
 ]
 },
 "https://gifted.gachon.ac.kr": {
-"at": "2026-12-23T19:02+09:00",
+"at": "2026-12-24T12:24+09:00",
 "http": "error",
 "kind": "unreachable",
 "error": "HTTPSConnectionPool(host='gifted.gachon.ac.kr', port=443): Max retries exceeded with url: /robots.tx",
@@ -1668,7 +1799,7 @@
 ]
 },
 "https://gifted.gknu.ac.kr": {
-"at": "2026-12-23T19:02+09:00",
+"at": "2026-12-24T12:24+09:00",
 "http": 200,
 "sha": "1b3a5c26",
 "bytes": 25,
@@ -1680,7 +1811,7 @@
 ]
 },
 "https://gifted.gnue.ac.kr": {
-"at": "2026-12-23T19:02+09:00",
+"at": "2026-12-24T12:24+09:00",
 "http": 200,
 "sha": "5a35d7d9",
 "bytes": 21,
@@ -1696,7 +1827,7 @@
 ]
 },
 "https://gifted.jejunu.ac.kr": {
-"at": "2026-12-23T19:02+09:00",
+"at": "2026-12-24T12:24+09:00",
 "http": "error",
 "kind": "unreachable",
 "error": "HTTPSConnectionPool(host='gifted.jejunu.ac.kr', port=443): Max retries exceeded with url: /robots.tx",
@@ -1706,7 +1837,7 @@
 ]
 },
 "https://gifted.kongju.ac.kr": {
-"at": "2026-12-23T19:02+09:00",
+"at": "2026-12-24T12:24+09:00",
 "http": "error",
 "kind": "unreachable",
 "error": "HTTPSConnectionPool(host='gifted.kongju.ac.kr', port=443): Max retries exceeded with url: /robots.tx",
@@ -1715,7 +1846,7 @@
 ]
 },
 "https://gifted.pusan.ac.kr": {
-"at": "2026-12-23T19:02+09:00",
+"at": "2026-12-24T12:24+09:00",
 "http": 404,
 "kind": "none",
 "from": [
@@ -1724,7 +1855,7 @@
 ]
 },
 "https://gifted.ulsan.ac.kr": {
-"at": "2026-12-23T19:02+09:00",
+"at": "2026-12-24T12:24+09:00",
 "http": 404,
 "kind": "none",
 "from": [
@@ -1732,7 +1863,7 @@
 ]
 },
 "https://gifted1.kongju.ac.kr": {
-"at": "2026-12-23T19:02+09:00",
+"at": "2026-12-24T12:24+09:00",
 "http": 200,
 "sha": "c47ccf1a",
 "bytes": 24,
@@ -1744,7 +1875,7 @@
 ]
 },
 "https://go.hanyang.ac.kr": {
-"at": "2026-12-23T19:02+09:00",
+"at": "2026-12-24T12:24+09:00",
 "http": 200,
 "sha": "bd1f7d89",
 "bytes": 102,
@@ -1767,14 +1898,14 @@
 "/web/presentation/"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "hosts",
 "sources"
 ]
 },
 "https://go.pusan.ac.kr": {
-"at": "2026-12-23T19:02+09:00",
+"at": "2026-12-24T12:24+09:00",
 "http": 200,
 "sha": "99113084",
 "bytes": 61,
@@ -1786,7 +1917,7 @@
 ]
 },
 "https://goe.go.kr": {
-"at": "2026-12-23T19:02+09:00",
+"at": "2026-12-24T12:24+09:00",
 "http": 200,
 "sha": "8dd98dcd",
 "bytes": 52,
@@ -1801,13 +1932,13 @@
 "/search"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "sources"
 ]
 },
 "https://goedy.kr": {
-"at": "2026-12-23T19:02+09:00",
+"at": "2026-12-24T12:24+09:00",
 "http": 200,
 "sha": "4aa1eb21",
 "bytes": 162,
@@ -1819,7 +1950,7 @@
 ]
 },
 "https://gs-h.goesw.kr": {
-"at": "2026-12-23T19:02+09:00",
+"at": "2026-12-24T12:24+09:00",
 "http": 200,
 "sha": "71223282",
 "bytes": 169,
@@ -1831,7 +1962,7 @@
 ]
 },
 "https://gsa.jge.hs.kr": {
-"at": "2026-12-23T19:02+09:00",
+"at": "2026-12-24T12:24+09:00",
 "http": 200,
 "sha": "0f947204",
 "bytes": 50,
@@ -1846,14 +1977,14 @@
 "/member/"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "hosts",
 "sources"
 ]
 },
 "https://gshs-h.gne.go.kr": {
-"at": "2026-12-23T19:02+09:00",
+"at": "2026-12-24T12:24+09:00",
 "http": 200,
 "sha": "5578767f",
 "bytes": 702,
@@ -1920,7 +2051,7 @@
 "/*%EB%A7%88%EC%95%BD*"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "hosts",
 "sources",
@@ -1928,11 +2059,22 @@
 ]
 },
 "https://gwangcheol.jge.hs.kr": {
-"at": "2026-12-23T19:02+09:00",
-"http": "error",
-"kind": "unreachable",
-"error": "HTTPSConnectionPool(host='gwangcheol.jge.hs.kr', port=443): Max retries exceeded with url: /robots.t",
-"blockAt": "2026-12-23",
+"at": "2026-12-24T12:24+09:00",
+"http": 200,
+"sha": "3e3dfea4",
+"bytes": 56,
+"kind": "rules",
+"star": [
+[
+0,
+"/search/"
+],
+[
+0,
+"*/na/ntt/"
+]
+],
+"blockAt": "2026-12-24",
 "from": [
 "hosts",
 "sources",
@@ -1940,7 +2082,7 @@
 ]
 },
 "https://gwcce.gwe.go.kr": {
-"at": "2026-12-23T19:02+09:00",
+"at": "2026-12-24T12:24+09:00",
 "http": 200,
 "sha": "db895613",
 "bytes": 113,
@@ -1959,13 +2101,13 @@
 "/apple/"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "hosts"
 ]
 },
 "https://gwe.go.kr": {
-"at": "2026-12-23T19:02+09:00",
+"at": "2026-12-24T12:24+09:00",
 "http": "error",
 "kind": "unreachable",
 "error": "HTTPSConnectionPool(host='gwe.go.kr', port=443): Read timed out. (read timeout=15)",
@@ -1975,7 +2117,7 @@
 ]
 },
 "https://gwgned.gwe.go.kr": {
-"at": "2026-12-23T19:02+09:00",
+"at": "2026-12-24T12:24+09:00",
 "http": 200,
 "sha": "db895613",
 "bytes": 113,
@@ -1994,19 +2136,73 @@
 "/apple/"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "hosts",
 "targets"
 ]
 },
 "https://haneul.icehs.kr": {
-"at": "2026-12-23T19:02+09:00",
+"at": "2026-12-24T12:24+09:00",
 "http": 200,
-"sha": "20246313",
-"bytes": 77,
-"kind": "ambiguous",
-"blockAt": "2026-12-23",
+"sha": "c8f83538",
+"bytes": 391,
+"kind": "rules",
+"star": [
+[
+0,
+"/apple/"
+],
+[
+0,
+"/addon/"
+],
+[
+0,
+"/WEB-INF/"
+],
+[
+0,
+"/mobile/"
+],
+[
+0,
+"/board/"
+],
+[
+0,
+"/upload/"
+],
+[
+0,
+"/webfilter/"
+],
+[
+0,
+"/script/"
+],
+[
+0,
+"/login/"
+],
+[
+0,
+"/sub/"
+],
+[
+0,
+"/vod/"
+],
+[
+0,
+"/innorix/"
+],
+[
+0,
+"/search/"
+]
+],
+"blockAt": "2026-12-24",
 "from": [
 "hosts",
 "sources",
@@ -2014,7 +2210,7 @@
 ]
 },
 "https://hansol.dge.es.kr": {
-"at": "2026-12-23T19:02+09:00",
+"at": "2026-12-24T12:24+09:00",
 "http": 200,
 "sha": "aa974429",
 "bytes": 375,
@@ -2077,14 +2273,14 @@
 "/*/lo/login/"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "hosts",
 "targets"
 ]
 },
 "https://hansungsh.sen.hs.kr": {
-"at": "2026-12-23T19:02+09:00",
+"at": "2026-12-24T12:24+09:00",
 "http": 200,
 "sha": "7fd15edb",
 "bytes": 83,
@@ -2111,14 +2307,14 @@
 "*.css"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "hosts",
 "sources"
 ]
 },
 "https://highschool.gne.go.kr": {
-"at": "2026-12-23T19:02+09:00",
+"at": "2026-12-24T12:24+09:00",
 "http": 404,
 "kind": "none",
 "from": [
@@ -2128,7 +2324,7 @@
 ]
 },
 "https://hischoolgbe.kr": {
-"at": "2026-12-23T19:02+09:00",
+"at": "2026-12-24T12:24+09:00",
 "http": 404,
 "kind": "none",
 "from": [
@@ -2138,7 +2334,7 @@
 ]
 },
 "https://home.kosin.ac.kr": {
-"at": "2026-12-23T19:02+09:00",
+"at": "2026-12-24T12:24+09:00",
 "http": 200,
 "sha": "63657cbb",
 "bytes": 26,
@@ -2149,13 +2345,13 @@
 "/"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "hosts"
 ]
 },
 "https://home.pen.go.kr": {
-"at": "2026-12-23T19:02+09:00",
+"at": "2026-12-24T12:24+09:00",
 "http": 200,
 "sha": "9b259527",
 "bytes": 11490,
@@ -2478,7 +2674,7 @@
 "/*스웨디시*"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "hosts",
 "sources",
@@ -2486,9 +2682,9 @@
 ]
 },
 "https://hscredit.gwe.go.kr": {
-"at": "2026-12-23T19:02+09:00",
+"at": "2026-12-24T12:24+09:00",
 "http": 200,
-"sha": "7fdb9491",
+"sha": "7eaad52b",
 "bytes": 457,
 "kind": "html",
 "from": [
@@ -2496,7 +2692,7 @@
 ]
 },
 "https://hyfl.sen.hs.kr": {
-"at": "2026-12-23T19:02+09:00",
+"at": "2026-12-24T12:24+09:00",
 "http": 200,
 "sha": "7fd15edb",
 "bytes": 83,
@@ -2523,7 +2719,7 @@
 "*.css"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "hosts",
 "sources",
@@ -2531,12 +2727,66 @@
 ]
 },
 "https://i-science.icehs.kr": {
-"at": "2026-12-23T19:02+09:00",
+"at": "2026-12-24T12:24+09:00",
 "http": 200,
-"sha": "20246313",
-"bytes": 77,
-"kind": "ambiguous",
-"blockAt": "2026-12-23",
+"sha": "c8f83538",
+"bytes": 391,
+"kind": "rules",
+"star": [
+[
+0,
+"/apple/"
+],
+[
+0,
+"/addon/"
+],
+[
+0,
+"/WEB-INF/"
+],
+[
+0,
+"/mobile/"
+],
+[
+0,
+"/board/"
+],
+[
+0,
+"/upload/"
+],
+[
+0,
+"/webfilter/"
+],
+[
+0,
+"/script/"
+],
+[
+0,
+"/login/"
+],
+[
+0,
+"/sub/"
+],
+[
+0,
+"/vod/"
+],
+[
+0,
+"/innorix/"
+],
+[
+0,
+"/search/"
+]
+],
+"blockAt": "2026-12-24",
 "from": [
 "hosts",
 "sources",
@@ -2544,7 +2794,7 @@
 ]
 },
 "https://i.chosun.ac.kr": {
-"at": "2026-12-23T19:02+09:00",
+"at": "2026-12-24T12:24+09:00",
 "http": "error",
 "kind": "unreachable",
 "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
@@ -2554,18 +2804,72 @@
 ]
 },
 "https://iasa.icehs.kr": {
-"at": "2026-12-23T19:02+09:00",
+"at": "2026-12-24T12:24+09:00",
 "http": 200,
-"sha": "20246313",
-"bytes": 77,
-"kind": "ambiguous",
-"blockAt": "2026-12-23",
+"sha": "c8f83538",
+"bytes": 391,
+"kind": "rules",
+"star": [
+[
+0,
+"/apple/"
+],
+[
+0,
+"/addon/"
+],
+[
+0,
+"/WEB-INF/"
+],
+[
+0,
+"/mobile/"
+],
+[
+0,
+"/board/"
+],
+[
+0,
+"/upload/"
+],
+[
+0,
+"/webfilter/"
+],
+[
+0,
+"/script/"
+],
+[
+0,
+"/login/"
+],
+[
+0,
+"/sub/"
+],
+[
+0,
+"/vod/"
+],
+[
+0,
+"/innorix/"
+],
+[
+0,
+"/search/"
+]
+],
+"blockAt": "2026-12-24",
 "from": [
 "sources"
 ]
 },
 "https://ibsi.cu.ac.kr": {
-"at": "2026-12-23T19:02+09:00",
+"at": "2026-12-24T12:24+09:00",
 "http": 404,
 "kind": "none",
 "from": [
@@ -2574,7 +2878,7 @@
 ]
 },
 "https://ibsi.jejunu.ac.kr": {
-"at": "2026-12-23T19:02+09:00",
+"at": "2026-12-24T12:24+09:00",
 "http": 200,
 "sha": "4e33467d",
 "bytes": 245,
@@ -2585,14 +2889,14 @@
 "/"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "hosts",
 "sources"
 ]
 },
 "https://ibsi.yu.ac.kr": {
-"at": "2026-12-23T19:02+09:00",
+"at": "2026-12-24T12:24+09:00",
 "http": 200,
 "sha": "63657cbb",
 "bytes": 26,
@@ -2603,30 +2907,155 @@
 "/"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "hosts"
 ]
 },
 "https://ice.go.kr": {
-"at": "2026-12-23T19:03+09:00",
+"at": "2026-12-24T12:24+09:00",
 "http": 200,
-"sha": "20246313",
-"bytes": 77,
-"kind": "ambiguous",
-"blockAt": "2026-12-23",
+"final": "https://www.ice.go.kr/robots.txt",
+"sha": "29226834",
+"bytes": 635,
+"kind": "rules",
+"star": [
+[
+1,
+"/"
+],
+[
+0,
+"/common/"
+],
+[
+0,
+"/comm/"
+],
+[
+0,
+"/apple/"
+],
+[
+0,
+"/js/"
+],
+[
+0,
+"/images/"
+],
+[
+0,
+"/css/"
+],
+[
+0,
+"/upload/"
+],
+[
+0,
+"/log/"
+],
+[
+0,
+"/comm/"
+],
+[
+0,
+"/nice/"
+],
+[
+0,
+"/editor/"
+],
+[
+0,
+"/onepass/"
+],
+[
+0,
+"/search/"
+],
+[
+0,
+"/webfilter/"
+],
+[
+0,
+"/WEB-INF/"
+],
+[
+0,
+"/na/"
+]
+],
+"blockAt": "2026-12-24",
 "from": [
 "hosts",
 "targets"
 ]
 },
 "https://ijss.icehs.kr": {
-"at": "2026-12-23T19:03+09:00",
+"at": "2026-12-24T12:24+09:00",
 "http": 200,
-"sha": "20246313",
-"bytes": 77,
-"kind": "ambiguous",
-"blockAt": "2026-12-23",
+"sha": "c8f83538",
+"bytes": 391,
+"kind": "rules",
+"star": [
+[
+0,
+"/apple/"
+],
+[
+0,
+"/addon/"
+],
+[
+0,
+"/WEB-INF/"
+],
+[
+0,
+"/mobile/"
+],
+[
+0,
+"/board/"
+],
+[
+0,
+"/upload/"
+],
+[
+0,
+"/webfilter/"
+],
+[
+0,
+"/script/"
+],
+[
+0,
+"/login/"
+],
+[
+0,
+"/sub/"
+],
+[
+0,
+"/vod/"
+],
+[
+0,
+"/innorix/"
+],
+[
+0,
+"/search/"
+]
+],
+"blockAt": "2026-12-24",
 "from": [
 "hosts",
 "sources",
@@ -2634,7 +3063,7 @@
 ]
 },
 "https://iphak.inje.ac.kr": {
-"at": "2026-12-23T19:03+09:00",
+"at": "2026-12-24T12:24+09:00",
 "http": "error",
 "kind": "unreachable",
 "error": "HTTPSConnectionPool(host='iphak.inje.ac.kr', port=443): Max retries exceeded with url: /robots.txt (",
@@ -2644,7 +3073,7 @@
 ]
 },
 "https://iphak.khu.ac.kr": {
-"at": "2026-12-23T19:03+09:00",
+"at": "2026-12-24T12:24+09:00",
 "http": 200,
 "sha": "f597de00",
 "bytes": 101,
@@ -2659,13 +3088,13 @@
 "/"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "sources"
 ]
 },
 "https://iphak.ssu.ac.kr": {
-"at": "2026-12-23T19:03+09:00",
+"at": "2026-12-24T12:24+09:00",
 "http": 200,
 "sha": "459e410d",
 "bytes": 255,
@@ -2716,14 +3145,14 @@
 "/campus_tour"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "hosts",
 "sources"
 ]
 },
 "https://iphak.ulsan.ac.kr": {
-"at": "2026-12-23T19:03+09:00",
+"at": "2026-12-24T12:24+09:00",
 "http": 200,
 "final": "https://iphak.ulsan.ac.kr/common/deny.jsp",
 "sha": "ce4158ec",
@@ -2735,7 +3164,7 @@
 ]
 },
 "https://ipsi.catholic.ac.kr": {
-"at": "2026-12-23T19:03+09:00",
+"at": "2026-12-24T12:25+09:00",
 "http": 200,
 "sha": "63657cbb",
 "bytes": 26,
@@ -2746,41 +3175,50 @@
 "/"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "hosts",
 "sources"
 ]
 },
 "https://ipsi.cbnu.ac.kr": {
-"at": "2026-12-23T19:03+09:00",
-"http": 404,
-"kind": "none",
+"at": "2026-12-24T12:25+09:00",
+"http": "error",
+"kind": "unreachable",
+"error": "HTTPSConnectionPool(host='ipsi.cbnu.ac.kr', port=443): Max retries exceeded with url: /robots.txt (C",
 "from": [
 "sources"
 ]
 },
 "https://ipsi.chungbuk.ac.kr": {
-"at": "2026-12-23T19:03+09:00",
-"http": 404,
-"kind": "none",
+"at": "2026-12-24T12:25+09:00",
+"http": "error",
+"kind": "unreachable",
+"error": "HTTPSConnectionPool(host='ipsi.chungbuk.ac.kr', port=443): Max retries exceeded with url: /robots.tx",
 "from": [
 "hosts",
 "sources"
 ]
 },
 "https://ipsi.cku.ac.kr": {
-"at": "2026-12-23T19:03+09:00",
-"http": "error",
-"kind": "unreachable",
-"error": "HTTPSConnectionPool(host='ipsi.cku.ac.kr', port=443): Max retries exceeded with url: /robots.txt (Ca",
+"at": "2026-12-24T12:25+09:00",
+"http": 200,
+"sha": "a5794bc1",
+"bytes": 23,
+"kind": "rules",
+"star": [
+[
+1,
+"/"
+]
+],
 "from": [
 "hosts",
 "sources"
 ]
 },
 "https://ipsi.cnu.ac.kr": {
-"at": "2026-12-23T19:03+09:00",
+"at": "2026-12-24T12:25+09:00",
 "http": 200,
 "sha": "6940a01b",
 "bytes": 52,
@@ -2795,14 +3233,14 @@
 "/_hamTool/"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "hosts",
 "sources"
 ]
 },
 "https://ipsi.dankook.ac.kr": {
-"at": "2026-12-23T19:03+09:00",
+"at": "2026-12-24T12:25+09:00",
 "http": 404,
 "kind": "none",
 "from": [
@@ -2811,16 +3249,17 @@
 ]
 },
 "https://ipsi.dongguk.ac.kr": {
-"at": "2026-12-23T19:03+09:00",
+"at": "2026-12-24T12:25+09:00",
 "http": "error",
 "kind": "unreachable",
 "error": "HTTPSConnectionPool(host='ipsi.dongguk.ac.kr', port=443): Max retries exceeded with url: /robots.txt",
 "from": [
-"hosts"
+"hosts",
+"sources"
 ]
 },
 "https://ipsi.dongguk.edu": {
-"at": "2026-12-23T19:03+09:00",
+"at": "2026-12-24T12:25+09:00",
 "http": 200,
 "final": "https://ipsi.dongguk.edu/error/error404.html",
 "sha": "c5e94fdf",
@@ -2831,7 +3270,7 @@
 ]
 },
 "https://ipsi.kmu.ac.kr": {
-"at": "2026-12-23T19:03+09:00",
+"at": "2026-12-24T12:25+09:00",
 "http": "error",
 "kind": "unreachable",
 "error": "HTTPSConnectionPool(host='ipsi.kmu.ac.kr', port=443): Max retries exceeded with url: /robots.txt (Ca",
@@ -2840,7 +3279,7 @@
 ]
 },
 "https://ipsi.konyang.ac.kr": {
-"at": "2026-12-23T19:03+09:00",
+"at": "2026-12-24T12:25+09:00",
 "http": "error",
 "kind": "unreachable",
 "error": "HTTPSConnectionPool(host='ipsi.konyang.ac.kr', port=443): Max retries exceeded with url: /robots.txt",
@@ -2851,7 +3290,7 @@
 ]
 },
 "https://ipsi.sch.ac.kr": {
-"at": "2026-12-23T19:03+09:00",
+"at": "2026-12-24T12:25+09:00",
 "http": 200,
 "sha": "c30950a9",
 "bytes": 27,
@@ -2862,14 +3301,14 @@
 "/"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "hosts",
 "sources"
 ]
 },
 "https://ipsi.sen.go.kr": {
-"at": "2026-12-23T19:03+09:00",
+"at": "2026-12-24T12:25+09:00",
 "http": 200,
 "sha": "5a35d7d9",
 "bytes": 21,
@@ -2885,7 +3324,7 @@
 ]
 },
 "https://ipsi.wku.ac.kr": {
-"at": "2026-12-23T19:03+09:00",
+"at": "2026-12-24T12:25+09:00",
 "http": 200,
 "sha": "63657cbb",
 "bytes": 26,
@@ -2896,14 +3335,14 @@
 "/"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "hosts",
 "sources"
 ]
 },
 "https://ipsi.yu.ac.kr": {
-"at": "2026-12-23T19:03+09:00",
+"at": "2026-12-24T12:25+09:00",
 "http": "error",
 "kind": "unreachable",
 "error": "HTTPSConnectionPool(host='ipsi.yu.ac.kr', port=443): Max retries exceeded with url: /robots.txt (Cau",
@@ -2912,7 +3351,7 @@
 ]
 },
 "https://ipsi1.knu.ac.kr": {
-"at": "2026-12-23T19:03+09:00",
+"at": "2026-12-24T12:25+09:00",
 "http": 404,
 "kind": "none",
 "from": [
@@ -2920,7 +3359,7 @@
 ]
 },
 "https://jinhak.cne.go.kr": {
-"at": "2026-12-23T19:03+09:00",
+"at": "2026-12-24T12:25+09:00",
 "http": 200,
 "sha": "d5b452a4",
 "bytes": 345,
@@ -2931,17 +3370,15 @@
 ]
 },
 "https://jinhak.gwe.go.kr": {
-"at": "2026-12-23T19:03+09:00",
-"http": 200,
-"sha": "29b9999c",
-"bytes": 459,
-"kind": "html",
+"at": "2026-12-24T12:25+09:00",
+"http": 404,
+"kind": "none",
 "from": [
 "hosts"
 ]
 },
 "https://jinhak.sen.go.kr": {
-"at": "2026-12-23T19:03+09:00",
+"at": "2026-12-24T12:25+09:00",
 "http": 200,
 "sha": "5a35d7d9",
 "bytes": 21,
@@ -2958,8 +3395,18 @@
 "targets"
 ]
 },
+"https://jinhakai.pen.go.kr": {
+"at": "2026-12-24T12:25+09:00",
+"http": 200,
+"sha": "d792b36a",
+"bytes": 3365,
+"kind": "html",
+"from": [
+"sources"
+]
+},
 "https://jjedu.gne.go.kr": {
-"at": "2026-12-23T19:03+09:00",
+"at": "2026-12-24T12:25+09:00",
 "http": 200,
 "sha": "79db538e",
 "bytes": 781,
@@ -3030,14 +3477,14 @@
 "/*%EB%A7%88%EC%95%BD*"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "hosts",
 "targets"
 ]
 },
 "https://jnucsge.gidea.co.kr": {
-"at": "2026-12-23T19:03+09:00",
+"at": "2026-12-24T12:25+09:00",
 "http": 404,
 "final": "https://www.gidea.co.kr/include/message/error404.action",
 "kind": "none",
@@ -3046,7 +3493,7 @@
 ]
 },
 "https://kangwon-sh.gwe.hs.kr": {
-"at": "2026-12-23T19:03+09:00",
+"at": "2026-12-24T12:25+09:00",
 "http": "error",
 "kind": "unreachable",
 "error": "HTTPSConnectionPool(host='kangwon-sh.gwe.hs.kr', port=443): Max retries exceeded with url: /robots.t",
@@ -3058,7 +3505,7 @@
 ]
 },
 "https://kcue.or.kr": {
-"at": "2026-12-23T19:03+09:00",
+"at": "2026-12-24T12:25+09:00",
 "http": 404,
 "kind": "none",
 "from": [
@@ -3067,7 +3514,7 @@
 ]
 },
 "https://kdca.go.kr": {
-"at": "2026-12-23T19:03+09:00",
+"at": "2026-12-24T12:25+09:00",
 "http": 200,
 "sha": "f651394a",
 "bytes": 33,
@@ -3078,13 +3525,13 @@
 "/search.do"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "hosts"
 ]
 },
 "https://kr.object.gov-ncloudstorage.com": {
-"at": "2026-12-23T19:03+09:00",
+"at": "2026-12-24T12:25+09:00",
 "http": 404,
 "kind": "none",
 "from": [
@@ -3092,18 +3539,29 @@
 ]
 },
 "https://kred.jne.go.kr": {
-"at": "2026-12-23T19:03+09:00",
-"http": "error",
-"kind": "unreachable",
-"error": "HTTPSConnectionPool(host='kred.jne.go.kr', port=443): Max retries exceeded with url: /robots.txt (Ca",
-"blockAt": "2026-12-23",
+"at": "2026-12-24T12:25+09:00",
+"http": 200,
+"sha": "3e3dfea4",
+"bytes": 56,
+"kind": "rules",
+"star": [
+[
+0,
+"/search/"
+],
+[
+0,
+"*/na/ntt/"
+]
+],
+"blockAt": "2026-12-24",
 "from": [
 "hosts",
 "targets"
 ]
 },
 "https://ksa.hs.kr": {
-"at": "2026-12-23T19:03+09:00",
+"at": "2026-12-24T12:25+09:00",
 "http": 404,
 "kind": "none",
 "from": [
@@ -3111,7 +3569,7 @@
 ]
 },
 "https://kwthe.gwe.go.kr": {
-"at": "2026-12-23T19:03+09:00",
+"at": "2026-12-24T12:25+09:00",
 "http": 200,
 "sha": "db895613",
 "bytes": 113,
@@ -3130,14 +3588,25 @@
 "/apple/"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "hosts",
 "targets"
 ]
 },
+"https://lifelong.kookje.ac.kr": {
+"at": "2026-12-24T12:25+09:00",
+"http": 200,
+"sha": "4f4bf662",
+"bytes": 266,
+"kind": "rules",
+"star": [],
+"from": [
+"sources"
+]
+},
 "https://m.academyinfo.go.kr": {
-"at": "2026-12-23T19:03+09:00",
+"at": "2026-12-24T12:25+09:00",
 "http": 200,
 "final": "https://m.academyinfo.go.kr/error/notice.html",
 "sha": "a73fc72a",
@@ -3148,7 +3617,7 @@
 ]
 },
 "https://m.korea.kr": {
-"at": "2026-12-23T19:03+09:00",
+"at": "2026-12-24T12:25+09:00",
 "http": 200,
 "sha": "30105b12",
 "bytes": 390,
@@ -3167,14 +3636,14 @@
 "/fcatalog/access/ecatalogs.jsp"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "hosts",
 "sources"
 ]
 },
 "https://mdfh.or.kr": {
-"at": "2026-12-23T19:03+09:00",
+"at": "2026-12-24T12:25+09:00",
 "http": "error",
 "kind": "unreachable",
 "error": "HTTPSConnectionPool(host='mdfh.or.kr', port=443): Max retries exceeded with url: /robots.txt (Caused",
@@ -3183,7 +3652,7 @@
 ]
 },
 "https://mediahub.seoul.go.kr": {
-"at": "2026-12-23T19:03+09:00",
+"at": "2026-12-24T12:25+09:00",
 "http": 200,
 "sha": "5f08bca0",
 "bytes": 278,
@@ -3218,13 +3687,13 @@
 "/mediahub/search"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "hosts"
 ]
 },
 "https://mid.ebs.co.kr": {
-"at": "2026-12-23T19:03+09:00",
+"at": "2026-12-24T12:25+09:00",
 "http": 200,
 "sha": "774362a7",
 "bytes": 52,
@@ -3239,13 +3708,13 @@
 "/board/basic/view"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "sources"
 ]
 },
 "https://mods.go.kr": {
-"at": "2026-12-23T19:03+09:00",
+"at": "2026-12-24T12:25+09:00",
 "http": 200,
 "sha": "b97c35aa",
 "bytes": 109,
@@ -3256,13 +3725,13 @@
 "/ksows/wisenut/"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "hosts"
 ]
 },
 "https://moe.go.kr": {
-"at": "2026-12-23T19:03+09:00",
+"at": "2026-12-24T12:25+09:00",
 "http": 200,
 "sha": "911638e2",
 "bytes": 215,
@@ -3305,13 +3774,13 @@
 "/upload/synap/"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "hosts"
 ]
 },
 "https://more.goe.go.kr": {
-"at": "2026-12-23T19:03+09:00",
+"at": "2026-12-24T12:25+09:00",
 "http": 200,
 "sha": "18d59682",
 "bytes": 71,
@@ -3334,17 +3803,28 @@
 "/pbs*"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "hosts"
 ]
 },
 "https://mped.jne.go.kr": {
-"at": "2026-12-23T19:03+09:00",
-"http": "error",
-"kind": "unreachable",
-"error": "HTTPSConnectionPool(host='mped.jne.go.kr', port=443): Max retries exceeded with url: /robots.txt (Ca",
-"blockAt": "2026-12-23",
+"at": "2026-12-24T12:25+09:00",
+"http": 200,
+"sha": "3e3dfea4",
+"bytes": 56,
+"kind": "rules",
+"star": [
+[
+0,
+"/search/"
+],
+[
+0,
+"*/na/ntt/"
+]
+],
+"blockAt": "2026-12-24",
 "from": [
 "hosts",
 "sources",
@@ -3352,7 +3832,7 @@
 ]
 },
 "https://mse.snu.ac.kr": {
-"at": "2026-12-23T19:03+09:00",
+"at": "2026-12-24T12:25+09:00",
 "http": 200,
 "sha": "57a6c12d",
 "bytes": 316,
@@ -3375,13 +3855,13 @@
 "/*&e-page-"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "sources"
 ]
 },
 "https://nano.hallym.ac.kr": {
-"at": "2026-12-23T19:03+09:00",
+"at": "2026-12-24T12:25+09:00",
 "http": 200,
 "sha": "0276d2c1",
 "bytes": 116,
@@ -3404,13 +3884,13 @@
 "/*/rssList.do"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "sources"
 ]
 },
 "https://office.jbedu.kr": {
-"at": "2026-12-23T19:03+09:00",
+"at": "2026-12-24T12:25+09:00",
 "http": 200,
 "sha": "ea0ea286",
 "bytes": 108,
@@ -3425,13 +3905,13 @@
 "/_cmm/fileDownload/*"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "hosts"
 ]
 },
 "https://oku.korea.ac.kr": {
-"at": "2026-12-23T19:03+09:00",
+"at": "2026-12-24T12:25+09:00",
 "http": 200,
 "final": "https://oku.korea.ac.kr/error.html",
 "sha": "a7aa1fed",
@@ -3443,7 +3923,7 @@
 ]
 },
 "https://opinion.lawmaking.go.kr": {
-"at": "2026-12-23T19:03+09:00",
+"at": "2026-12-24T12:25+09:00",
 "http": 200,
 "sha": "2bc45af6",
 "bytes": 24,
@@ -3460,7 +3940,7 @@
 ]
 },
 "https://org.jje.go.kr": {
-"at": "2026-12-23T19:03+09:00",
+"at": "2026-12-24T12:25+09:00",
 "http": 200,
 "sha": "1a43d1cd",
 "bytes": 299,
@@ -3475,13 +3955,13 @@
 "/user"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "hosts"
 ]
 },
 "https://primary.ebs.co.kr": {
-"at": "2026-12-23T19:03+09:00",
+"at": "2026-12-24T12:25+09:00",
 "http": 200,
 "sha": "774362a7",
 "bytes": 52,
@@ -3496,13 +3976,13 @@
 "/board/basic/view"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "sources"
 ]
 },
 "https://samyook.jge.ms.kr": {
-"at": "2026-12-23T19:03+09:00",
+"at": "2026-12-24T12:25+09:00",
 "http": 200,
 "sha": "0f947204",
 "bytes": 50,
@@ -3517,7 +3997,7 @@
 "/member/"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "hosts",
 "sources",
@@ -3525,7 +4005,7 @@
 ]
 },
 "https://sanhak.hallym.ac.kr": {
-"at": "2026-12-23T19:03+09:00",
+"at": "2026-12-24T12:25+09:00",
 "http": 200,
 "sha": "0276d2c1",
 "bytes": 116,
@@ -3548,13 +4028,14 @@
 "/*/rssList.do"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
-"hosts"
+"hosts",
+"sources"
 ]
 },
 "https://sasa.sjeduhs.kr": {
-"at": "2026-12-23T19:03+09:00",
+"at": "2026-12-24T12:25+09:00",
 "http": "error",
 "kind": "unreachable",
 "error": "HTTPSConnectionPool(host='sasa.sjeduhs.kr', port=443): Max retries exceeded with url: /robots.txt (C",
@@ -3563,29 +4044,51 @@
 ]
 },
 "https://sced.jge.go.kr": {
-"at": "2026-12-23T19:03+09:00",
-"http": "error",
-"kind": "unreachable",
-"error": "HTTPSConnectionPool(host='sced.jge.go.kr', port=443): Max retries exceeded with url: /robots.txt (Ca",
-"blockAt": "2026-12-23",
+"at": "2026-12-24T12:25+09:00",
+"http": 200,
+"sha": "3e3dfea4",
+"bytes": 56,
+"kind": "rules",
+"star": [
+[
+0,
+"/search/"
+],
+[
+0,
+"*/na/ntt/"
+]
+],
+"blockAt": "2026-12-24",
 "from": [
 "hosts",
 "targets"
 ]
 },
 "https://sced.jne.go.kr": {
-"at": "2026-12-23T19:03+09:00",
-"http": "error",
-"kind": "unreachable",
-"error": "HTTPSConnectionPool(host='sced.jne.go.kr', port=443): Max retries exceeded with url: /robots.txt (Ca",
-"blockAt": "2026-12-23",
+"at": "2026-12-24T12:25+09:00",
+"http": 200,
+"sha": "3e3dfea4",
+"bytes": 56,
+"kind": "rules",
+"star": [
+[
+0,
+"/search/"
+],
+[
+0,
+"*/na/ntt/"
+]
+],
+"blockAt": "2026-12-24",
 "from": [
 "hosts",
 "targets"
 ]
 },
 "https://school.cbe.go.kr": {
-"at": "2026-12-23T19:03+09:00",
+"at": "2026-12-24T12:25+09:00",
 "http": 200,
 "sha": "786dc510",
 "bytes": 1474,
@@ -3618,7 +4121,7 @@
 ]
 ]
 },
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "hosts",
 "sources",
@@ -3626,7 +4129,7 @@
 ]
 },
 "https://school.gyo6.net": {
-"at": "2026-12-23T19:04+09:00",
+"at": "2026-12-24T12:25+09:00",
 "http": 200,
 "sha": "6e8a5ae2",
 "bytes": 282,
@@ -3637,7 +4140,7 @@
 "/"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "hosts",
 "sources",
@@ -3645,18 +4148,29 @@
 ]
 },
 "https://school.jbedu.kr": {
-"at": "2026-12-23T19:04+09:00",
-"http": "error",
-"kind": "unreachable",
-"error": "HTTPSConnectionPool(host='school.jbedu.kr', port=443): Max retries exceeded with url: /robots.txt (C",
-"blockAt": "2026-12-23",
+"at": "2026-12-24T12:25+09:00",
+"http": 200,
+"sha": "ea0ea286",
+"bytes": 108,
+"kind": "rules",
+"star": [
+[
+0,
+"/files/*"
+],
+[
+0,
+"/_cmm/fileDownload/*"
+]
+],
+"blockAt": "2026-12-24",
 "from": [
 "hosts",
 "sources"
 ]
 },
 "https://school.jje.go.kr": {
-"at": "2026-12-23T19:04+09:00",
+"at": "2026-12-24T12:25+09:00",
 "http": 200,
 "sha": "d2c63e4e",
 "bytes": 167,
@@ -3699,7 +4213,7 @@
 "/"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "hosts",
 "sources",
@@ -3707,7 +4221,7 @@
 ]
 },
 "https://school.use.go.kr": {
-"at": "2026-12-23T19:04+09:00",
+"at": "2026-12-24T12:25+09:00",
 "http": 200,
 "sha": "aeae703f",
 "bytes": 149,
@@ -3718,7 +4232,7 @@
 ]
 },
 "https://seigy.knu.ac.kr": {
-"at": "2026-12-23T19:04+09:00",
+"at": "2026-12-24T12:25+09:00",
 "http": 404,
 "kind": "none",
 "from": [
@@ -3727,7 +4241,7 @@
 ]
 },
 "https://seobu.jge.go.kr": {
-"at": "2026-12-23T19:04+09:00",
+"at": "2026-12-24T12:25+09:00",
 "http": 200,
 "sha": "f39d5508",
 "bytes": 52,
@@ -3742,13 +4256,13 @@
 "/member/"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "hosts"
 ]
 },
 "https://sghs.sen.hs.kr": {
-"at": "2026-12-23T19:04+09:00",
+"at": "2026-12-24T12:25+09:00",
 "http": 200,
 "sha": "7fd15edb",
 "bytes": 83,
@@ -3775,14 +4289,14 @@
 "*.css"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "sources",
 "targets"
 ]
 },
 "https://site.hanyang.ac.kr": {
-"at": "2026-12-23T19:04+09:00",
+"at": "2026-12-24T12:25+09:00",
 "http": 200,
 "sha": "cae6d1f8",
 "bytes": 882,
@@ -3847,14 +4361,14 @@
 ]
 ]
 },
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "hosts",
 "sources"
 ]
 },
 "https://sjsh.sen.hs.kr": {
-"at": "2026-12-23T19:04+09:00",
+"at": "2026-12-24T12:25+09:00",
 "http": 200,
 "sha": "7fd15edb",
 "bytes": 83,
@@ -3881,14 +4395,14 @@
 "*.css"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "hosts",
 "sources"
 ]
 },
 "https://skb.skku.edu": {
-"at": "2026-12-23T19:04+09:00",
+"at": "2026-12-24T12:25+09:00",
 "http": 200,
 "sha": "66e1cb49",
 "bytes": 64,
@@ -3899,7 +4413,7 @@
 ]
 },
 "https://slearn.seoul.go.kr": {
-"at": "2026-12-23T19:04+09:00",
+"at": "2026-12-24T12:25+09:00",
 "http": 200,
 "sha": "74d38ab1",
 "bytes": 177,
@@ -3918,13 +4432,13 @@
 "/front/"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "sources"
 ]
 },
 "https://snuarori.snu.ac.kr": {
-"at": "2026-12-23T19:04+09:00",
+"at": "2026-12-24T12:25+09:00",
 "http": 200,
 "sha": "65990256",
 "bytes": 23,
@@ -3941,7 +4455,7 @@
 ]
 },
 "https://ssei.sen.go.kr": {
-"at": "2026-12-23T19:04+09:00",
+"at": "2026-12-24T12:25+09:00",
 "http": 200,
 "sha": "22449607",
 "bytes": 439,
@@ -4008,14 +4522,14 @@
 "/*.js$"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "hosts",
 "targets"
 ]
 },
 "https://star.moe.go.kr": {
-"at": "2026-12-23T19:04+09:00",
+"at": "2026-12-24T12:25+09:00",
 "http": 200,
 "sha": "5a35d7d9",
 "bytes": 21,
@@ -4032,7 +4546,7 @@
 ]
 },
 "https://suningukje-m.gne.go.kr": {
-"at": "2026-12-23T19:04+09:00",
+"at": "2026-12-24T12:25+09:00",
 "http": 200,
 "sha": "5578767f",
 "bytes": 702,
@@ -4099,13 +4613,13 @@
 "/*%EB%A7%88%EC%95%BD*"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "hosts"
 ]
 },
 "https://use.go.kr": {
-"at": "2026-12-23T19:04+09:00",
+"at": "2026-12-24T12:25+09:00",
 "http": 400,
 "kind": "none",
 "from": [
@@ -4115,17 +4629,28 @@
 ]
 },
 "https://wded.jne.go.kr": {
-"at": "2026-12-23T19:04+09:00",
-"http": "error",
-"kind": "unreachable",
-"error": "HTTPSConnectionPool(host='wded.jne.go.kr', port=443): Max retries exceeded with url: /robots.txt (Ca",
-"blockAt": "2026-12-23",
+"at": "2026-12-24T12:25+09:00",
+"http": 200,
+"sha": "3e3dfea4",
+"bytes": 56,
+"kind": "rules",
+"star": [
+[
+0,
+"/search/"
+],
+[
+0,
+"*/na/ntt/"
+]
+],
+"blockAt": "2026-12-24",
 "from": [
 "hosts"
 ]
 },
 "https://wjgift.gwe.go.kr": {
-"at": "2026-12-23T19:04+09:00",
+"at": "2026-12-24T12:25+09:00",
 "http": 200,
 "sha": "db895613",
 "bytes": 113,
@@ -4144,24 +4669,17 @@
 "/apple/"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "hosts",
 "targets"
 ]
 },
 "https://www.academyinfo.go.kr": {
-"at": "2026-12-23T19:04+09:00",
-"http": 200,
-"sha": "7a54e2d5",
-"bytes": 26,
-"kind": "rules",
-"star": [
-[
-0,
-"/"
-]
-],
+"at": "2026-12-24T12:25+09:00",
+"http": "error",
+"kind": "unreachable",
+"error": "HTTPSConnectionPool(host='www.academyinfo.go.kr', port=443): Max retries exceeded with url: /robots.",
 "blockAt": "2026-12-23",
 "from": [
 "hosts",
@@ -4169,7 +4687,7 @@
 ]
 },
 "https://www.ansan.go.kr": {
-"at": "2026-12-23T19:04+09:00",
+"at": "2026-12-24T12:25+09:00",
 "http": 200,
 "sha": "8943ad27",
 "bytes": 22,
@@ -4185,7 +4703,7 @@
 ]
 },
 "https://www.bugil.hs.kr": {
-"at": "2026-12-23T19:04+09:00",
+"at": "2026-12-24T12:25+09:00",
 "http": 200,
 "sha": "c8b7d9a7",
 "bytes": 209,
@@ -4216,7 +4734,7 @@
 "/img/favicon.ico"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "hosts",
 "sources",
@@ -4224,7 +4742,7 @@
 ]
 },
 "https://www.career.go.kr": {
-"at": "2026-12-23T19:04+09:00",
+"at": "2026-12-24T12:25+09:00",
 "http": 200,
 "sha": "c9a5d1da",
 "bytes": 784,
@@ -4347,14 +4865,14 @@
 "/cnet/paper/"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "hosts",
 "sources"
 ]
 },
 "https://www.cbe.go.kr": {
-"at": "2026-12-23T19:04+09:00",
+"at": "2026-12-24T12:25+09:00",
 "http": 200,
 "sha": "7bc13474",
 "bytes": 457,
@@ -4437,7 +4955,7 @@
 "/WEB-INF/spconfig/"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "hosts",
 "sources",
@@ -4445,7 +4963,7 @@
 ]
 },
 "https://www.cbnse.go.kr": {
-"at": "2026-12-23T19:04+09:00",
+"at": "2026-12-24T12:25+09:00",
 "http": 200,
 "sha": "a7166ad7",
 "bytes": 390,
@@ -4456,22 +4974,29 @@
 "/"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "hosts"
 ]
 },
 "https://www.cku.ac.kr": {
-"at": "2026-12-23T19:04+09:00",
-"http": "error",
-"kind": "unreachable",
-"error": "HTTPSConnectionPool(host='www.cku.ac.kr', port=443): Max retries exceeded with url: /robots.txt (Cau",
+"at": "2026-12-24T12:25+09:00",
+"http": 200,
+"sha": "a5794bc1",
+"bytes": 23,
+"kind": "rules",
+"star": [
+[
+1,
+"/"
+]
+],
 "from": [
 "hosts"
 ]
 },
 "https://www.cncae.go.kr": {
-"at": "2026-12-23T19:04+09:00",
+"at": "2026-12-24T12:25+09:00",
 "http": "error",
 "kind": "unreachable",
 "error": "HTTPSConnectionPool(host='www.cncae.go.kr', port=443): Max retries exceeded with url: /robots.txt (C",
@@ -4482,7 +5007,7 @@
 ]
 },
 "https://www.cne.go.kr": {
-"at": "2026-12-23T19:04+09:00",
+"at": "2026-12-24T12:25+09:00",
 "http": 200,
 "sha": "25688aea",
 "bytes": 605,
@@ -4493,7 +5018,7 @@
 "/"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "hosts",
 "sources",
@@ -4501,7 +5026,7 @@
 ]
 },
 "https://www.cnfl.cnehs.kr": {
-"at": "2026-12-23T19:04+09:00",
+"at": "2026-12-24T12:26+09:00",
 "http": "error",
 "kind": "unreachable",
 "error": "HTTPSConnectionPool(host='www.cnfl.cnehs.kr', port=443): Max retries exceeded with url: /robots.txt ",
@@ -4510,7 +5035,7 @@
 ]
 },
 "https://www.cnsa.hs.kr": {
-"at": "2026-12-23T19:04+09:00",
+"at": "2026-12-24T12:26+09:00",
 "http": 200,
 "sha": "7a02e015",
 "bytes": 25,
@@ -4522,7 +5047,7 @@
 ]
 },
 "https://www.cnsh.cnehs.kr": {
-"at": "2026-12-23T19:04+09:00",
+"at": "2026-12-24T12:26+09:00",
 "http": "error",
 "kind": "unreachable",
 "error": "HTTPSConnectionPool(host='www.cnsh.cnehs.kr', port=443): Max retries exceeded with url: /robots.txt ",
@@ -4531,7 +5056,7 @@
 ]
 },
 "https://www.cue.ac.kr": {
-"at": "2026-12-23T19:04+09:00",
+"at": "2026-12-24T12:26+09:00",
 "http": "error",
 "kind": "unreachable",
 "error": "HTTPSConnectionPool(host='www.cue.ac.kr', port=443): Max retries exceeded with url: /robots.txt (Cau",
@@ -4540,7 +5065,7 @@
 ]
 },
 "https://www.data.go.kr": {
-"at": "2026-12-23T19:04+09:00",
+"at": "2026-12-24T12:26+09:00",
 "http": 200,
 "sha": "2620bcb4",
 "bytes": 177,
@@ -4552,7 +5077,7 @@
 ]
 },
 "https://www.dge.go.kr": {
-"at": "2026-12-23T19:04+09:00",
+"at": "2026-12-24T12:26+09:00",
 "http": 200,
 "sha": "aa974429",
 "bytes": 375,
@@ -4615,7 +5140,7 @@
 "/*/lo/login/"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "hosts",
 "sources",
@@ -4623,17 +5148,18 @@
 ]
 },
 "https://www.dgist.ac.kr": {
-"at": "2026-12-23T19:04+09:00",
+"at": "2026-12-24T12:26+09:00",
 "http": "error",
 "kind": "unreachable",
 "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
 "from": [
 "hosts",
+"sources",
 "targets"
 ]
 },
 "https://www.dgsbe.go.kr": {
-"at": "2026-12-23T19:04+09:00",
+"at": "2026-12-24T12:26+09:00",
 "http": "error",
 "kind": "unreachable",
 "error": "HTTPSConnectionPool(host='www.dgsbe.go.kr', port=443): Max retries exceeded with url: /robots.txt (C",
@@ -4642,7 +5168,7 @@
 ]
 },
 "https://www.djdbe.go.kr": {
-"at": "2026-12-23T19:04+09:00",
+"at": "2026-12-24T12:26+09:00",
 "http": "error",
 "kind": "unreachable",
 "error": "HTTPSConnectionPool(host='www.djdbe.go.kr', port=443): Max retries exceeded with url: /robots.txt (C",
@@ -4651,7 +5177,7 @@
 ]
 },
 "https://www.dongguk.edu": {
-"at": "2026-12-23T19:04+09:00",
+"at": "2026-12-24T12:26+09:00",
 "http": 200,
 "sha": "e12cd908",
 "bytes": 35,
@@ -4662,13 +5188,13 @@
 "/page/135/"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "sources"
 ]
 },
 "https://www.dshs.kr": {
-"at": "2026-12-23T19:04+09:00",
+"at": "2026-12-24T12:26+09:00",
 "http": 200,
 "sha": "ae1caac3",
 "bytes": 31,
@@ -4679,13 +5205,13 @@
 "/*?s="
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "sources"
 ]
 },
 "https://www.ebsi.co.kr": {
-"at": "2026-12-23T19:04+09:00",
+"at": "2026-12-24T12:26+09:00",
 "http": 200,
 "sha": "b21cc84d",
 "bytes": 257,
@@ -4736,13 +5262,13 @@
 "/support.ebs"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "sources"
 ]
 },
 "https://www.edurang.net": {
-"at": "2026-12-23T19:04+09:00",
+"at": "2026-12-24T12:26+09:00",
 "http": 200,
 "sha": "d308f289",
 "bytes": 131,
@@ -4761,7 +5287,7 @@
 "/ntt/"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "hosts",
 "sources",
@@ -4769,7 +5295,7 @@
 ]
 },
 "https://www.gbe.kr": {
-"at": "2026-12-23T19:04+09:00",
+"at": "2026-12-24T12:26+09:00",
 "http": 200,
 "sha": "a75c7baa",
 "bytes": 947,
@@ -4781,7 +5307,7 @@
 ]
 },
 "https://www.geig.ac.kr": {
-"at": "2026-12-23T19:04+09:00",
+"at": "2026-12-24T12:26+09:00",
 "http": 200,
 "sha": "d26976b1",
 "bytes": 412,
@@ -4860,13 +5386,13 @@
 "/"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "hosts"
 ]
 },
 "https://www.gifted.ac.kr": {
-"at": "2026-12-23T19:04+09:00",
+"at": "2026-12-24T12:26+09:00",
 "http": 404,
 "final": "https://www.gidea.co.kr/include/message/error404.action",
 "kind": "none",
@@ -4875,15 +5401,32 @@
 ]
 },
 "https://www.gise.kr": {
-"at": "2026-12-23T19:04+09:00",
+"at": "2026-12-24T12:26+09:00",
 "http": 404,
 "kind": "none",
 "from": [
 "hosts"
 ]
 },
+"https://www.gist.ac.kr": {
+"at": "2026-12-24T12:26+09:00",
+"http": 200,
+"sha": "f5139ea9",
+"bytes": 198,
+"kind": "rules",
+"star": [
+[
+0,
+"/"
+]
+],
+"blockAt": "2026-12-24",
+"from": [
+"sources"
+]
+},
 "https://www.gjue.ac.kr": {
-"at": "2026-12-23T19:05+09:00",
+"at": "2026-12-24T12:26+09:00",
 "http": 200,
 "sha": "88a8390d",
 "bytes": 28,
@@ -4894,13 +5437,13 @@
 "/"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "sources"
 ]
 },
 "https://www.gne.go.kr": {
-"at": "2026-12-23T19:05+09:00",
+"at": "2026-12-24T12:26+09:00",
 "http": 404,
 "kind": "none",
 "from": [
@@ -4909,7 +5452,7 @@
 ]
 },
 "https://www.gnu.ac.kr": {
-"at": "2026-12-23T19:05+09:00",
+"at": "2026-12-24T12:26+09:00",
 "http": 200,
 "sha": "e03ba971",
 "bytes": 443,
@@ -4980,14 +5523,14 @@
 "/main/cm/map/"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "hosts",
 "sources"
 ]
 },
 "https://www.goe.go.kr": {
-"at": "2026-12-23T19:05+09:00",
+"at": "2026-12-24T12:26+09:00",
 "http": 200,
 "sha": "8dd98dcd",
 "bytes": 52,
@@ -5002,7 +5545,7 @@
 "/search"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "hosts",
 "sources",
@@ -5010,7 +5553,7 @@
 ]
 },
 "https://www.goebc.kr": {
-"at": "2026-12-23T19:05+09:00",
+"at": "2026-12-24T12:26+09:00",
 "http": 200,
 "sha": "92a56657",
 "bytes": 189,
@@ -5021,7 +5564,7 @@
 ]
 },
 "https://www.goedy.kr": {
-"at": "2026-12-23T19:05+09:00",
+"at": "2026-12-24T12:26+09:00",
 "http": 200,
 "sha": "4aa1eb21",
 "bytes": 162,
@@ -5032,7 +5575,7 @@
 ]
 },
 "https://www.goesn.kr": {
-"at": "2026-12-23T19:05+09:00",
+"at": "2026-12-24T12:26+09:00",
 "http": 200,
 "sha": "4aa1eb21",
 "bytes": 162,
@@ -5044,7 +5587,7 @@
 ]
 },
 "https://www.goesw.kr": {
-"at": "2026-12-23T19:05+09:00",
+"at": "2026-12-24T12:26+09:00",
 "http": 200,
 "sha": "71223282",
 "bytes": 169,
@@ -5055,7 +5598,7 @@
 ]
 },
 "https://www.gokmu.ac.kr": {
-"at": "2026-12-23T19:05+09:00",
+"at": "2026-12-24T12:26+09:00",
 "http": 200,
 "sha": "74a613ca",
 "bytes": 27,
@@ -5066,14 +5609,14 @@
 "/"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "hosts",
 "sources"
 ]
 },
 "https://www.gwe.go.kr": {
-"at": "2026-12-23T19:05+09:00",
+"at": "2026-12-24T12:26+09:00",
 "http": "error",
 "kind": "unreachable",
 "error": "HTTPSConnectionPool(host='www.gwe.go.kr', port=443): Read timed out. (read timeout=15)",
@@ -5085,7 +5628,7 @@
 ]
 },
 "https://www.hallym.ac.kr": {
-"at": "2026-12-23T19:05+09:00",
+"at": "2026-12-24T12:26+09:00",
 "http": 200,
 "sha": "0276d2c1",
 "bytes": 116,
@@ -5108,13 +5651,13 @@
 "/*/rssList.do"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "hosts"
 ]
 },
 "https://www.hana.hs.kr": {
-"at": "2026-12-23T19:05+09:00",
+"at": "2026-12-24T12:26+09:00",
 "http": 404,
 "kind": "none",
 "from": [
@@ -5124,7 +5667,7 @@
 ]
 },
 "https://www.hcu.hs.kr": {
-"at": "2026-12-23T19:05+09:00",
+"at": "2026-12-24T12:26+09:00",
 "http": "error",
 "kind": "unreachable",
 "error": "HTTPSConnectionPool(host='www.hcu.hs.kr', port=443): Max retries exceeded with url: /robots.txt (Cau",
@@ -5133,7 +5676,7 @@
 ]
 },
 "https://www.hischool.go.kr": {
-"at": "2026-12-23T19:05+09:00",
+"at": "2026-12-24T12:26+09:00",
 "http": 200,
 "sha": "086733b0",
 "bytes": 121,
@@ -5144,13 +5687,13 @@
 "/"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "hosts"
 ]
 },
 "https://www.hischoolgbe.kr": {
-"at": "2026-12-23T19:05+09:00",
+"at": "2026-12-24T12:26+09:00",
 "http": 404,
 "kind": "none",
 "from": [
@@ -5159,7 +5702,7 @@
 ]
 },
 "https://www.hongik.ac.kr": {
-"at": "2026-12-23T19:05+09:00",
+"at": "2026-12-24T12:26+09:00",
 "http": 200,
 "sha": "50b07a46",
 "bytes": 784,
@@ -5194,14 +5737,14 @@
 "/_share/"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "hosts",
 "sources"
 ]
 },
 "https://www.hscredit.kr": {
-"at": "2026-12-23T19:05+09:00",
+"at": "2026-12-24T12:26+09:00",
 "http": 200,
 "sha": "7210eb7a",
 "bytes": 637,
@@ -5232,14 +5775,14 @@
 "/planner/"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "hosts",
 "sources"
 ]
 },
 "https://www.iajou.ac.kr": {
-"at": "2026-12-23T19:05+09:00",
+"at": "2026-12-24T12:26+09:00",
 "http": 200,
 "sha": "09bbf5f1",
 "bytes": 208,
@@ -5254,19 +5797,89 @@
 "/upload_data"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "hosts",
 "sources"
 ]
 },
 "https://www.ice.go.kr": {
-"at": "2026-12-23T19:05+09:00",
+"at": "2026-12-24T12:26+09:00",
 "http": 200,
-"sha": "20246313",
-"bytes": 77,
-"kind": "ambiguous",
-"blockAt": "2026-12-23",
+"sha": "29226834",
+"bytes": 635,
+"kind": "rules",
+"star": [
+[
+1,
+"/"
+],
+[
+0,
+"/common/"
+],
+[
+0,
+"/comm/"
+],
+[
+0,
+"/apple/"
+],
+[
+0,
+"/js/"
+],
+[
+0,
+"/images/"
+],
+[
+0,
+"/css/"
+],
+[
+0,
+"/upload/"
+],
+[
+0,
+"/log/"
+],
+[
+0,
+"/comm/"
+],
+[
+0,
+"/nice/"
+],
+[
+0,
+"/editor/"
+],
+[
+0,
+"/onepass/"
+],
+[
+0,
+"/search/"
+],
+[
+0,
+"/webfilter/"
+],
+[
+0,
+"/WEB-INF/"
+],
+[
+0,
+"/na/"
+]
+],
+"blockAt": "2026-12-24",
 "from": [
 "hosts",
 "sources",
@@ -5274,15 +5887,76 @@
 ]
 },
 "https://www.index.go.kr": {
-"at": "2026-12-23T19:05+09:00",
+"at": "2026-12-24T12:26+09:00",
 "http": 404,
 "kind": "none",
 "from": [
 "hosts"
 ]
 },
+"https://www.inhatc.ac.kr": {
+"at": "2026-12-24T12:26+09:00",
+"http": 200,
+"sha": "a96f6405",
+"bytes": 272,
+"kind": "rules",
+"star": [
+[
+0,
+"/*/topMngr"
+],
+[
+0,
+"/topMngr"
+],
+[
+0,
+"/*/midMngr"
+],
+[
+0,
+"/midMngr"
+],
+[
+0,
+"/*/siteMngr"
+],
+[
+0,
+"/siteMngr"
+],
+[
+0,
+"/*/fnctMngr"
+],
+[
+0,
+"/fnctMngr"
+],
+[
+0,
+"/*/menuMngr"
+],
+[
+0,
+"/menuMngr"
+],
+[
+0,
+"/topLogin"
+],
+[
+0,
+"/jwadLogin"
+]
+],
+"blockAt": "2026-12-24",
+"from": [
+"sources"
+]
+},
 "https://www.inuisge.kr": {
-"at": "2026-12-23T19:05+09:00",
+"at": "2026-12-24T12:26+09:00",
 "http": "error",
 "kind": "unreachable",
 "error": "HTTPSConnectionPool(host='www.inuisge.kr', port=443): Max retries exceeded with url: /robots.txt (Ca",
@@ -5291,7 +5965,7 @@
 ]
 },
 "https://www.jbe.go.kr": {
-"at": "2026-12-23T19:05+09:00",
+"at": "2026-12-24T12:26+09:00",
 "http": "error",
 "kind": "unreachable",
 "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
@@ -5302,7 +5976,7 @@
 ]
 },
 "https://www.jbnu.ac.kr": {
-"at": "2026-12-23T19:05+09:00",
+"at": "2026-12-24T12:26+09:00",
 "http": 200,
 "sha": "f2aa4603",
 "bytes": 43,
@@ -5318,7 +5992,7 @@
 ]
 },
 "https://www.jge.go.kr": {
-"at": "2026-12-23T19:05+09:00",
+"at": "2026-12-24T12:26+09:00",
 "http": "error",
 "kind": "unreachable",
 "error": "HTTPSConnectionPool(host='www.jge.go.kr', port=443): Max retries exceeded with url: /robots.txt (Cau",
@@ -5328,7 +6002,7 @@
 ]
 },
 "https://www.jje.go.kr": {
-"at": "2026-12-23T19:05+09:00",
+"at": "2026-12-24T12:26+09:00",
 "http": 200,
 "sha": "19c1fedf",
 "bytes": 480,
@@ -5347,7 +6021,7 @@
 "/"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "hosts",
 "sources",
@@ -5355,7 +6029,7 @@
 ]
 },
 "https://www.jne.go.kr": {
-"at": "2026-12-23T19:05+09:00",
+"at": "2026-12-24T12:26+09:00",
 "http": "error",
 "kind": "unreachable",
 "error": "HTTPSConnectionPool(host='www.jne.go.kr', port=443): Max retries exceeded with url: /robots.txt (Cau",
@@ -5365,7 +6039,7 @@
 ]
 },
 "https://www.kcue.or.kr": {
-"at": "2026-12-23T19:05+09:00",
+"at": "2026-12-24T12:26+09:00",
 "http": 404,
 "kind": "none",
 "from": [
@@ -5374,7 +6048,7 @@
 ]
 },
 "https://www.kdca.go.kr": {
-"at": "2026-12-23T19:05+09:00",
+"at": "2026-12-24T12:26+09:00",
 "http": 200,
 "sha": "f651394a",
 "bytes": 33,
@@ -5385,13 +6059,13 @@
 "/search.do"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "hosts"
 ]
 },
 "https://www.kice.re.kr": {
-"at": "2026-12-23T19:05+09:00",
+"at": "2026-12-24T12:26+09:00",
 "http": 200,
 "sha": "63657cbb",
 "bytes": 26,
@@ -5402,14 +6076,14 @@
 "/"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "hosts",
 "sources"
 ]
 },
 "https://www.kmcc.go.kr": {
-"at": "2026-12-23T19:05+09:00",
+"at": "2026-12-24T12:26+09:00",
 "http": 200,
 "sha": "335e481c",
 "bytes": 137,
@@ -5420,7 +6094,7 @@
 ]
 },
 "https://www.kmo.or.kr": {
-"at": "2026-12-23T19:05+09:00",
+"at": "2026-12-24T12:26+09:00",
 "http": 200,
 "sha": "dce50899",
 "bytes": 143,
@@ -5430,7 +6104,7 @@
 ]
 },
 "https://www.kmooc.kr": {
-"at": "2026-12-23T19:05+09:00",
+"at": "2026-12-24T12:26+09:00",
 "http": 200,
 "sha": "8943ad27",
 "bytes": 22,
@@ -5446,7 +6120,7 @@
 ]
 },
 "https://www.kocw.net": {
-"at": "2026-12-23T19:05+09:00",
+"at": "2026-12-24T12:26+09:00",
 "http": 200,
 "sha": "e750e2c3",
 "bytes": 31,
@@ -5457,13 +6131,13 @@
 "/en/"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "sources"
 ]
 },
 "https://www.konkuk.ac.kr": {
-"at": "2026-12-23T19:05+09:00",
+"at": "2026-12-24T12:26+09:00",
 "http": 200,
 "sha": "67c6aba8",
 "bytes": 32,
@@ -5474,13 +6148,13 @@
 "/*/*Mngr"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "sources"
 ]
 },
 "https://www.korea.kr": {
-"at": "2026-12-23T19:05+09:00",
+"at": "2026-12-24T12:26+09:00",
 "http": 200,
 "sha": "ca440a5b",
 "bytes": 392,
@@ -5499,14 +6173,14 @@
 "/fcatalog/access/ecatalogs.jsp"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "hosts",
 "sources"
 ]
 },
 "https://www.kosaf.go.kr": {
-"at": "2026-12-23T19:05+09:00",
+"at": "2026-12-24T12:26+09:00",
 "http": 200,
 "sha": "867dee08",
 "bytes": 22,
@@ -5521,8 +6195,77 @@
 "sources"
 ]
 },
+"https://www.kosin.ac.kr": {
+"at": "2026-12-24T12:26+09:00",
+"http": 200,
+"sha": "5f6cc272",
+"bytes": 268,
+"kind": "rules",
+"star": [
+[
+0,
+"/"
+],
+[
+0,
+"/_Admin"
+],
+[
+0,
+"/_Css"
+],
+[
+0,
+"/_Data"
+],
+[
+0,
+"/_Img"
+],
+[
+0,
+"/_Skin"
+],
+[
+0,
+"/_Editor"
+],
+[
+0,
+"/_Inc"
+],
+[
+0,
+"/_Js"
+],
+[
+0,
+"/_Template"
+],
+[
+0,
+"/_Castle"
+],
+[
+0,
+"/_Convert"
+],
+[
+0,
+"/_Etc"
+],
+[
+0,
+"/Share"
+]
+],
+"blockAt": "2026-12-24",
+"from": [
+"sources"
+]
+},
 "https://www.kucm.ac.kr": {
-"at": "2026-12-23T19:05+09:00",
+"at": "2026-12-24T12:26+09:00",
 "http": 403,
 "kind": "denied",
 "from": [
@@ -5530,7 +6273,7 @@
 ]
 },
 "https://www.law.go.kr": {
-"at": "2026-12-23T19:05+09:00",
+"at": "2026-12-24T12:26+09:00",
 "http": 200,
 "sha": "c4898719",
 "bytes": 66,
@@ -5547,7 +6290,7 @@
 ]
 },
 "https://www.mafra.go.kr": {
-"at": "2026-12-23T19:05+09:00",
+"at": "2026-12-24T12:26+09:00",
 "http": 200,
 "sha": "c719600c",
 "bytes": 57,
@@ -5558,7 +6301,7 @@
 ]
 },
 "https://www.minjok.hs.kr": {
-"at": "2026-12-23T19:05+09:00",
+"at": "2026-12-24T12:26+09:00",
 "http": 200,
 "sha": "a53278d1",
 "bytes": 613,
@@ -5569,14 +6312,14 @@
 "/"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "sources",
 "targets"
 ]
 },
 "https://www.moe.go.kr": {
-"at": "2026-12-23T19:05+09:00",
+"at": "2026-12-24T12:26+09:00",
 "http": 200,
 "sha": "911638e2",
 "bytes": 215,
@@ -5619,14 +6362,14 @@
 "/upload/synap/"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "hosts",
 "sources"
 ]
 },
 "https://www.ne.go.kr": {
-"at": "2026-12-23T19:05+09:00",
+"at": "2026-12-24T12:26+09:00",
 "http": "error",
 "kind": "unreachable",
 "error": "('Connection broken: IncompleteRead(1751 bytes read, 67 more expected)', IncompleteRead(1751 bytes r",
@@ -5636,7 +6379,7 @@
 ]
 },
 "https://www.pen.go.kr": {
-"at": "2026-12-23T19:05+09:00",
+"at": "2026-12-24T12:26+09:00",
 "http": 200,
 "sha": "2f9f61b1",
 "bytes": 1116,
@@ -5803,7 +6546,7 @@
 "/"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "hosts",
 "sources",
@@ -5811,7 +6554,7 @@
 ]
 },
 "https://www.schoolinfo.go.kr": {
-"at": "2026-12-23T19:05+09:00",
+"at": "2026-12-24T12:26+09:00",
 "http": 200,
 "sha": "78537dd0",
 "bytes": 76,
@@ -5828,7 +6571,7 @@
 ]
 },
 "https://www.scnu.ac.kr": {
-"at": "2026-12-23T19:05+09:00",
+"at": "2026-12-24T12:26+09:00",
 "http": 200,
 "sha": "276e6681",
 "bytes": 104,
@@ -5843,13 +6586,13 @@
 "/search/"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "hosts"
 ]
 },
 "https://www.seit.kr": {
-"at": "2026-12-23T19:05+09:00",
+"at": "2026-12-24T12:26+09:00",
 "http": 200,
 "final": "http://errdoc.gabia.io/404.html",
 "sha": "775e0ce0",
@@ -5862,7 +6605,7 @@
 ]
 },
 "https://www.sen.go.kr": {
-"at": "2026-12-23T19:05+09:00",
+"at": "2026-12-24T12:26+09:00",
 "http": 200,
 "sha": "ecf8f1eb",
 "bytes": 1439,
@@ -6021,7 +6764,7 @@
 "/*\\.(gif|png|jpg|jpeg|bmp|log|xls|jsp|hwp|hwpx|pdf|ppt|doc|zip|js)$"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "hosts",
 "sources",
@@ -6029,7 +6772,7 @@
 ]
 },
 "https://www.sflhs.kr": {
-"at": "2026-12-23T19:05+09:00",
+"at": "2026-12-24T12:26+09:00",
 "http": 200,
 "sha": "46892eaf",
 "bytes": 24,
@@ -6040,7 +6783,7 @@
 ]
 },
 "https://www.sje.go.kr": {
-"at": "2026-12-23T19:05+09:00",
+"at": "2026-12-24T12:27+09:00",
 "http": "error",
 "kind": "unreachable",
 "error": "HTTPSConnectionPool(host='www.sje.go.kr', port=443): Max retries exceeded with url: /robots.txt (Cau",
@@ -6051,7 +6794,7 @@
 ]
 },
 "https://www.skku.edu": {
-"at": "2026-12-23T19:05+09:00",
+"at": "2026-12-24T12:27+09:00",
 "http": 200,
 "sha": "43c306b7",
 "bytes": 65,
@@ -6062,7 +6805,7 @@
 ]
 },
 "https://www.snu.ac.kr": {
-"at": "2026-12-23T19:05+09:00",
+"at": "2026-12-24T12:27+09:00",
 "http": 200,
 "sha": "550f010f",
 "bytes": 1791,
@@ -6079,7 +6822,7 @@
 ]
 },
 "https://www.suneung.re.kr": {
-"at": "2026-12-23T19:05+09:00",
+"at": "2026-12-24T12:27+09:00",
 "http": 200,
 "sha": "63657cbb",
 "bytes": 26,
@@ -6090,14 +6833,14 @@
 "/"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "hosts",
 "sources"
 ]
 },
 "https://www.use.go.kr": {
-"at": "2026-12-23T19:05+09:00",
+"at": "2026-12-24T12:27+09:00",
 "http": 400,
 "kind": "none",
 "from": [
@@ -6105,7 +6848,7 @@
 ]
 },
 "https://www.yonsei.ac.kr": {
-"at": "2026-12-23T19:05+09:00",
+"at": "2026-12-24T12:27+09:00",
 "http": 200,
 "sha": "75051ec0",
 "bytes": 306,
@@ -6144,13 +6887,13 @@
 "/sites/en_sc/contents_zh/"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "sources"
 ]
 },
 "https://www.younghoon.ms.kr": {
-"at": "2026-12-23T19:05+09:00",
+"at": "2026-12-24T12:27+09:00",
 "http": 200,
 "sha": "c357a630",
 "bytes": 96,
@@ -6169,14 +6912,14 @@
 "/_res/"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "hosts",
 "targets"
 ]
 },
 "https://www2.yonsei.ac.kr": {
-"at": "2026-12-23T19:05+09:00",
+"at": "2026-12-24T12:27+09:00",
 "http": 404,
 "kind": "none",
 "from": [
@@ -6185,17 +6928,28 @@
 ]
 },
 "https://yged.jge.go.kr": {
-"at": "2026-12-23T19:05+09:00",
-"http": "error",
-"kind": "unreachable",
-"error": "HTTPSConnectionPool(host='yged.jge.go.kr', port=443): Max retries exceeded with url: /robots.txt (Ca",
-"blockAt": "2026-12-23",
+"at": "2026-12-24T12:27+09:00",
+"http": 200,
+"sha": "3e3dfea4",
+"bytes": 56,
+"kind": "rules",
+"star": [
+[
+0,
+"/search/"
+],
+[
+0,
+"*/na/ntt/"
+]
+],
+"blockAt": "2026-12-24",
 "from": [
 "hosts"
 ]
 },
 "https://younghoon.ms.kr": {
-"at": "2026-12-23T19:05+09:00",
+"at": "2026-12-24T12:27+09:00",
 "http": 200,
 "sha": "c357a630",
 "bytes": 96,
@@ -6214,28 +6968,39 @@
 "/_res/"
 ]
 ],
-"blockAt": "2026-12-23",
+"blockAt": "2026-12-24",
 "from": [
 "hosts",
 "targets"
 ]
 },
 "https://ysed.jge.go.kr": {
-"at": "2026-12-23T19:05+09:00",
-"http": "error",
-"kind": "unreachable",
-"error": "HTTPSConnectionPool(host='ysed.jge.go.kr', port=443): Max retries exceeded with url: /robots.txt (Ca",
-"blockAt": "2026-12-23",
+"at": "2026-12-24T12:27+09:00",
+"http": 200,
+"sha": "3e3dfea4",
+"bytes": 56,
+"kind": "rules",
+"star": [
+[
+0,
+"/search/"
+],
+[
+0,
+"*/na/ntt/"
+]
+],
+"blockAt": "2026-12-24",
 "from": [
 "hosts",
 "targets"
 ]
 },
 "https://ysed.jne.go.kr": {
-"at": "2026-12-23T19:06+09:00",
+"at": "2026-12-24T12:27+09:00",
 "http": "error",
 "kind": "unreachable",
-"error": "HTTPSConnectionPool(host='ysed.jne.go.kr', port=443): Max retries exceeded with url: /robots.txt (Ca",
+"error": "HTTPSConnectionPool(host='ysed.jne.go.kr', port=443): Read timed out. (read timeout=15)",
 "blockAt": "2026-12-17",
 "from": [
 "hosts",

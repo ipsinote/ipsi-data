@@ -1,6 +1,6 @@
 {
  "note": "robots 판정 파일(scripts/robots_status.py)이 targets·sources 말고 더 읽을 누리집 — ipsi-site .claude/settings.json 허락 목록과 2026-11-17 낮 작업 예약 글 robots 목록(tools/robots_urls.py)에서 옮김. 새 기관은 여기에 한 줄(scheme://host).",
- "updated": "2026-12-09",
+ "updated": "2026-12-24",
  "hosts": [
   "https://adm-u.postech.ac.kr",
   "https://admission.catholic.ac.kr",
@@ -121,6 +121,7 @@
   "https://kdca.go.kr",
   "https://kred.jne.go.kr",
   "https://kwthe.gwe.go.kr",
+  "https://m.ggg.hs.kr",
   "https://m.korea.kr",
   "https://mediahub.seoul.go.kr",
   "https://mods.go.kr",

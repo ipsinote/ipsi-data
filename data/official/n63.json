@@ -1,9 +1,19 @@
 {
  "id": "n63",
- "org": "전남 고입(2027 고입 기본계획)",
- "what": "공식 공고(경로 대장)",
- "checkedAt": "2026-12-24T23:42:26+09:00",
+ "org": "전남 고입",
+ "what": "앞으로 120일 안 일정 5단계",
+ "checkedAt": "2026-12-25T08:54:25+09:00",
  "opened": [
+  {
+   "url": "https://www.jge.go.kr/jinro/cm/cntnts/cntntsView.do?mi=822&cntntsId=215",
+   "status": "robots",
+   "why": "unreachable"
+  },
+  {
+   "url": "https://www.jge.go.kr/jgejinro/main.do",
+   "status": "robots",
+   "why": "unreachable"
+  },
   {
    "url": "https://www.jne.go.kr/upload/main/na/bbs_139/ntt_5172377/doc_2426288a-7b58-4f3f-9aa9-166090cb3f601774a3335b69743.pdf",
    "status": "robots",

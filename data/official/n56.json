@@ -2,10 +2,25 @@
  "id": "n56",
  "org": "전북 고입",
  "what": "앞으로 120일 안 일정 7단계",
- "checkedAt": "2026-12-24T23:38:09+09:00",
+ "checkedAt": "2026-12-25T08:53:23+09:00",
  "opened": [
   {
-   "url": "https://school.jbedu.kr/jeonbuk-fl/M010802/view/6875179.do",
+   "url": "https://www.jbe.go.kr/board/view.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1186835",
+   "status": "robots",
+   "why": "unreachable"
+  },
+  {
+   "url": "https://www.jbe.go.kr/board/view.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1172773",
+   "status": "robots",
+   "why": "unreachable"
+  },
+  {
+   "url": "https://www.jbe.go.kr/board/view.jbe?boardId=BBS_0000004&menuCd=DOM_000000103002000000&searchOperation=AND&dataSid=1026755",
+   "status": "robots",
+   "why": "unreachable"
+  },
+  {
+   "url": "https://www.jbe.go.kr/jinro/board/list.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&contentsSid=946&cpath=%2Fjinro",
    "status": "robots",
    "why": "unreachable"
   }
@@ -16,14 +31,14 @@
  "files": [],
  "lines": [],
  "status": "blocked-all",
- "route": 2,
+ "route": 1,
  "tried": [
   {
-   "rank": 2,
+   "rank": 1,
    "status": "robots"
   },
   {
-   "rank": 1,
+   "rank": 2,
    "status": "robots"
   }
  ]

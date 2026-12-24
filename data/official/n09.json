@@ -2,59 +2,29 @@
  "id": "n09",
  "org": "인천 융합영재교육원",
  "what": "일정 단계 날짜 — 인천광역시교육청 영재교육대상자 선발 안내(창의융합교육 알림방, 융합영재교육원 = 인천과학예술영재학교 포함)",
- "checkedAt": "2026-12-24T23:25:57+09:00",
+ "checkedAt": "2026-12-25T08:43:11+09:00",
  "opened": [
   {
    "url": "https://ice.go.kr/ice/na/ntt/selectNttList.do?mi=11765&bbsId=1680",
-   "status": "ok"
-  },
-  {
-   "url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?mi=11765&bbsId=1680&nttSn=3387678",
-   "status": "ok"
+   "status": "robots",
+   "why": "ambiguous"
   },
   {
    "url": "http://dongbu.ice.go.kr/scholarship/genius/notice.jsp",
    "status": "robots",
-   "why": "rules"
+   "why": "ambiguous"
   },
   {
    "url": "https://bukbu.ice.go.kr/bbs/data/list.do?menu_idx=133",
-   "status": "ok"
-  }
- ],
- "notices": [
-  {
-   "title": "2027학년도 인천광역시교육청 영재교육대상자 선발 학부모 설명회 안내자료(GED)",
-   "url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?mi=11765&bbsId=1680&nttSn=3387678"
-  }
- ],
- "ged": [],
- "titles": [
-  {
-   "url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?mi=11765&bbsId=1680&nttSn=3387678",
-   "title": "알림방 < 창의융합교육 < 교육 < 교육 | 인천광역시교육청"
-  }
- ],
- "files": [
-  {
-   "url": "https://www.ice.go.kr/comm/nttFileDownload.do?file=2027%20%EC%9D%B8%EC%B2%9C%EA%B4%91%EC%97%AD%EC%8B%9C%EA%B5%90%EC%9C%A1%EC%B2%AD%20%EC%98%81%EC%9E%AC%EA%B5%90%EC%9C%A1%EB%8C%80%EC%83%81%EC%9E%90%20%EC%84%A0%EB%B0%9C%20%ED%95%99%EB%B6%80%EB%AA%A8%20%EB%8C%80%EC%83%81%20%EC%84%A4%EB%AA%85%ED%9A%8C.pdf",
-   "name": "2027 인천광역시교육청 영재교육대상자 선발 학부모 대상 설명회.pdf",
    "status": "robots",
-   "why": "rules"
+   "why": "html"
   }
  ],
- "lines": [
-  {
-   "text": "2027학년도 인천광역시교육청 영재교육대상자 선발 학부모 설명회 안내자료(GED) | 2026.10.29.",
-   "dates": [
-    "2026-10-29"
-   ],
-   "words": [
-    "선발"
-   ],
-   "src": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?mi=11765&bbsId=1680&nttSn=3387678"
-  }
- ],
- "status": "dates",
+ "notices": [],
+ "ged": [],
+ "titles": [],
+ "files": [],
+ "lines": [],
+ "status": "robots",
  "route": 1
 }

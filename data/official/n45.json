@@ -2,10 +2,14 @@
  "id": "n45",
  "org": "강원 교육지원청 영재원",
  "what": "2027 교육지원청 부설 영재교육원 선발 공고(원주·강릉·동해)",
- "checkedAt": "2026-12-24T08:05:50+09:00",
+ "checkedAt": "2026-12-24T23:27:13+09:00",
  "opened": [
   {
    "url": "https://wjgift.gwe.go.kr/boardCnts/list.do?boardID=99694&m=0201&s=kwwjegp",
+   "status": "ok"
+  },
+  {
+   "url": "https://wjgift.gwe.go.kr/boardCnts/view.do?boardID=99694&boardSeq=7723308&lev=0&m=0201&s=kwwjegp",
    "status": "ok"
   },
   {
@@ -17,11 +21,11 @@
    "status": "ok"
   },
   {
-   "url": "https://wjgift.gwe.go.kr/boardCnts/view.do?boardID=99694&boardSeq=7716897&lev=0&m=0201&s=kwwjegp",
+   "url": "https://gwgned.gwe.go.kr/boardCnts/list.do?boardID=100599&m=100802&s=gwgned",
    "status": "ok"
   },
   {
-   "url": "https://gwgned.gwe.go.kr/boardCnts/list.do?boardID=100599&m=100802&s=gwgned",
+   "url": "https://gwgned.gwe.go.kr/boardCnts/view.do?boardID=100599&boardSeq=7723270&lev=0&m=100802&s=gwgned",
    "status": "ok"
   },
   {
@@ -47,6 +51,10 @@
  ],
  "notices": [
   {
+   "title": "2027학년도 강원특별자치도원주교육지원청부설영재교육원 교육대상자 최종 선발 결과 ...",
+   "url": "https://wjgift.gwe.go.kr/boardCnts/view.do?boardID=99694&boardSeq=7723308&lev=0&m=0201&s=kwwjegp"
+  },
+  {
    "title": "2027학년도 강원특별자치도원주교육지원청부설영재교육원 영재교육대상자 선발을 위한...",
    "url": "https://wjgift.gwe.go.kr/boardCnts/view.do?boardID=99694&boardSeq=7721418&lev=0&m=0201&s=kwwjegp"
   },
@@ -55,8 +63,8 @@
    "url": "https://wjgift.gwe.go.kr/boardCnts/view.do?boardID=99694&boardSeq=7720261&lev=0&m=0201&s=kwwjegp"
   },
   {
-   "title": "2027학년도 강원특별자치도원주교육지원청부설영재교육원 교육대상자 최종 선발 공고",
-   "url": "https://wjgift.gwe.go.kr/boardCnts/view.do?boardID=99694&boardSeq=7716897&lev=0&m=0201&s=kwwjegp"
+   "title": "[알림] 2027학년도 강원특별자치도강릉교육지원청 부설 영재교육원 선발전형 최종합격...",
+   "url": "https://gwgned.gwe.go.kr/boardCnts/view.do?boardID=100599&boardSeq=7723270&lev=0&m=100802&s=gwgned"
   },
   {
    "title": "2027학년도 강원특별자치도강릉교육지원청 부설 영재교육원 교육대상자 선발 공고",
@@ -78,6 +86,10 @@
  "ged": [],
  "titles": [
   {
+   "url": "https://wjgift.gwe.go.kr/boardCnts/view.do?boardID=99694&boardSeq=7723308&lev=0&m=0201&s=kwwjegp",
+   "title": "강원특별자치도원주교육지원청 영재교육원 홈페이지"
+  },
+  {
    "url": "https://wjgift.gwe.go.kr/boardCnts/view.do?boardID=99694&boardSeq=7721418&lev=0&m=0201&s=kwwjegp",
    "title": "강원특별자치도원주교육지원청 영재교육원 홈페이지"
   },
@@ -86,8 +98,8 @@
    "title": "강원특별자치도원주교육지원청 영재교육원 홈페이지"
   },
   {
-   "url": "https://wjgift.gwe.go.kr/boardCnts/view.do?boardID=99694&boardSeq=7716897&lev=0&m=0201&s=kwwjegp",
-   "title": "강원특별자치도원주교육지원청 영재교육원 홈페이지"
+   "url": "https://gwgned.gwe.go.kr/boardCnts/view.do?boardID=100599&boardSeq=7723270&lev=0&m=100802&s=gwgned",
+   "title": "강원특별자치도강릉교육지원청 홈페이지"
   },
   {
    "url": "https://gwgned.gwe.go.kr/boardCnts/view.do?boardID=100599&boardSeq=7716740&lev=0&m=100802&s=gwgned",
@@ -107,6 +119,30 @@
   }
  ],
  "files": [
+  {
+   "url": "https://wjgift.gwe.go.kr/boardCnts/fileDown.do?m=0201&s=kwwjegp&fileSeq=a36006a83f43e3d6b5df57bfec76a35e",
+   "name": "2027 영재교육원 교육대상자 최종 선발 결과 안내 가정통신문(원주).hwpx",
+   "status": "ok",
+   "type": "hwpx",
+   "bytes": 58913,
+   "sha1": "a3339e62c715"
+  },
+  {
+   "url": "https://wjgift.gwe.go.kr/boardCnts/fileDown.do?m=0201&s=kwwjegp&fileSeq=4be5c886c620423a3f4905c91dbbb4a2",
+   "name": "2027 영재교육원 등록서류(양식_원주).hwpx",
+   "status": "ok",
+   "type": "hwpx",
+   "bytes": 52858,
+   "sha1": "60d273f1ab0b"
+  },
+  {
+   "url": "https://wjgift.gwe.go.kr/boardCnts/fileDown.do?m=0201&s=kwwjegp&fileSeq=2cb0e80874a576d3b23e016ec2c5dcca",
+   "name": "2027 영재교육원 등록포기원(양식_원주).hwpx",
+   "status": "ok",
+   "type": "hwpx",
+   "bytes": 36789,
+   "sha1": "b6774cf5efd3"
+  },
   {
    "url": "https://wjgift.gwe.go.kr/boardCnts/fileDown.do?m=0201&s=kwwjegp&fileSeq=c1304ff3822dc3361c82bc0db5cfe5e3",
    "name": "2027 심층면접 대상자 명부(홈페이지 안내용)_수험번호만 앞으로 안내하기.xlsx",
@@ -132,20 +168,12 @@
    "sha1": "ee472f62ae82"
   },
   {
-   "url": "https://wjgift.gwe.go.kr/boardCnts/fileDown.do?m=0201&s=kwwjegp&fileSeq=9ca2c270259851d132c0a44ea44e67ad",
-   "name": "2027학년도 강원특별자치도원주교육지원청부설영재교육원 교육대상자 최종 선발 요강.hwp",
+   "url": "https://gwgned.gwe.go.kr/boardCnts/fileDown.do?m=100802&s=gwgned&fileSeq=40184d9d1f94f6c90c849da4efed8252",
+   "name": "1. 2027 개인정보활용동의서(서식).hwpx",
    "status": "ok",
-   "type": "hwp",
-   "bytes": 188928,
-   "sha1": "e103ac30ed3e"
-  },
-  {
-   "url": "https://wjgift.gwe.go.kr/boardCnts/fileDown.do?m=0201&s=kwwjegp&fileSeq=c763a44e623e554c8df6682a874d3bb4",
-   "name": "2027학년도 강원특별자치도원주교육지원청부설영재교육원 영재교육대상자 선발 전형 운영 계획(원주).hwp",
-   "status": "ok",
-   "type": "hwp",
-   "bytes": 238080,
-   "sha1": "808167c52087"
+   "type": "hwpx",
+   "bytes": 47430,
+   "sha1": "3c2b222aec63"
   },
   {
    "url": "https://gwgned.gwe.go.kr/boardCnts/fileDown.do?m=100802&s=gwgned&fileSeq=4444abfb902caad470bcf1917b43761a",
@@ -181,6 +209,58 @@
   }
  ],
  "lines": [
+  {
+   "text": "안녕하십니까? 강원특별자치도원주교육지원청부설영재교육원의 교육대상자 최종 선발 결과를 다음과 같이 알려드립니다. 신규 교육대상자는 12월 30일(수)까지 등록서류를 소속 학교에 제출하여 주시기 바랍니다.",
+   "dates": [
+    "2026-12-30"
+   ],
+   "words": [
+    "지원",
+    "선발"
+   ],
+   "src": "https://wjgift.gwe.go.kr/boardCnts/view.do?boardID=99694&boardSeq=7723308&lev=0&m=0201&s=kwwjegp"
+  },
+  {
+   "text": "1. 최종 선발 결과 공고 | 가. 일시: 2026. 12. 24.(목) 17:00",
+   "dates": [
+    "2026-12-24"
+   ],
+   "words": [
+    "선발"
+   ],
+   "src": "https://wjgift.gwe.go.kr/boardCnts/view.do?boardID=99694&boardSeq=7723308&lev=0&m=0201&s=kwwjegp"
+  },
+  {
+   "text": "안녕하십니까? 강원특별자치도원주교육지원청부설영재교육원의 교육대상자 최종 선발 결과를 다음과 같이 알려드립니다. 신규 교육대상자는 12월 30일(수)까지 등록서류를 소속 학교에 제출하여 주시기 바랍니다.",
+   "dates": [
+    "2026-12-30"
+   ],
+   "words": [
+    "지원",
+    "선발"
+   ],
+   "src": "https://wjgift.gwe.go.kr/boardCnts/fileDown.do?m=0201&s=kwwjegp&fileSeq=a36006a83f43e3d6b5df57bfec76a35e"
+  },
+  {
+   "text": "1. 최종 선발 결과 공고 | 가. 일시: 2026. 12. 24.(목) 17:00",
+   "dates": [
+    "2026-12-24"
+   ],
+   "words": [
+    "선발"
+   ],
+   "src": "https://wjgift.gwe.go.kr/boardCnts/fileDown.do?m=0201&s=kwwjegp&fileSeq=a36006a83f43e3d6b5df57bfec76a35e"
+  },
+  {
+   "text": "3. 문의: 강원특별자치도원주교육지원청 영재교육원 업무담당자(☎ 760-5671) | 2026년 12월 24일",
+   "dates": [
+    "2026-12-24"
+   ],
+   "words": [
+    "지원"
+   ],
+   "src": "https://wjgift.gwe.go.kr/boardCnts/fileDown.do?m=0201&s=kwwjegp&fileSeq=a36006a83f43e3d6b5df57bfec76a35e"
+  },
   {
    "text": "6. 최종합격자 발표: 2026. 12. 24.(목) 17:00",
    "dates": [
@@ -276,242 +356,14 @@
    "src": "https://wjgift.gwe.go.kr/boardCnts/fileDown.do?m=0201&s=kwwjegp&fileSeq=5ac21cf66a20a8613e22ffce569e0569"
   },
   {
-   "text": "2027학년도 강원특별자치도원주교육지원청부설영재교육원 교육대상자 최종 선발을 붙임과 같이 공고합니다. | 2026. 10. 13.",
+   "text": "3) 제출장소: 강릉교육지원청 3층 교육과 미래교육담당자 | 4) 제출방법: 등기우편(우체국 소인 2027. 1. 7.까지 인정) 또는 학부모 직접 방문 제출",
    "dates": [
-    "2026-10-13"
-   ],
-   "words": [
-    "지원",
-    "선발"
-   ],
-   "src": "https://wjgift.gwe.go.kr/boardCnts/view.do?boardID=99694&boardSeq=7716897&lev=0&m=0201&s=kwwjegp"
-  },
-  {
-   "text": "학생 지원 | 2026. 8. 24.(월)~2026. 9. 30.(수) 23:59까지",
-   "dates": [
-    "2026-08-24",
-    "2026-09-30"
+    "2027-01-07"
    ],
    "words": [
     "지원"
    ],
-   "src": "https://wjgift.gwe.go.kr/boardCnts/fileDown.do?m=0201&s=kwwjegp&fileSeq=9ca2c270259851d132c0a44ea44e67ad"
-  },
-  {
-   "text": "○ 학교추천위원회 추천기준에 의거하여 선정심사위원회(원주교육지원청영재교육원)로 | 추천서 및 증빙서류 제출(GED 및 업무관리시스템 제출) 2026. 11. 13.(금)까지 기한엄수",
-   "dates": [
-    "2026-11-13"
-   ],
-   "words": [
-    "지원"
-   ],
-   "src": "https://wjgift.gwe.go.kr/boardCnts/fileDown.do?m=0201&s=kwwjegp&fileSeq=9ca2c270259851d132c0a44ea44e67ad"
-  },
-  {
-   "text": "(영재성검사) | ○ 일시: 2026. 12. 5.(토) 09:30 ~ 12:00 (예정)",
-   "dates": [
-    "2026-12-05"
-   ],
-   "words": [
-    "영재성"
-   ],
-   "src": "https://wjgift.gwe.go.kr/boardCnts/fileDown.do?m=0201&s=kwwjegp&fileSeq=9ca2c270259851d132c0a44ea44e67ad"
-  },
-  {
-   "text": "(심층면접) | ○ 일시: 2026. 12. 12.(토) 09:00 ~ 12:00 (예정)",
-   "dates": [
-    "2026-12-12"
-   ],
-   "words": [
-    "면접"
-   ],
-   "src": "https://wjgift.gwe.go.kr/boardCnts/fileDown.do?m=0201&s=kwwjegp&fileSeq=9ca2c270259851d132c0a44ea44e67ad"
-  },
-  {
-   "text": "강원도원주교육지원청 | ○ 일정: 2026. 12. 23.(수) (예정)",
-   "dates": [
-    "2026-12-23"
-   ],
-   "words": [
-    "지원"
-   ],
-   "src": "https://wjgift.gwe.go.kr/boardCnts/fileDown.do?m=0201&s=kwwjegp&fileSeq=9ca2c270259851d132c0a44ea44e67ad"
-  },
-  {
-   "text": " 2027 영재교육대상자 선발을 위한 교사관찰추천제 시행 계획[미래교육과-7523(2026. 5. 26.)]",
-   "dates": [
-    "2026-05-26"
-   ],
-   "words": [
-    "선발"
-   ],
-   "src": "https://wjgift.gwe.go.kr/boardCnts/fileDown.do?m=0201&s=kwwjegp&fileSeq=c763a44e623e554c8df6682a874d3bb4"
-  },
-  {
-   "text": "가) 사회통합전형 지원자의 소속교에서는 아래 서류를 2026. 9. 30.(수)까지 학생에게서 제출받은 후 서류의 적합성을 판단하여 강원특별자치도원주교육지원청으로 2026. 11. 13.(금)까지 공문으로 제출해야 함",
-   "dates": [
-    "2026-09-30",
-    "2026-11-13"
-   ],
-   "words": [
-    "지원"
-   ],
-   "src": "https://wjgift.gwe.go.kr/boardCnts/fileDown.do?m=0201&s=kwwjegp&fileSeq=c763a44e623e554c8df6682a874d3bb4"
-  },
-  {
-   "text": "1) 학생지원 (GED(http://ged.kedi.re.kr)에서) | 가) 기 간: 2026. 8. 24.(월) ∼ 9. 30.(수) 23:59까지",
-   "dates": [
-    "2026-08-24",
-    "2026-09-30"
-   ],
-   "words": [
-    "지원"
-   ],
-   "src": "https://wjgift.gwe.go.kr/boardCnts/fileDown.do?m=0201&s=kwwjegp&fileSeq=c763a44e623e554c8df6682a874d3bb4"
-  },
-  {
-   "text": "- 영재교육원 내 모집영역의 중복지원은 불가함 | 가) 기 간: 2026. 8. 24.(월) ∼ 9. 30.(수)",
-   "dates": [
-    "2026-08-24",
-    "2026-09-30"
-   ],
-   "words": [
-    "지원"
-   ],
-   "src": "https://wjgift.gwe.go.kr/boardCnts/fileDown.do?m=0201&s=kwwjegp&fileSeq=c763a44e623e554c8df6682a874d3bb4"
-  },
-  {
-   "text": "3단계: 학교추천위원회 추천 (학교추천위원회 ⇒ 원주교육지원청부설영재교육원) | 1) 기 간: 2026. 11. 9.(월) ∼ 11. 13.(금) 23:59까지",
-   "dates": [
-    "2026-11-09",
-    "2026-11-13"
-   ],
-   "words": [
-    "지원"
-   ],
-   "src": "https://wjgift.gwe.go.kr/boardCnts/fileDown.do?m=0201&s=kwwjegp&fileSeq=c763a44e623e554c8df6682a874d3bb4"
-  },
-  {
-   "text": "※ 2026학년도 초등 6학년의 경우 2027학년도 중등영역에 지원함 | 가) 기 한: 2026. 11. 13.(금) 23:59까지",
-   "dates": [
-    "2026-11-13"
-   ],
-   "words": [
-    "지원"
-   ],
-   "src": "https://wjgift.gwe.go.kr/boardCnts/fileDown.do?m=0201&s=kwwjegp&fileSeq=c763a44e623e554c8df6682a874d3bb4"
-  },
-  {
-   "text": "1) 영재성 검사(예정) | 가) 일시 및 장소: 2026. 12. 5.(토) 09:30~12:00 / 장소: 미정, 관내 학교 예정",
-   "dates": [
-    "2026-12-05"
-   ],
-   "words": [
-    "영재성"
-   ],
-   "src": "https://wjgift.gwe.go.kr/boardCnts/fileDown.do?m=0201&s=kwwjegp&fileSeq=c763a44e623e554c8df6682a874d3bb4"
-  },
-  {
-   "text": "2) 심층면접(예정) | 가) 일시 및 장소: 2026. 12. 12.(토) 09:00~12:00 / 장소: 미정",
-   "dates": [
-    "2026-12-12"
-   ],
-   "words": [
-    "면접"
-   ],
-   "src": "https://wjgift.gwe.go.kr/boardCnts/fileDown.do?m=0201&s=kwwjegp&fileSeq=c763a44e623e554c8df6682a874d3bb4"
-  },
-  {
-   "text": "2) 단계별 점수 및 합산점수에 근거한 교육대상자 최종 선발 심의 | 3) 선정심사위원회 (2026. 3. 1. 조직 기준)",
-   "dates": [
-    "2026-03-01"
-   ],
-   "words": [
-    "선발"
-   ],
-   "src": "https://wjgift.gwe.go.kr/boardCnts/fileDown.do?m=0201&s=kwwjegp&fileSeq=c763a44e623e554c8df6682a874d3bb4"
-  },
-  {
-   "text": "6단계: 최종합격자 발표 | 1) 일자: 2026. 12. 25.(금) (예정)",
-   "dates": [
-    "2026-12-25"
-   ],
-   "words": [
-    "발표"
-   ],
-   "src": "https://wjgift.gwe.go.kr/boardCnts/fileDown.do?m=0201&s=kwwjegp&fileSeq=c763a44e623e554c8df6682a874d3bb4"
-  },
-  {
-   "text": "- 교원 대상 교사관찰․추천 선발 과정 연수 | 7. 24.(금)까지 교원대상 전달연수 운영",
-   "dates": [
-    "2026-07-24"
-   ],
-   "words": [
-    "선발"
-   ],
-   "src": "https://wjgift.gwe.go.kr/boardCnts/fileDown.do?m=0201&s=kwwjegp&fileSeq=c763a44e623e554c8df6682a874d3bb4"
-  },
-  {
-   "text": "9. 30.(수)까지 GED온라인 지원서 신청",
-   "dates": [
-    "2026-09-30"
-   ],
-   "words": [
-    "원서",
-    "지원"
-   ],
-   "src": "https://wjgift.gwe.go.kr/boardCnts/fileDown.do?m=0201&s=kwwjegp&fileSeq=c763a44e623e554c8df6682a874d3bb4"
-  },
-  {
-   "text": "영재성 검사 | 12. 5.(토)",
-   "dates": [
-    "2026-12-05"
-   ],
-   "words": [
-    "영재성"
-   ],
-   "src": "https://wjgift.gwe.go.kr/boardCnts/fileDown.do?m=0201&s=kwwjegp&fileSeq=c763a44e623e554c8df6682a874d3bb4"
-  },
-  {
-   "text": "심층면접 | 12. 12.(토) 예정",
-   "dates": [
-    "2026-12-12"
-   ],
-   "words": [
-    "면접"
-   ],
-   "src": "https://wjgift.gwe.go.kr/boardCnts/fileDown.do?m=0201&s=kwwjegp&fileSeq=c763a44e623e554c8df6682a874d3bb4"
-  },
-  {
-   "text": "- 영재교육대상자 최종 선발 및 공지 | 12. 25.(금)",
-   "dates": [
-    "2026-12-25"
-   ],
-   "words": [
-    "선발"
-   ],
-   "src": "https://wjgift.gwe.go.kr/boardCnts/fileDown.do?m=0201&s=kwwjegp&fileSeq=c763a44e623e554c8df6682a874d3bb4"
-  },
-  {
-   "text": " 교사관찰추천제 지원 기간 : 2026. 8. 24. ~ 9. 30.",
-   "dates": [
-    "2026-08-24",
-    "2026-09-30"
-   ],
-   "words": [
-    "지원"
-   ],
-   "src": "https://wjgift.gwe.go.kr/boardCnts/fileDown.do?m=0201&s=kwwjegp&fileSeq=c763a44e623e554c8df6682a874d3bb4"
-  },
-  {
-   "text": "다양한 선발준거를 활용하여 영재교육대상자 최종 선발 | ※ 제출 기한 : 2026. 7. 24.(금)",
-   "dates": [
-    "2026-07-24"
-   ],
-   "words": [
-    "선발"
-   ],
-   "src": "https://wjgift.gwe.go.kr/boardCnts/fileDown.do?m=0201&s=kwwjegp&fileSeq=c763a44e623e554c8df6682a874d3bb4"
+   "src": "https://gwgned.gwe.go.kr/boardCnts/view.do?boardID=100599&boardSeq=7723270&lev=0&m=100802&s=gwgned"
   },
   {
    "text": "교육대상자 선발을 다음과 같이 공고합니다. | 2026. 10. 8.",
@@ -804,6 +656,100 @@
    ],
    "words": [
     "지원"
+   ],
+   "src": "https://kwthe.gwe.go.kr/boardCnts/fileDown.do?m=100801&s=kwthe&fileSeq=2a9c966665c7b2ca6256354b86e16807"
+  },
+  {
+   "text": "동해교육지원청 | 2026. 12. 18.",
+   "dates": [
+    "2026-12-18"
+   ],
+   "words": [
+    "지원"
+   ],
+   "src": "https://kwthe.gwe.go.kr/boardCnts/fileDown.do?m=100801&s=kwthe&fileSeq=2a9c966665c7b2ca6256354b86e16807"
+  },
+  {
+   "text": "【1단계_학생 GED 지원】 (학생 ⇒ 관찰‧추천 교사) [2026. 8. 24.~9. 30.]",
+   "dates": [
+    "2026-08-24",
+    "2026-09-30"
+   ],
+   "words": [
+    "지원"
+   ],
+   "src": "https://kwthe.gwe.go.kr/boardCnts/fileDown.do?m=100801&s=kwthe&fileSeq=2a9c966665c7b2ca6256354b86e16807"
+  },
+  {
+   "text": "▶ 지원 마감 기한을 준수하여 지원(2026. 9. 30. 23:59:59)",
+   "dates": [
+    "2026-09-30"
+   ],
+   "words": [
+    "지원"
+   ],
+   "src": "https://kwthe.gwe.go.kr/boardCnts/fileDown.do?m=100801&s=kwthe&fileSeq=2a9c966665c7b2ca6256354b86e16807"
+  },
+  {
+   "text": "(예시) 동해교육지원청 부설 영재교육원 내 초등수학, 초등과학 중복 지원 불가 | 【2단계_ 교사 관찰 및 추천】 (관찰‧추천교사 ⇒ 학교추천위원회) [2026. 10. 1.~11. 16.]",
+   "dates": [
+    "2026-10-01",
+    "2026-11-16"
+   ],
+   "words": [
+    "지원"
+   ],
+   "src": "https://kwthe.gwe.go.kr/boardCnts/fileDown.do?m=100801&s=kwthe&fileSeq=2a9c966665c7b2ca6256354b86e16807"
+  },
+  {
+   "text": "【4단계_영재성검사 및 심층면접】 [(검사) 2026. 12. 5.(토)] [(면접) 2026. 12. 12.(토)]",
+   "dates": [
+    "2026-12-05",
+    "2026-12-12"
+   ],
+   "words": [
+    "영재성",
+    "면접"
+   ],
+   "src": "https://kwthe.gwe.go.kr/boardCnts/fileDown.do?m=100801&s=kwthe&fileSeq=2a9c966665c7b2ca6256354b86e16807"
+  },
+  {
+   "text": "가) 일시 및 장소: 2026. 12. 5.(토) 9:00 (예정) / 장소: 동해교육지원청",
+   "dates": [
+    "2026-12-05"
+   ],
+   "words": [
+    "지원"
+   ],
+   "src": "https://kwthe.gwe.go.kr/boardCnts/fileDown.do?m=100801&s=kwthe&fileSeq=2a9c966665c7b2ca6256354b86e16807"
+  },
+  {
+   "text": "가) 일시 및 장소: 2026. 12. 12.(토) 9:00 (예정) / 장소: 동해교육지원청",
+   "dates": [
+    "2026-12-12"
+   ],
+   "words": [
+    "지원"
+   ],
+   "src": "https://kwthe.gwe.go.kr/boardCnts/fileDown.do?m=100801&s=kwthe&fileSeq=2a9c966665c7b2ca6256354b86e16807"
+  },
+  {
+   "text": "◦ 단계별 점수 및 합산 점수에 근거한 교육대상자 최종선발 심의 | ◦ 일시: 2026. 12. 16.(수) (예정)",
+   "dates": [
+    "2026-12-16"
+   ],
+   "words": [
+    "선발"
+   ],
+   "src": "https://kwthe.gwe.go.kr/boardCnts/fileDown.do?m=100801&s=kwthe&fileSeq=2a9c966665c7b2ca6256354b86e16807"
+  },
+  {
+   "text": "【6단계_영재교육대상자 최종합격자 발표】 | ◦ 일시: 2026. 12. 18.(금) 13:00(예정)",
+   "dates": [
+    "2026-12-18"
+   ],
+   "words": [
+    "발표"
    ],
    "src": "https://kwthe.gwe.go.kr/boardCnts/fileDown.do?m=100801&s=kwthe&fileSeq=2a9c966665c7b2ca6256354b86e16807"
   }

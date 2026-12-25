@@ -2,152 +2,32 @@
  "id": "n97",
  "org": "경남 고입",
  "what": "앞으로 120일 안 일정 5단계",
- "checkedAt": "2026-12-25T08:56:36+09:00",
+ "checkedAt": "2026-12-25T23:37:10+09:00",
  "opened": [
   {
-   "url": "https://highschool.gne.go.kr/s10/hsa/admission/processSchedule.do",
-   "status": "ok"
-  },
-  {
-   "url": "https://highschool.gne.go.kr/s10/hsa/archive/notice.do",
-   "status": "ok"
-  },
-  {
-   "url": "https://highschool.gne.go.kr/s10/hsa/archive/noticeDetail.do?boardSeq=45",
-   "status": "ok"
-  },
-  {
-   "url": "https://highschool.gne.go.kr/s10/hsa/archive/noticeDetail.do?boardSeq=44",
-   "status": "ok"
-  },
-  {
-   "url": "https://highschool.gne.go.kr/s10/hsa/archive/noticeDetail.do?boardSeq=20",
+   "url": "https://www.gne.go.kr/highschool/index.do",
    "status": "ok"
   }
  ],
- "notices": [
-  {
-   "title": "2027학년도 타학군 거주이전(예정)자 입학 전 재배정 계획",
-   "url": "https://highschool.gne.go.kr/s10/hsa/archive/noticeDetail.do?boardSeq=45"
-  },
-  {
-   "title": "2027학년도 평준화지역 일반고 입학전형 요강",
-   "url": "https://highschool.gne.go.kr/s10/hsa/archive/noticeDetail.do?boardSeq=44"
-  },
-  {
-   "title": "2027학년도 경상남도 고등학교 입학전형 기본계획",
-   "url": "https://highschool.gne.go.kr/s10/hsa/archive/noticeDetail.do?boardSeq=20"
-  }
- ],
+ "notices": [],
  "ged": [],
- "titles": [
-  {
-   "url": "https://highschool.gne.go.kr/s10/hsa/admission/processSchedule.do",
-   "title": "입학전형 일정 - 경상남도교육청 고입포털"
-  },
-  {
-   "url": "https://highschool.gne.go.kr/s10/hsa/archive/noticeDetail.do?boardSeq=45",
-   "title": "공지사항 - 경상남도교육청 고입포털"
-  },
-  {
-   "url": "https://highschool.gne.go.kr/s10/hsa/archive/noticeDetail.do?boardSeq=44",
-   "title": "공지사항 - 경상남도교육청 고입포털"
-  },
-  {
-   "url": "https://highschool.gne.go.kr/s10/hsa/archive/noticeDetail.do?boardSeq=20",
-   "title": "공지사항 - 경상남도교육청 고입포털"
-  }
- ],
+ "titles": [],
  "files": [],
- "lines": [
-  {
-   "text": "(전국 모집 - 경남자영고, 경남정보고, 경남항공고, 경남해양과학고, 김해건설공고) | 2026. 11. 20.(금)",
-   "dates": [
-    "2026-11-20"
-   ],
-   "words": [
-    "모집"
-   ],
-   "src": "https://highschool.gne.go.kr/s10/hsa/admission/processSchedule.do"
-  },
-  {
-   "text": "(전국 모집 - 경남자영고, 경남정보고, 경남항공고, 경남해양과학고, 김해건설공고) | - 11. 24.(화)",
-   "dates": [
-    "2026-11-24"
-   ],
-   "words": [
-    "모집"
-   ],
-   "src": "https://highschool.gne.go.kr/s10/hsa/admission/processSchedule.do"
-  },
-  {
-   "text": "태봉고, (전국 모집 - 간디고, 지리산고, 합천평화고) | 2026. 11. 27.(금)",
-   "dates": [
-    "2026-11-27"
-   ],
-   "words": [
-    "모집"
-   ],
-   "src": "https://highschool.gne.go.kr/s10/hsa/admission/processSchedule.do"
-  },
-  {
-   "text": "태봉고, (전국 모집 - 간디고, 지리산고, 합천평화고) | - 12. 1.(화)",
-   "dates": [
-    "2026-12-01"
-   ],
-   "words": [
-    "모집"
-   ],
-   "src": "https://highschool.gne.go.kr/s10/hsa/admission/processSchedule.do"
-  },
-  {
-   "text": "합격자 발표 | 2027. 1. 8.(금)",
-   "dates": [
-    "2027-01-08"
-   ],
-   "words": [
-    "발표"
-   ],
-   "src": "https://highschool.gne.go.kr/s10/hsa/admission/processSchedule.do"
-  },
-  {
-   "text": "합격자 배정 발표 | 2027. 1. 15.(금)",
-   "dates": [
-    "2027-01-15"
-   ],
-   "words": [
-    "발표",
-    "배정"
-   ],
-   "src": "https://highschool.gne.go.kr/s10/hsa/admission/processSchedule.do"
-  },
-  {
-   "text": "추가모집 미달학교 | 2027. 1. 25.(월)",
-   "dates": [
-    "2027-01-25"
-   ],
-   "words": [
-    "모집"
-   ],
-   "src": "https://highschool.gne.go.kr/s10/hsa/admission/processSchedule.do"
-  },
-  {
-   "text": "추가모집 미달학교 | - 5. 21.(금)",
-   "dates": [
-    "2027-05-21"
-   ],
-   "words": [
-    "모집"
-   ],
-   "src": "https://highschool.gne.go.kr/s10/hsa/admission/processSchedule.do"
-  }
- ],
- "status": "dates",
- "route": 1,
+ "lines": [],
+ "status": "not-found",
+ "route": 3,
  "tried": [
   {
    "rank": 1,
-   "status": "dates"
+   "status": "robots"
+  },
+  {
+   "rank": 2,
+   "status": "robots"
+  },
+  {
+   "rank": 3,
+   "status": "not-found"
   }
  ]
 }

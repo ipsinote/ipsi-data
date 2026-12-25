@@ -2,7 +2,7 @@
  "id": "n84",
  "org": "현대청운고",
  "what": "앞으로 120일 안 일정 2단계",
- "checkedAt": "2026-12-25T08:56:10+09:00",
+ "checkedAt": "2026-12-25T23:36:11+09:00",
  "opened": [
   {
    "url": "http://www.hcu.hs.kr/hcu-h/M010501/",
@@ -11,7 +11,8 @@
   },
   {
    "url": "https://use.go.kr/jinhak/highSchool/highSchool_2.jsp",
-   "status": "http-400"
+   "status": "robots",
+   "why": "unreachable"
   }
  ],
  "notices": [],
@@ -19,6 +20,6 @@
  "titles": [],
  "files": [],
  "lines": [],
- "status": "error",
+ "status": "robots",
  "route": 1
 }

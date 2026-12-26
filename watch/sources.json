@@ -1,8 +1,8 @@
 {
-"note": "페이지(공개판 v28.429)가 근거로 쓰는 주소 목록. ipsi-site tools/build_sources.py가 만든다. 주소·이름만 있고 원문 내용은 없다.",
-"generated": "2026-12-25",
-"ver": "v28.429",
-"count": 517,
+"note": "페이지(공개판 v28.438)가 근거로 쓰는 주소 목록. ipsi-site tools/build_sources.py가 만든다. 주소·이름만 있고 원문 내용은 없다.",
+"generated": "2026-12-26",
+"ver": "v28.438",
+"count": 542,
 "sources": [
 {
 "id": "1084a42981",
@@ -43,6 +43,32 @@
 ],
 "dated": "2026-10-18",
 "cycle": "m"
+},
+{
+"id": "e91fc0d114",
+"url": "https://www.data.go.kr/data/15098238/fileData.do",
+"host": "data.go.kr",
+"name": "교육부 사립 의과대학 부속병원 현황(2026-01-31 기준 · 공공데이터포털)",
+"kind": "공식",
+"cat": "공공 데이터·API",
+"used": [
+"q-med-hospitals"
+],
+"dated": "2026-04-01",
+"cycle": "w"
+},
+{
+"id": "5b0f1f8523",
+"url": "https://www.data.go.kr/data/15098289/fileData.do",
+"host": "data.go.kr",
+"name": "교육부 사립 의과대학 협력병원 현황(2026-01-31 기준 · 공공데이터포털)",
+"kind": "공식",
+"cat": "공공 데이터·API",
+"used": [
+"q-med-hospitals"
+],
+"dated": "2026-04-01",
+"cycle": "w"
 },
 {
 "id": "8794460450",
@@ -426,6 +452,7 @@
 "q-hs-assign",
 "q-hs-fail",
 "q-hs-fl-other-region",
+"q-hs-fl-select",
 "q-hs-gifted-vs-sci",
 "q-hs-local-list",
 "q-hs-national-jasa",
@@ -457,13 +484,13 @@
 "cat": "교육청",
 "used": [
 "q-hs-alimi",
-"q-hs-autonomous",
 "q-hs-choose",
 "q-hs-easy-naesin",
 "q-hs-elective-grade-achieve",
 "q-hs-jasa-transfer",
 "q-hs-peer-level",
 "q-hs-sci-naesin",
+"q-med-gyogwa-subjects",
 "q-naesin",
 "q-naesin-grade-vs-achieve",
 "q-sch-joint",
@@ -1049,19 +1076,6 @@
 "cycle": "m"
 },
 {
-"id": "21ba0ac834",
-"url": "https://www.ice.go.kr/ice/cm/cntnts/cntntsView.do?mi=10888&cntntsId=917",
-"host": "ice.go.kr",
-"name": "인천광역시교육청 고등학교 전입학 안내",
-"kind": "공식",
-"cat": "교육청",
-"used": [
-"q-hs-easy-naesin"
-],
-"dated": "2026-09-01",
-"cycle": "w"
-},
-{
 "id": "9597a8e753",
 "url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?nttSn=3372135&mi=10889",
 "host": "ice.go.kr",
@@ -1086,22 +1100,10 @@
 "n12",
 "n13",
 "q-hs-add-recruit",
-"q-hs-fail"
-],
-"dated": "2026-08-28",
-"cycle": "w"
-},
-{
-"id": "ee1c60f6b9",
-"url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10889&bbsId=1618",
-"host": "ice.go.kr",
-"name": "2027학년도 인천광역시 고등학교 입학전형 실시계획(이중 지원 11~12쪽)",
-"kind": "공식",
-"cat": "교육청",
-"used": [
+"q-hs-fail",
 "q-hs-types"
 ],
-"dated": "",
+"dated": "2026-08-28",
 "cycle": "w"
 },
 {
@@ -1238,8 +1240,11 @@
 "kind": "공식",
 "cat": "교육청",
 "used": [
+"q-med-gyogwa-subjects",
+"q-med-jungsi-record",
 "q-med-quota",
-"q-univ-jungsi-record"
+"q-med-subjects",
+"q-univ-nonsul"
 ],
 "dated": "2026-04-30",
 "cycle": "w"
@@ -2016,6 +2021,19 @@
 "cycle": "w"
 },
 {
+"id": "eb9a8a5faa",
+"url": "https://admission-sshs.info/",
+"host": "admission-sshs.info",
+"name": "서울과학고 입학 누리집 첫 화면 — 2027학년도 모집요강",
+"kind": "공식",
+"cat": "기타",
+"used": [
+"r-gifted-ksa"
+],
+"dated": "",
+"cycle": "m"
+},
+{
 "id": "6a28a47e05",
 "url": "https://admission-sshs.info/24",
 "host": "admission-sshs.info",
@@ -2024,6 +2042,19 @@
 "cat": "기타",
 "used": [
 "sshs"
+],
+"dated": "",
+"cycle": "m"
+},
+{
+"id": "67daf6a09f",
+"url": "https://www.cnuh.co.kr/home/sub04_0101.do",
+"host": "cnuh.co.kr",
+"name": "충남대병원 — 병원장 인사말(세종충남대병원)",
+"kind": "공식",
+"cat": "기타",
+"used": [
+"q-med-hospitals"
 ],
 "dated": "",
 "cycle": "m"
@@ -2052,6 +2083,19 @@
 "q-univ-local-vs-seoul"
 ],
 "dated": "2026-12-22",
+"cycle": "m"
+},
+{
+"id": "7cdd48e309",
+"url": "https://www.dje.go.kr/",
+"host": "dje.go.kr",
+"name": "대전광역시교육청 누리집 첫 화면 — 공고 제2026-167호 2027학년도 고등학교 입학전형 기본 계획 20쪽",
+"kind": "공식",
+"cat": "기타",
+"used": [
+"q-hs-add-recruit"
+],
+"dated": "",
 "cycle": "m"
 },
 {
@@ -2130,6 +2174,7 @@
 "used": [
 "q-hs-alimi",
 "q-hs-easy-naesin",
+"q-med-gyogwa-subjects",
 "q-univ-gyogwa-subjects",
 "q-univ-hs-type-diff"
 ],
@@ -2176,6 +2221,19 @@
 "cycle": "m"
 },
 {
+"id": "6018826c7c",
+"url": "https://jinhak.jge.go.kr/?sid=8&wbb=md%3Aview%3Buid%3A229%3B",
+"host": "jinhak.jge.go.kr",
+"name": "광주진로진학지원센터 '[공고] 2027학년도 고등학교 입학전형 기본계획'",
+"kind": "기타",
+"cat": "기타",
+"used": [
+"n51"
+],
+"dated": "2026-03-24",
+"cycle": "m"
+},
+{
 "id": "703eeb9ad0",
 "url": "https://jinhak.jge.go.kr/?sid=8&wbb=md%3Aview%3Buid%3A231%3B",
 "host": "jinhak.jge.go.kr",
@@ -2183,6 +2241,7 @@
 "kind": "공식",
 "cat": "기타",
 "used": [
+"q-hs-types",
 "r-ksa-sci"
 ],
 "dated": "2026-07-10",
@@ -2455,7 +2514,6 @@
 "cat": "대학 입학처",
 "used": [
 "q-kp",
-"q-med-local-move",
 "q-univ-local-hs"
 ],
 "dated": "2026-04-30",
@@ -2503,6 +2561,19 @@
 "cycle": "m"
 },
 {
+"id": "c66fa7adca",
+"url": "https://admission.cau.ac.kr/detail.do?board_seq=3092&menuurl=n5%2FP1yX8Zyh%2Fvtvla1KeyA%3D%3D&pageNo=1",
+"host": "admission.cau.ac.kr",
+"name": "중앙대 2028학년도 학문단위별 이수 권장과목 안내(글 안 첨부 PDF)",
+"kind": "공식",
+"cat": "대학 입학처",
+"used": [
+"q-med-subjects"
+],
+"dated": "2025-08-29",
+"cycle": "w"
+},
+{
 "id": "9498d1cde7",
 "url": "https://admission.cau.ac.kr/detail.do?menuurl=bmyV1ovIAzYtqDXLjUSVtw%3D%3D&board_seq=3233&pageNo=1&categoryid=&userpwd=",
 "host": "admission.cau.ac.kr",
@@ -2510,16 +2581,36 @@
 "kind": "공식",
 "cat": "대학 입학처",
 "used": [
+"q-choejeo",
 "q-hs-easy-naesin",
 "q-hs-elective-grade-achieve",
+"q-hs-type-nonsul",
+"q-med-gyogwa-subjects",
+"q-med-jungsi-record",
 "q-med-quota",
+"q-med-subjects",
 "q-susi",
 "q-univ-attend",
+"q-univ-gyogwa-subjects",
 "q-univ-gyogwa-what",
 "q-univ-jungsi-record",
+"q-univ-med-to-eng",
 "q-univ-nonsul"
 ],
 "dated": "2026-04-30",
+"cycle": "w"
+},
+{
+"id": "d4bf31383a",
+"url": "https://admission.cau.ac.kr/submenu.do?menuurl=veJEDRas9jPuZlc1XLA3Yg%3D%3D",
+"host": "admission.cau.ac.kr",
+"name": "중앙대 2027학년도 정시모집요강",
+"kind": "공식",
+"cat": "대학 입학처",
+"used": [
+"q-univ-jungsi-satam"
+],
+"dated": "2026-09-01",
 "cycle": "w"
 },
 {
@@ -2560,12 +2651,13 @@
 "q-hs-gifted-naesin",
 "q-hs-jasa-transfer",
 "q-hs-sci-naesin",
+"q-med-gyogwa-subjects",
+"q-med-jungsi-record",
 "q-med-quota",
 "q-susi",
 "q-univ-attend",
 "q-univ-gyogwa-what",
 "q-univ-hs-type-diff",
-"q-univ-jungsi-record",
 "q-univ-naesin-compare"
 ],
 "dated": "2026-04-30",
@@ -2649,9 +2741,9 @@
 "used": [
 "jnu28",
 "q-med",
+"q-med-gyogwa-subjects",
+"q-med-jungsi-record",
 "q-med-quota",
-"q-univ-gyogwa-subjects",
-"q-univ-jungsi-record",
 "q-univ-nsu"
 ],
 "dated": "2026-06-05",
@@ -2698,8 +2790,8 @@
 "q-hs-sci-gifted-jungsi",
 "q-hs-sci-naesin",
 "q-kp",
-"q-med-subjects",
 "q-univ-calc2-geometry",
+"q-univ-med-to-eng",
 "q-univ-nonsul"
 ],
 "dated": "2026-04-30",
@@ -2742,18 +2834,18 @@
 "cat": "대학 입학처",
 "used": [
 "q-med",
+"q-med-jungsi-record",
 "q-med-local-move",
-"q-univ-jungsi-record",
 "q-univ-local-hs"
 ],
 "dated": "",
 "cycle": "w"
 },
 {
-"id": "d645fea8d1",
-"url": "https://admission.kentech.ac.kr/ipsi",
+"id": "62552f8b6b",
+"url": "https://admission.kentech.ac.kr/submenu.do?menuurl=JBfuklRhjE%2bxe4VU91%2fWeA%3d%3d&siteName=ipsi&lang=kor",
 "host": "admission.kentech.ac.kr",
-"name": "KENTECH(한국에너지공과대학교) 입학 누리집 — 학부 전형안내(학년도 표시 없음)",
+"name": "KENTECH(한국에너지공과대학교) 2027학년도 모집요강(모집안내 화면 — 55·62쪽)",
 "kind": "공식",
 "cat": "대학 입학처",
 "used": [
@@ -2799,12 +2891,19 @@
 "cat": "대학 입학처",
 "used": [
 "q-choejeo",
+"q-courses",
+"q-hs-easy-naesin",
 "q-hs-elective-grade-achieve",
+"q-hs-type-nonsul",
+"q-med-gyogwa-subjects",
+"q-med-jungsi-record",
 "q-med-ldoc-capital",
 "q-med-local-move",
 "q-med-quota",
+"q-med-subjects",
 "q-semi",
 "q-susi",
+"q-univ-gyogwa-subjects",
 "q-univ-gyogwa-what",
 "q-univ-jong-choejeo",
 "q-univ-jungsi-record",
@@ -2824,7 +2923,9 @@
 "cat": "대학 입학처",
 "used": [
 "q-med-jungsi-interview",
-"q-sch-violence"
+"q-sch-violence",
+"q-univ-jungsi-chungwon",
+"q-univ-jungsi-satam"
 ],
 "dated": "2026-12-23",
 "cycle": "w"
@@ -2877,9 +2978,9 @@
 "kind": "공식",
 "cat": "대학 입학처",
 "used": [
-"q-med-subjects",
 "q-snu",
-"q-univ-jongbu"
+"q-univ-jongbu",
+"q-univ-med-to-eng"
 ],
 "dated": "",
 "cycle": "w"
@@ -2924,6 +3025,19 @@
 "cycle": "m"
 },
 {
+"id": "f42ed58788",
+"url": "https://admission.snu.ac.kr/materials/stats/result",
+"host": "admission.snu.ac.kr",
+"name": "서울대 입학본부 전형결과 '선발현황'(충원 합격자 수)",
+"kind": "공식",
+"cat": "대학 입학처",
+"used": [
+"q-info-month"
+],
+"dated": "2026-11-07",
+"cycle": "w"
+},
+{
 "id": "a9bb9375b1",
 "url": "https://admission.snu.ac.kr/undergraduate/notice?md=v&bbsidx=154588",
 "host": "admission.snu.ac.kr",
@@ -2957,6 +3071,7 @@
 "kind": "공식",
 "cat": "대학 입학처",
 "used": [
+"q-balance",
 "q-choejeo",
 "q-courses",
 "q-g2-winter",
@@ -2970,23 +3085,22 @@
 "q-hs-sci-focus",
 "q-hs-sci-gifted-jungsi",
 "q-hs-sci-naesin",
+"q-med-gyogwa-subjects",
+"q-med-jungsi-record",
 "q-med-quota",
 "q-med-subjects",
 "q-snu",
+"q-suneung",
 "q-susi",
+"q-univ-art-practical",
+"q-univ-attend",
 "q-univ-calc2-geometry",
 "q-univ-ged-susi",
 "q-univ-gyogwa-subjects",
 "q-univ-hs-type-diff",
 "q-univ-jaesu-2028",
 "q-univ-jungsi-only",
-"q-univ-jungsi-record",
-"q-univ-last-year",
-"q-univ-naesin-compare",
-"q-univ-nonsul",
-"q-univ-nsu",
-"q-univ-rural",
-"q-univ-susi-type-choose"
+"q-univ-jungsi-record"
 ],
 "dated": "2026-04-30",
 "cycle": "w"
@@ -3022,11 +3136,11 @@
 "q-snu",
 "q-univ-banshu",
 "q-univ-free-major",
-"q-univ-gyogwa-subjects",
 "q-univ-jaesu-2028",
 "q-univ-jungsi-apply",
 "q-univ-jungsi-chungwon",
 "q-univ-jungsi-record",
+"q-univ-jungsi-satam",
 "q-univ-naesin-compare",
 "q-univ-nsu",
 "q-univ-rural",
@@ -3048,6 +3162,7 @@
 "q-snu",
 "q-univ-chungwon-call",
 "q-univ-jaesu-2028",
+"q-univ-last-year",
 "r-snu-ku-choejeo",
 "snu27s"
 ],
@@ -3085,17 +3200,22 @@
 "id": "d40c5e870d",
 "url": "https://admission.sogang.ac.kr/enter/html/counsel/noticeView.asp?idx=28940",
 "host": "admission.sogang.ac.kr",
-"name": "서강대 2028학년도 신입학 대학입학전형 시행계획(글 안 첨부 PDF 10·32쪽)",
+"name": "서강대 2028학년도 신입학 대학입학전형 시행계획(글 안 첨부 PDF 10·28쪽)",
 "kind": "공식",
 "cat": "대학 입학처",
 "used": [
 "q-choejeo",
+"q-courses",
 "q-hs-easy-naesin",
 "q-hs-elective-grade-achieve",
+"q-hs-type-nonsul",
 "q-semi",
 "q-susi",
 "q-univ-attend",
+"q-univ-gyogwa-subjects",
 "q-univ-gyogwa-what",
+"q-univ-jungsi-record",
+"q-univ-med-to-eng",
 "q-univ-nonsul",
 "q-univ-susi-type-choose"
 ],
@@ -3152,10 +3272,10 @@
 "used": [
 "q-courses",
 "q-med",
+"q-med-jungsi-record",
 "q-med-subjects",
 "q-univ-calc2-geometry",
 "q-univ-hs-type-diff",
-"q-univ-jungsi-record",
 "q-univ-nsu"
 ],
 "dated": "2026-03-31",
@@ -3169,7 +3289,7 @@
 "kind": "공식",
 "cat": "대학 입학처",
 "used": [
-"q-univ-jungsi-record"
+"q-med-jungsi-record"
 ],
 "dated": "2026-11-03",
 "cycle": "w"
@@ -3199,6 +3319,19 @@
 ],
 "dated": "",
 "cycle": "m"
+},
+{
+"id": "916296e047",
+"url": "https://admission.yonsei.ac.kr/seoul/admission/html/counsel/dataView.asp?BBS_NO=3492&s_code=BBS_SUBJECT&s_data=&s_page=1",
+"host": "admission.yonsei.ac.kr",
+"name": "연세대 2026학년도 수시모집 대입선발결과(입학처 통합자료실)",
+"kind": "공식",
+"cat": "대학 입학처",
+"used": [
+"q-info-month"
+],
+"dated": "2026-04-20",
+"cycle": "w"
 },
 {
 "id": "62ebebe328",
@@ -3252,7 +3385,9 @@
 "cat": "대학 입학처",
 "used": [
 "q-susi",
-"q-univ-gyogwa-what"
+"q-univ-gyogwa-subjects",
+"q-univ-gyogwa-what",
+"q-univ-jungsi-record"
 ],
 "dated": "",
 "cycle": "w"
@@ -3338,6 +3473,19 @@
 "cycle": "w"
 },
 {
+"id": "60251fc809",
+"url": "https://www.dgist.ac.kr/prog/mtcltnData/adm/sub04_05/view.do",
+"host": "dgist.ac.kr",
+"name": "DGIST 2027학년도 학부 신입생 모집요강(입학자료 화면 — 48·60쪽)",
+"kind": "공식",
+"cat": "대학 입학처",
+"used": [
+"q-kp"
+],
+"dated": "",
+"cycle": "w"
+},
+{
 "id": "8a34a4655f",
 "url": "https://www.dongguk.edu/article/IPSINEWS/detail/26766230",
 "host": "dongguk.edu",
@@ -3372,7 +3520,7 @@
 "cat": "대학 입학처",
 "used": [
 "q-med",
-"q-univ-jungsi-record"
+"q-med-jungsi-record"
 ],
 "dated": "",
 "cycle": "w"
@@ -3399,17 +3547,31 @@
 "cat": "대학 입학처",
 "used": [
 "q-med",
+"q-med-gyogwa-subjects",
 "q-med-jasa-local",
+"q-med-jungsi-record",
 "q-med-local-move",
 "q-med-pharm-local",
 "q-med-quota",
-"q-univ-gyogwa-subjects",
 "q-univ-gyogwa-what",
-"q-univ-jungsi-record",
 "q-univ-local-hs",
 "q-univ-nsu"
 ],
 "dated": "2026-08-04",
+"cycle": "w"
+},
+{
+"id": "d1d8662423",
+"url": "https://enter.jbnu.ac.kr/submenu.do?menuurl=fpotGuatDnhsqjCnl16KOw%3D%3D",
+"host": "enter.jbnu.ac.kr",
+"name": "전북대 2027학년도 정시모집요강(지역인재 12쪽)",
+"kind": "공식",
+"cat": "대학 입학처",
+"used": [
+"q-univ-jungsi-local",
+"q-univ-jungsi-satam"
+],
+"dated": "2026-09-01",
 "cycle": "w"
 },
 {
@@ -3447,7 +3609,8 @@
 "cat": "대학 입학처",
 "used": [
 "q-med-local-move",
-"q-med-pharm-local"
+"q-med-pharm-local",
+"q-univ-local-hs"
 ],
 "dated": "2026-04-30",
 "cycle": "w"
@@ -3481,6 +3644,20 @@
 "cycle": "w"
 },
 {
+"id": "d17ce0a443",
+"url": "https://www.gist.ac.kr/uadm/html/sub03/0301.html?mode=V&no=221132",
+"host": "gist.ac.kr",
+"name": "GIST 2027학년도 입학전형 안내(입학 공지 글 — 모집요강 32·48쪽)",
+"kind": "공식",
+"cat": "대학 입학처",
+"used": [
+"q-g3-after",
+"q-kp"
+],
+"dated": "2026-04-03",
+"cycle": "w"
+},
+{
 "id": "49e4bb59b6",
 "url": "https://www.gjue.ac.kr/html/ipsi/index.html",
 "host": "gjue.ac.kr",
@@ -3496,15 +3673,28 @@
 "cycle": "w"
 },
 {
+"id": "1cb130a41a",
+"url": "https://www.gnu.ac.kr/medicine/cm/cntnts/cntntsView.do?mi=1663&cntntsId=1366",
+"host": "gnu.ac.kr",
+"name": "경상국립대 의과대학 — 조직도(대학병원)",
+"kind": "공식",
+"cat": "대학 입학처",
+"used": [
+"q-med-hospitals"
+],
+"dated": "",
+"cycle": "w"
+},
+{
 "id": "0ddaac87af",
 "url": "https://www.gnu.ac.kr/new/na/ntt/selectNttInfo.do?mi=4937&bbsId=2374&nttSn=6718604",
 "host": "gnu.ac.kr",
-"name": "경상국립대 2028학년도 대학입학전형 기본계획",
+"name": "경상국립대 2028학년도 대학입학전형 시행계획",
 "kind": "공식",
 "cat": "대학 입학처",
 "used": [
 "q-med",
-"q-univ-gyogwa-subjects"
+"q-med-gyogwa-subjects"
 ],
 "dated": "",
 "cycle": "w"
@@ -3543,8 +3733,14 @@
 "kind": "공식",
 "cat": "대학 입학처",
 "used": [
+"q-choejeo",
+"q-courses",
+"q-med-gyogwa-subjects",
+"q-med-jungsi-record",
 "q-med-quota",
+"q-med-subjects",
 "q-susi",
+"q-univ-gyogwa-subjects",
 "q-univ-jungsi-record",
 "q-univ-nsu",
 "q-univ-susi-type-choose"
@@ -3609,12 +3805,14 @@
 "id": "2b6b1e9ebf",
 "url": "https://go.pusan.ac.kr/college_2016/pages/index.asp?p=50&b=B_1_1&bn=49436&m=read",
 "host": "go.pusan.ac.kr",
-"name": "부산대 2028학년도 대학입학전형 기본계획",
+"name": "부산대 2028학년도 대학입학전형 시행계획",
 "kind": "공식",
 "cat": "대학 입학처",
 "used": [
 "q-med",
-"q-univ-jungsi-record",
+"q-med-gyogwa-subjects",
+"q-med-jungsi-record",
+"q-med-subjects",
 "q-univ-nonsul"
 ],
 "dated": "2026-04-30",
@@ -3658,7 +3856,7 @@
 "kind": "공식",
 "cat": "대학 입학처",
 "used": [
-"q-univ-gyogwa-subjects"
+"q-med-gyogwa-subjects"
 ],
 "dated": "2026-04-30",
 "cycle": "w"
@@ -3713,10 +3911,10 @@
 "cat": "대학 입학처",
 "used": [
 "q-med",
+"q-med-gyogwa-subjects",
+"q-med-jungsi-record",
 "q-med-quota",
 "q-sch-violence",
-"q-univ-gyogwa-subjects",
-"q-univ-jungsi-record",
 "q-univ-nonsul"
 ],
 "dated": "2026-04-30",
@@ -3743,7 +3941,7 @@
 "kind": "공식",
 "cat": "대학 입학처",
 "used": [
-"q-univ-jungsi-record"
+"q-med-jungsi-record"
 ],
 "dated": "",
 "cycle": "w"
@@ -3757,7 +3955,7 @@
 "cat": "대학 입학처",
 "used": [
 "q-med",
-"q-univ-jungsi-record"
+"q-med-jungsi-record"
 ],
 "dated": "2026-04-30",
 "cycle": "w"
@@ -3773,6 +3971,7 @@
 "q-med",
 "q-med-quota",
 "q-sch-reenter",
+"q-sch-violence",
 "q-univ-nonsul"
 ],
 "dated": "2026-04-30",
@@ -3852,10 +4051,24 @@
 "kind": "공식",
 "cat": "대학 입학처",
 "used": [
+"q-choejeo",
 "q-univ-gyogwa-what",
 "q-univ-nsu"
 ],
 "dated": "2026-04-29",
+"cycle": "w"
+},
+{
+"id": "fcf12e7f61",
+"url": "https://iphak.khu.ac.kr/detail.do?menuurl=wvOt10B5et6zMa%2FM59G%2BxQ%3D%3D&board_seq=7859",
+"host": "iphak.khu.ac.kr",
+"name": "5개 대학 공동연구 자연계열 교과 이수 권장과목 안내(경희대 입학처 게시 · 2015 개정 과목)",
+"kind": "공식",
+"cat": "대학 입학처",
+"used": [
+"q-med-subjects"
+],
+"dated": "2023-03-21",
 "cycle": "w"
 },
 {
@@ -3866,7 +4079,7 @@
 "kind": "공식",
 "cat": "대학 입학처",
 "used": [
-"q-univ-jungsi-record"
+"q-med-jungsi-record"
 ],
 "dated": "2026-11-03",
 "cycle": "w"
@@ -3892,7 +4105,7 @@
 "kind": "공식",
 "cat": "대학 입학처",
 "used": [
-"q-univ-jungsi-record"
+"q-med-jungsi-record"
 ],
 "dated": "2026-04-29",
 "cycle": "w"
@@ -3975,8 +4188,10 @@
 "cat": "대학 입학처",
 "used": [
 "q-med",
+"q-med-gyogwa-subjects",
+"q-med-jungsi-record",
 "q-med-quota",
-"q-univ-jungsi-record"
+"q-med-subjects"
 ],
 "dated": "2026-04-30",
 "cycle": "w"
@@ -4008,19 +4223,6 @@
 "cycle": "w"
 },
 {
-"id": "9cd44a8a37",
-"url": "https://ipsi.chungbuk.ac.kr/kor/BBSMSTR_000000000001/21872/view.do",
-"host": "ipsi.chungbuk.ac.kr",
-"name": "충북대 2028학년도 모집단위별 관련 교과 안내(글 안 첨부 PDF)",
-"kind": "공식",
-"cat": "대학 입학처",
-"used": [
-"q-med-subjects"
-],
-"dated": "2026-12-19",
-"cycle": "w"
-},
-{
 "id": "0ada50559a",
 "url": "https://ipsi.chungbuk.ac.kr/kor/BBSMSTR_000000000001/23621/view.do",
 "host": "ipsi.chungbuk.ac.kr",
@@ -4028,8 +4230,8 @@
 "kind": "공식",
 "cat": "대학 입학처",
 "used": [
+"q-med-gyogwa-subjects",
 "q-med-quota",
-"q-univ-gyogwa-subjects",
 "q-univ-gyogwa-what",
 "q-univ-nonsul"
 ],
@@ -4066,14 +4268,15 @@
 "id": "c974382827",
 "url": "https://ipsi.cku.ac.kr/bbs/iphak/1005/364704/artclView.do",
 "host": "ipsi.cku.ac.kr",
-"name": "가톨릭관동대 2028학년도 대학입학전형 시행계획(입학처 공지)",
+"name": "가톨릭관동대 2028학년도 대학입학전형 시행계획(2026. 7. 16. 수정)",
 "kind": "공식",
 "cat": "대학 입학처",
 "used": [
 "q-med",
-"q-univ-jungsi-record"
+"q-med-jungsi-record",
+"q-med-subjects"
 ],
-"dated": "2026-04-30",
+"dated": "2026-07-16",
 "cycle": "w"
 },
 {
@@ -4085,7 +4288,7 @@
 "cat": "대학 입학처",
 "used": [
 "q-med-jungsi-interview",
-"q-univ-jungsi-record"
+"q-med-jungsi-record"
 ],
 "dated": "2026-12-23",
 "cycle": "w"
@@ -4098,12 +4301,12 @@
 "kind": "공식",
 "cat": "대학 입학처",
 "used": [
+"q-med-gyogwa-subjects",
+"q-med-jungsi-record",
 "q-med-ldoc-city",
 "q-med-ldoc-zone",
 "q-med-local-move",
 "q-med-quota",
-"q-univ-gyogwa-subjects",
-"q-univ-jungsi-record",
 "q-univ-nsu"
 ],
 "dated": "2026-04-30",
@@ -4117,7 +4320,21 @@
 "kind": "공식",
 "cat": "대학 입학처",
 "used": [
-"q-med"
+"q-med",
+"q-med-subjects"
+],
+"dated": "",
+"cycle": "w"
+},
+{
+"id": "e22062e758",
+"url": "https://ipsi.cnu.ac.kr/html/uadm/sub02/sub02_0203.html",
+"host": "ipsi.cnu.ac.kr",
+"name": "충남대 2027학년도 정시모집요강(지역인재 30쪽 · 복수지원 68쪽)",
+"kind": "공식",
+"cat": "대학 입학처",
+"used": [
+"q-univ-jungsi-local"
 ],
 "dated": "",
 "cycle": "w"
@@ -4132,8 +4349,8 @@
 "used": [
 "q-g3-after",
 "q-gana",
-"q-univ-jungsi-apply",
-"q-univ-jungsi-record"
+"q-med-jungsi-record",
+"q-univ-jungsi-apply"
 ],
 "dated": "2026-12-23",
 "cycle": "w"
@@ -4147,9 +4364,9 @@
 "cat": "대학 입학처",
 "used": [
 "q-med",
+"q-med-jungsi-record",
 "q-sch-reenter",
-"q-sch-violence",
-"q-univ-jungsi-record"
+"q-sch-violence"
 ],
 "dated": "2026-04-30",
 "cycle": "w"
@@ -4204,8 +4421,8 @@
 "kind": "공식",
 "cat": "대학 입학처",
 "used": [
-"q-med-subjects",
-"q-univ-gyogwa-subjects"
+"q-med-gyogwa-subjects",
+"q-med-subjects"
 ],
 "dated": "2026-04-30",
 "cycle": "w"
@@ -4233,7 +4450,8 @@
 "used": [
 "q-med",
 "q-med-ldoc-city",
-"q-sch-reenter"
+"q-sch-reenter",
+"q-sch-violence"
 ],
 "dated": "",
 "cycle": "w"
@@ -4275,9 +4493,10 @@
 "used": [
 "q-med",
 "q-med-jasa-local",
+"q-med-jungsi-record",
 "q-med-local-move",
 "q-med-pharm-local",
-"q-univ-jungsi-record",
+"q-univ-local-hs",
 "r-transfer-local"
 ],
 "dated": "2026-04-30",
@@ -4291,7 +4510,7 @@
 "kind": "공식",
 "cat": "대학 입학처",
 "used": [
-"q-univ-jungsi-record"
+"q-med-jungsi-record"
 ],
 "dated": "2026-11-03",
 "cycle": "w"
@@ -4344,7 +4563,7 @@
 "cat": "대학 입학처",
 "used": [
 "q-med",
-"q-univ-jungsi-record"
+"q-med-jungsi-record"
 ],
 "dated": "",
 "cycle": "w"
@@ -4428,6 +4647,45 @@
 "cycle": "w"
 },
 {
+"id": "97c75b5aaf",
+"url": "https://med.knu.ac.kr/pages/sub.htm?nav_code=knu1670508574",
+"host": "med.knu.ac.kr",
+"name": "경북대 의과대학 — 입학 가이드(임상실습)",
+"kind": "공식",
+"cat": "대학 입학처",
+"used": [
+"q-med-hospitals"
+],
+"dated": "",
+"cycle": "w"
+},
+{
+"id": "0a9dc92fe1",
+"url": "https://medical.jejunu.ac.kr/medical/guide/premedical.htm",
+"host": "medical.jejunu.ac.kr",
+"name": "제주대 의과대학 — 의학과 소개(임상실습병원)",
+"kind": "공식",
+"cat": "대학 입학처",
+"used": [
+"q-med-hospitals"
+],
+"dated": "",
+"cycle": "w"
+},
+{
+"id": "b6ceb0ff1f",
+"url": "https://medicine.jnu.ac.kr/xboard/board.php?keyset=&mode=view&number=13279&page=1&sCat=0&searchword=&tbnum=3",
+"host": "medicine.jnu.ac.kr",
+"name": "전남대 의과대학 — 교육병원",
+"kind": "공식",
+"cat": "대학 입학처",
+"used": [
+"q-med-hospitals"
+],
+"dated": "",
+"cycle": "w"
+},
+{
 "id": "4f8ac19cf5",
 "url": "https://mse.snu.ac.kr/ug2612161/",
 "host": "mse.snu.ac.kr",
@@ -4481,8 +4739,10 @@
 "cat": "대학 입학처",
 "used": [
 "q-courses",
-"q-med-subjects",
 "q-univ-blind",
+"q-univ-last-year",
+"q-univ-med-to-eng",
+"q-univ-naesin-compare",
 "r-joint-more",
 "r-snu-ku-choejeo"
 ],
@@ -4493,7 +4753,7 @@
 "id": "21c6c2105b",
 "url": "https://oku.korea.ac.kr/attach/202609/1790733929908_0.pdf",
 "host": "oku.korea.ac.kr",
-"name": "고려대 2027학년도 정시모집요강(서울캠퍼스 · 전형 방법 11·12쪽)",
+"name": "고려대 2027학년도 정시모집요강(서울캠퍼스 · 응시 영역 15쪽 · 가산점 17쪽)",
 "kind": "공식",
 "cat": "대학 입학처",
 "used": [
@@ -4501,9 +4761,12 @@
 "q-g3-after",
 "q-gana",
 "q-med-jungsi-interview",
+"q-med-jungsi-record",
 "q-univ-jungsi-apply",
+"q-univ-jungsi-chungwon",
 "q-univ-jungsi-college",
 "q-univ-jungsi-record",
+"q-univ-jungsi-satam",
 "q-univ-rural"
 ],
 "dated": "2026-12-16",
@@ -4531,15 +4794,21 @@
 "cat": "대학 입학처",
 "used": [
 "ku28",
+"q-balance",
 "q-choejeo",
 "q-g2-winter",
+"q-hs-autonomous",
 "q-hs-easy-naesin",
 "q-hs-elective-grade-achieve",
 "q-hs-gifted-naesin",
 "q-hs-gifted-vs-sci",
 "q-hs-sci-gifted-jungsi",
 "q-hs-sci-naesin",
+"q-hs-type-nonsul",
+"q-med-gyogwa-subjects",
+"q-med-jungsi-record",
 "q-med-quota",
+"q-med-subjects",
 "q-sch-joint",
 "q-sch-violence",
 "q-semi",
@@ -4549,14 +4818,11 @@
 "q-univ-gyogwa-what",
 "q-univ-hs-type-diff",
 "q-univ-jaesu-2028",
+"q-univ-jongbu",
 "q-univ-jungsi-record",
 "q-univ-korea-jong-2028",
-"q-univ-nonsul",
-"q-univ-nsu",
-"q-univ-rural",
-"q-univ-susi-type-choose",
-"q-yk",
-"r-snu-ku-choejeo"
+"q-univ-last-year",
+"q-univ-med-to-eng"
 ],
 "dated": "2026-04-30",
 "cycle": "w"
@@ -4569,9 +4835,26 @@
 "kind": "공식",
 "cat": "대학 입학처",
 "used": [
-"q-med-subjects"
+"q-courses",
+"q-med-subjects",
+"q-suneung",
+"q-univ-calc2-geometry",
+"q-univ-med-to-eng"
 ],
 "dated": "",
+"cycle": "w"
+},
+{
+"id": "ffe0ca97c6",
+"url": "https://oku.korea.ac.kr/oku/cms/FR_CON/index.do?MENU_ID=1720",
+"host": "oku.korea.ac.kr",
+"name": "고려대 입학처 수시 지원율통계",
+"kind": "공식",
+"cat": "대학 입학처",
+"used": [
+"q-info-month"
+],
+"dated": "2026-11-14",
 "cycle": "w"
 },
 {
@@ -4586,6 +4869,19 @@
 ],
 "dated": "",
 "cycle": "m"
+},
+{
+"id": "b2bac337f9",
+"url": "https://www.pusan.ac.kr/kor/CMS/Contents/Contents.do?mCode=MN258",
+"host": "pusan.ac.kr",
+"name": "부산대 의과대학 소개",
+"kind": "공식",
+"cat": "대학 입학처",
+"used": [
+"q-med-hospitals"
+],
+"dated": "",
+"cycle": "w"
 },
 {
 "id": "ef61a50f53",
@@ -4640,22 +4936,49 @@
 "cycle": "w"
 },
 {
+"id": "86dbff112f",
+"url": "https://site.hanyang.ac.kr/documents/11081467/141054756/2027%ED%95%99%EB%85%84%EB%8F%84+%ED%95%9C%EC%96%91%EB%8C%80%ED%95%99%EA%B5%90+%EC%8B%A0%EC%9E%85%ED%95%99+%EC%A0%84%ED%98%95%EA%B3%84%ED%9A%8D.pdf/027468c2-d69a-e7b4-9437-1e66d12f76f4?t=1745975250171",
+"host": "site.hanyang.ac.kr",
+"name": "한양대 2027학년도 신입학 전형계획(26·27쪽)",
+"kind": "공식",
+"cat": "대학 입학처",
+"used": [
+"q-univ-jungsi-satam"
+],
+"dated": "2025-04-30",
+"cycle": "w"
+},
+{
 "id": "78fabbf03b",
 "url": "https://site.hanyang.ac.kr/documents/11081467/664542580/2028%ED%95%99%EB%85%84%EB%8F%84+%ED%95%9C%EC%96%91%EB%8C%80%ED%95%99%EA%B5%90+%EC%8B%A0%EC%9E%85%ED%95%99+%EC%A0%84%ED%98%95%EA%B3%84%ED%9A%8D(4.30.).pdf/76d2915e-2d98-32dd-191f-f61e5d458b3d?t=1777512208890",
 "host": "site.hanyang.ac.kr",
-"name": "한양대학교 2028학년도 신입학 전형계획 주요사항(2026.4.30.)",
+"name": "한양대 2028학년도 신입학 전형계획(고교 유형별 지원 자격 9쪽 · 논술 18쪽)",
 "kind": "공식",
 "cat": "대학 입학처",
 "used": [
 "q-hs-easy-naesin",
 "q-hs-elective-grade-achieve",
 "q-hs-gifted-naesin",
+"q-hs-type-nonsul",
 "q-semi",
 "q-univ-ged-susi",
 "q-univ-gyogwa-what",
 "q-univ-nonsul"
 ],
 "dated": "2026-04-30",
+"cycle": "w"
+},
+{
+"id": "6fd9047ad5",
+"url": "https://smed.kangwon.ac.kr/smed/intro/intro.do",
+"host": "smed.kangwon.ac.kr",
+"name": "강원대 의과대학 — 소개(교육병원)",
+"kind": "공식",
+"cat": "대학 입학처",
+"used": [
+"q-med-hospitals"
+],
+"dated": "",
 "cycle": "w"
 },
 {
@@ -4669,6 +4992,19 @@
 "q-univ-banshu"
 ],
 "dated": "2026-12-25",
+"cycle": "w"
+},
+{
+"id": "b4e9a84b6e",
+"url": "https://www.snu.ac.kr/campuslife/aid/health/hospital2",
+"host": "snu.ac.kr",
+"name": "서울대 — 서울대학교병원 안내(분당서울대병원 · 보라매병원)",
+"kind": "공식",
+"cat": "대학 입학처",
+"used": [
+"q-med-hospitals"
+],
+"dated": "",
 "cycle": "w"
 },
 {
@@ -4713,19 +5049,6 @@
 "cycle": "w"
 },
 {
-"id": "342187dd1f",
-"url": "https://webzine.gist.ac.kr/2026_vol40/page12.html",
-"host": "webzine.gist.ac.kr",
-"name": "GIST 매거진 — 2027학년도 신입생(학사과정) 모집 안내",
-"kind": "공식",
-"cat": "대학 입학처",
-"used": [
-"q-kp"
-],
-"dated": "",
-"cycle": "w"
-},
-{
 "id": "5209660038",
 "url": "https://www2.yonsei.ac.kr/entrance/2026/2027%ED%95%99%EB%85%84%EB%8F%84_%EC%97%B0%EC%84%B8%EB%8C%80%ED%95%99%EA%B5%90_%ED%95%99%EC%83%9D%EB%B6%80%EC%A2%85%ED%95%A9%EC%A0%84%ED%98%95_%EC%95%88%EB%82%B4%EC%84%9C.pdf",
 "host": "www2.yonsei.ac.kr",
@@ -4733,10 +5056,11 @@
 "kind": "공식",
 "cat": "대학 입학처",
 "used": [
-"q-med-subjects",
 "q-sch-reenter",
+"q-univ-blind",
 "q-univ-hs-type-diff",
 "q-univ-jongbu",
+"q-univ-med-to-eng",
 "q-univ-naesin-compare",
 "q-univ-susi-type-choose"
 ],
@@ -4761,6 +5085,7 @@
 "q-univ-jungsi-apply",
 "q-univ-jungsi-chungwon",
 "q-univ-jungsi-record",
+"q-univ-jungsi-satam",
 "q-univ-rural"
 ],
 "dated": "2026-12-16",
@@ -4821,8 +5146,10 @@
 "q-hs-intl-courses",
 "q-med-subjects",
 "q-sch-joint",
+"q-suneung",
 "q-univ-calc2-geometry",
 "q-univ-hs-type-diff",
+"q-univ-med-to-eng",
 "q-yk",
 "r-joint-more",
 "ysCourse"
@@ -4838,13 +5165,19 @@
 "kind": "공식",
 "cat": "대학 입학처",
 "used": [
+"q-balance",
+"q-choejeo",
 "q-g2-winter",
 "q-hs-alimi",
+"q-hs-autonomous",
 "q-hs-easy-naesin",
 "q-hs-elective-grade-achieve",
 "q-hs-gifted-naesin",
 "q-hs-gifted-vs-sci",
 "q-hs-sci-gifted-jungsi",
+"q-hs-type-nonsul",
+"q-med-gyogwa-subjects",
+"q-med-jungsi-record",
 "q-med-quota",
 "q-med-subjects",
 "q-naesin-grade-vs-achieve",
@@ -4859,15 +5192,9 @@
 "q-univ-jaesu-2028",
 "q-univ-jungsi-only",
 "q-univ-jungsi-record",
+"q-univ-last-year",
 "q-univ-naesin-compare",
-"q-univ-nonsul",
-"q-univ-nsu",
-"q-univ-rural",
-"q-univ-susi-type-choose",
-"q-yk",
-"r-naesin5-one2",
-"r-yonsei-choejeo",
-"ys28"
+"q-univ-nonsul"
 ],
 "dated": "2026-04-30",
 "cycle": "w"
@@ -5202,6 +5529,7 @@
 "used": [
 "ldGov",
 "q-med",
+"q-med-hospitals",
 "q-med-ldoc",
 "q-med-ldoc-capital",
 "q-med-local-move",
@@ -5551,6 +5879,19 @@
 "r-csat5"
 ],
 "dated": "2025-06-02",
+"cycle": "w"
+},
+{
+"id": "76c0539c1a",
+"url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=105086&lev=0&searchType=null&statusYN=W&page=1&s=moe&m=020402&opType=N",
+"host": "moe.go.kr",
+"name": "교육부 보도자료 — 소관 공공기관 업무보고(국립대병원 10곳)",
+"kind": "공식",
+"cat": "법령·정부",
+"used": [
+"q-med-hospitals"
+],
+"dated": "2026-01-12",
 "cycle": "w"
 },
 {
@@ -5949,6 +6290,32 @@
 "cycle": "w"
 },
 {
+"id": "549ca9ee84",
+"url": "https://www.law.go.kr/LSW/lsInfoP.do?lsId=003349",
+"host": "law.go.kr",
+"name": "국가법령정보센터 — 대학설립·운영 규정(제4조 부속병원과 위탁 실습)",
+"kind": "공식",
+"cat": "법령·판례",
+"used": [
+"q-med-hospitals"
+],
+"dated": "2026-03-24",
+"cycle": "w"
+},
+{
+"id": "c30e946e88",
+"url": "https://www.law.go.kr/LSW/lsInfoP.do?lsId=008075",
+"host": "law.go.kr",
+"name": "국가법령정보센터 — 전문의의 수련 및 자격 인정 등에 관한 규정 시행규칙(제8조 전공의의 임용)",
+"kind": "공식",
+"cat": "법령·판례",
+"used": [
+"q-med-hospitals"
+],
+"dated": "2024-08-30",
+"cycle": "w"
+},
+{
 "id": "1879c55e89",
 "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=268711",
 "host": "law.go.kr",
@@ -6105,6 +6472,19 @@
 "cycle": "w"
 },
 {
+"id": "5db35a06c0",
+"url": "https://www.law.go.kr/법령/사립학교법시행령",
+"host": "law.go.kr",
+"name": "국가법령정보센터 — 사립학교법 시행령(제24조의3 협력병원)",
+"kind": "공식",
+"cat": "법령·판례",
+"used": [
+"q-med-hospitals"
+],
+"dated": "",
+"cycle": "w"
+},
+{
 "id": "b982a658fe",
 "url": "https://www.law.go.kr/법령/초·중등교육법시행령",
 "host": "law.go.kr",
@@ -6174,7 +6554,7 @@
 "id": "d90ec8b62a",
 "url": "https://ddsciencehs.djsch.kr/sub/info.do?m=0202&s=ddsciencehs",
 "host": "ddsciencehs.djsch.kr",
-"name": "대전동신과학고 2027학년도 입학전형 요강 — 05 전형 일정(공식 PDF)",
+"name": "대전동신과학고 2027학년도 입학전형 요강 — 05 전형 일정(학교 누리집)",
 "kind": "공식",
 "cat": "영재교육",
 "used": [
@@ -6326,6 +6706,7 @@
 "q-univ-double-accept",
 "q-univ-jungsi-chungwon",
 "q-univ-jungsi-college",
+"q-univ-jungsi-local",
 "q-univ-local-hs",
 "q-univ-nsu",
 "q-univ-plan-when",
@@ -6342,12 +6723,13 @@
 "id": "601177918e",
 "url": "https://www.kcue.or.kr/_upload/high/2026/03/27/application_aca6b509767f26fc804de17702480ad3.pdf",
 "host": "kcue.or.kr",
-"name": "교육부 「2027~2031학년도 의과대학 학생 정원 통지」(대교협 게시)",
+"name": "교육부 「2027~2031학년도 의과대학 학생 정원 통지」(대교협 게시 · 의대 지역 분류)",
 "kind": "공식",
 "cat": "입시 공식 기관",
 "used": [
 "medNotice",
 "q-med",
+"q-med-hospitals",
 "q-med-quota",
 "q-med-regions"
 ],
@@ -6377,7 +6759,8 @@
 "cat": "입시 공식 기관",
 "used": [
 "q-med-pharm-local",
-"q-med-regions"
+"q-med-regions",
+"q-univ-local-hs"
 ],
 "dated": "2026-07-28",
 "cycle": "w"
@@ -6404,7 +6787,8 @@
 "cat": "입시 공식 기관",
 "used": [
 "hub",
-"q-local-univ"
+"q-local-univ",
+"q-univ-local-vs-seoul"
 ],
 "dated": "2026-09-01",
 "cycle": "w"
@@ -6542,6 +6926,7 @@
 "q-med-local-move",
 "q-med-quota",
 "q-univ-gyogwa-what",
+"q-univ-jungsi-local",
 "q-univ-jungsi-only",
 "q-univ-local-hs",
 "q-univ-nonsul",
@@ -6697,6 +7082,7 @@
 "q-kp",
 "q-med",
 "q-med-jasa-local",
+"q-med-jungsi-record",
 "q-med-ldoc-capital",
 "q-med-ldoc-city",
 "q-med-ldoc-zone",
@@ -6706,16 +7092,16 @@
 "q-susi",
 "q-susi-reg",
 "q-univ-ged-susi",
+"q-univ-jungsi-local",
 "q-univ-jungsi-record",
+"q-univ-jungsi-satam",
 "q-univ-local-hs",
 "q-univ-nsu",
 "q-univ-prep",
 "q-univ-rural",
 "q-univ-voc-hs-4yr",
 "q-yk",
-"r-capital-ldoc",
-"r-med-seoul",
-"r-transfer-local"
+"r-capital-ldoc"
 ],
 "dated": "2026-07-31",
 "cycle": "w"
@@ -7134,6 +7520,19 @@
 "cycle": "m"
 },
 {
+"id": "9a59afb88f",
+"url": "https://dshs.dge.hs.kr/",
+"host": "dshs.dge.hs.kr",
+"name": "대구과학고 누리집 첫 화면 — 2027학년도 모집요강",
+"kind": "공식",
+"cat": "학교",
+"used": [
+"r-gifted-ksa"
+],
+"dated": "",
+"cycle": "w"
+},
+{
 "id": "9dd380522a",
 "url": "https://dshs.dge.hs.kr/dshsh/na/ntt/selectNttList.do?mi=10018631&bbsId=10018631",
 "host": "dshs.dge.hs.kr",
@@ -7316,14 +7715,15 @@
 "id": "8fc8113f25",
 "url": "https://iasa.icehs.kr/boardCnts/list.do?boardID=308156&m=0302&s=isaa",
 "host": "iasa.icehs.kr",
-"name": "",
+"name": "인천과학예술영재학교 입학자료실(2027학년도 입학전형요강 글)",
 "kind": "공식",
 "cat": "학교",
 "used": [
-"iasa"
+"iasa",
+"r-gifted-ksa"
 ],
-"dated": "",
-"cycle": "m"
+"dated": "2026-03-26",
+"cycle": "w"
 },
 {
 "id": "792eb76835",

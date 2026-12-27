@@ -1032,6 +1032,21 @@ def read_ged(F, find, tgt, today, res):
     return bool(hits)
 
 
+def live_only(targets, auto, today):
+    """일정이 남은 기관만 남긴다(2026-12-27). auto = targets_auto.json — 'live'는 앞으로 120일 안 일정이 남은 기관 id(ipsi-site tools/live_orgs.py가 정함).
+    손으로 적은 목록·경로 대장은 일정이 끝나거나 범위에서 빠져도 그대로 남아 있어 68곳 중 40곳을 헛읽었다. 목록은 지우지 않으므로 다음 학년도 일정이 들어오면 다시 읽는다.
+    대학 입학처 게시판('u-…')은 새 글을 보는 곳이라 늘 읽는다. live가 없거나 목록이 14일 넘게 낡았으면 거르지 않는다(못 읽는 것보다 헛읽는 편이 낫다)."""
+    live = auto.get('live')
+    try:
+        fresh = (today - datetime.date.fromisoformat(str(auto.get('made'))[:10])).days <= 14
+    except ValueError:
+        fresh = False
+    if not live or not fresh:
+        return targets, []
+    keep = [t for t in targets if t['id'] in live or t['id'].startswith('u-')]
+    return keep, [{'id': t['id'], 'org': t.get('org', t['id'])} for t in targets if t not in keep]
+
+
 def load_targets(targets_path):
     """watch/targets.json(손으로 적은 것) + watch/targets_auto.json(페이지 게시 때 ipsi-site가 만든 것, 2026-10-22).
     같은 id면 손으로 적은 것을 쓴다. ged 설정은 손으로 적은 파일만 따른다."""
@@ -1074,6 +1089,11 @@ def load_targets(targets_path):
             print('경로 대장 %d곳 · 새 대상 %d곳' % (len(R), added))
         except Exception as e:
             print('경로 대장을 읽지 못함:', e)
+    try:
+        cfg['targets'], cfg['rest'] = live_only(cfg['targets'], json.load(open(auto_path, encoding='utf-8')), kst_now().date())
+        print('일정이 남은 %d곳만 읽음 · 쉬는 곳 %d' % (len(cfg['targets']), len(cfg['rest'])))
+    except Exception as e:
+        print('쉬는 곳을 가르지 못함(모두 읽음):', e)
     return cfg
 
 
@@ -1097,7 +1117,7 @@ def run(targets_path, out_dir):
             summary[-1]['robotsWhy'] = why   # 2026-11-15: robots로 안 연 까닭(rules·denied·unreachable·ambiguous·html)
         print(tgt['id'], tgt['org'], res['status'], 'route', res.get('route'), 'lines', len(res['lines']), 'files', len(res['files']))
     run_info = {'at': kst_now().strftime('%Y-%m-%dT%H:%M:%S+09:00'), 'targets': len(summary),
-                'withDates': sum(1 for s in summary if s['status'] == 'dates'), 'blockedAll': [s['id'] for s in summary if s['status'] == 'blocked-all'], 'items': summary,
+                'withDates': sum(1 for s in summary if s['status'] == 'dates'), 'blockedAll': [s['id'] for s in summary if s['status'] == 'blocked-all'], 'items': summary, 'rest': cfg.get('rest', []),
                 'robots': F.robots_record()}
     json.dump(run_info, open(run_path, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     os.makedirs('debug', exist_ok=True)

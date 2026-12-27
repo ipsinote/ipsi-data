@@ -2,6 +2,23 @@
 
 나이스 학교기본정보를 매일 받아 지난번과 비교한 결과입니다. 최신이 위에 있습니다.
 
+## 2026-12-27
+
+- 바뀜: 대구 구지중학교 — address: 대구광역시 달성군 구지면 국가산단대로66길 22 → 대구광역시 달성군 구지읍 국가산단대로66길 22
+- 바뀜: 인천 인천가현초등학교 — address: 인천광역시 서해구 염곡로 417 → 인천광역시 서해구 염곡로
+- 바뀜: 전남광주 광덕중학교 — home: http://ngwangdeok.gen.ms.kr → http://ngwangdeok.jge.ms.kr
+- 바뀜: 전남광주 광주서석초등학교 — home: http://seoseok.gen.es.kr → https://nseoseok.jge.es.kr/
+- 바뀜: 전남광주 빛고을온학교 — home: http://onschool.jge.hs.kr/ → http://nonschool.jge.hs.kr/
+- 바뀜: 전남광주 연제초등학교 — home: http://nkj-yeonje.jge.es.kr → https://nkj-yeonje.jge.es.kr
+- 바뀜: 전남광주 정광중학교 — home: http://jg.jge.ms.kr → https://njg.jge.ms.kr
+- 바뀜: 전남광주 하백초등학교 — home: http://nhabaek.gen.es.kr → http://nhabaek.jge.es.kr
+- 바뀜: 경기 고봉초등학교 — home: http://www.gobong-e.goegy.kr/ → http://gobong-e.goegy.kr/
+- 바뀜: 경기 글빛초등학교 — home: https://geulbit-e.goesw.kr/index.do → https://geulbit-e.goesw.kr/geulbit-e/main.do
+- 바뀜: 경기 성주초등학교 — home: http://www.sungju.es.kr → https://sungju-e.goebc.kr/
+- 바뀜: 충북 동성초등학교 — home: http://school.cbe.go.kr/ds-e/ → https://www.cbds.kr
+- 바뀜: 전남광주 신대초등학교 — home: http://sindae.jne.es.kr → https://sindae.jge.es.kr/
+- 바뀜: 경남 해성중학교 — home: http://nhhaeseong-m.gne.go.kr/ → https://haesung-m.gne.go.kr/
+
 ## 2026-12-20
 
 - 새로 생김: 부산 부산진구 한국과학영재학교 (고등학교)

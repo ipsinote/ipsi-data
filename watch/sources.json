@@ -1,8 +1,8 @@
 {
-"note": "페이지(공개판 v28.438)가 근거로 쓰는 주소 목록. ipsi-site tools/build_sources.py가 만든다. 주소·이름만 있고 원문 내용은 없다.",
-"generated": "2026-12-26",
-"ver": "v28.438",
-"count": 542,
+"note": "페이지(공개판 v28.448)가 근거로 쓰는 주소 목록. ipsi-site tools/build_sources.py가 만든다. 주소·이름만 있고 원문 내용은 없다.",
+"generated": "2026-12-27",
+"ver": "v28.448",
+"count": 553,
 "sources": [
 {
 "id": "1084a42981",
@@ -14,7 +14,7 @@
 "used": [
 "r-local-jongbu"
 ],
-"dated": "2026-11-07",
+"dated": "",
 "cycle": "w"
 },
 {
@@ -93,7 +93,7 @@
 "used": [
 "q-univ-double-accept"
 ],
-"dated": "2026-12-22",
+"dated": "",
 "cycle": "w"
 },
 {
@@ -107,7 +107,7 @@
 "q-univ-hs-origin",
 "q-univ-local-vs-seoul"
 ],
-"dated": "2026-12-23",
+"dated": "",
 "cycle": "w"
 },
 {
@@ -139,7 +139,7 @@
 "q-hs-peer-level",
 "q-univ-hs-type-diff"
 ],
-"dated": "2026-12-18",
+"dated": "",
 "cycle": "w"
 },
 {
@@ -152,7 +152,7 @@
 "used": [
 "q-hs-alimi"
 ],
-"dated": "2026-12-18",
+"dated": "",
 "cycle": "w"
 },
 {
@@ -282,6 +282,7 @@
 "n77",
 "q-hs-add-recruit",
 "q-hs-fail",
+"q-hs-local-list",
 "q-hs-types",
 "q-hs-vocational-apply"
 ],
@@ -315,7 +316,7 @@
 "used": [
 "q-csat-day-rules"
 ],
-"dated": "2026-11-07",
+"dated": "",
 "cycle": "w"
 },
 {
@@ -344,7 +345,7 @@
 "gbsSem",
 "q-hs-when"
 ],
-"dated": "2026-11-07",
+"dated": "",
 "cycle": "w"
 },
 {
@@ -359,7 +360,7 @@
 "q-contest",
 "r-contest"
 ],
-"dated": "2026-11-07",
+"dated": "",
 "cycle": "w"
 },
 {
@@ -373,11 +374,25 @@
 "q-hs-types",
 "q-med",
 "q-med-gifted",
+"q-univ-hs-type-diff",
 "r-ksa-sci",
 "r-refund"
 ],
-"dated": "2026-11-07",
+"dated": "",
 "cycle": "w"
+},
+{
+"id": "ab9f96ac0c",
+"url": "https://gbs-h.goeujb.kr/gbs-h/na/ntt/selectNttList.do?mi=3957&bbsId=2171",
+"host": "gbs-h.goeujb.kr",
+"name": "",
+"kind": "공식",
+"cat": "교육청",
+"used": [
+"gbs-h"
+],
+"dated": "",
+"cycle": "m"
 },
 {
 "id": "d515761e81",
@@ -390,7 +405,7 @@
 "q-hs-alimi",
 "q-sch-test-ratio"
 ],
-"dated": "2026-10-21",
+"dated": "",
 "cycle": "w"
 },
 {
@@ -637,7 +652,8 @@
 "kind": "공식",
 "cat": "교육청",
 "used": [
-"q-hs-gifted-vs-sci"
+"q-hs-gifted-vs-sci",
+"q-univ-hs-type-diff"
 ],
 "dated": "",
 "cycle": "w"
@@ -666,15 +682,17 @@
 "used": [
 "q-contest",
 "q-hs-gifted-vs-sci",
+"q-hs-local-list",
 "q-hs-prep",
 "q-hs-types",
 "q-med",
 "q-med-gifted",
+"q-sch-grade",
 "r-contest",
 "r-gifted-ksa",
 "r-refund"
 ],
-"dated": "2026-12-04",
+"dated": "2026-04-02",
 "cycle": "w"
 },
 {
@@ -687,7 +705,7 @@
 "used": [
 "q-hs-gifted-vs-sci"
 ],
-"dated": "2026-12-24",
+"dated": "",
 "cycle": "w"
 },
 {
@@ -716,7 +734,7 @@
 "gshs",
 "q-hs-prep"
 ],
-"dated": "2026-10-17",
+"dated": "",
 "cycle": "w"
 },
 {
@@ -824,7 +842,7 @@
 "q-hs-types",
 "r-ksa-sci"
 ],
-"dated": "2026-12-24",
+"dated": "",
 "cycle": "w"
 },
 {
@@ -930,7 +948,7 @@
 "q-hs-assign",
 "q-hs-fail"
 ],
-"dated": "2026-10-20",
+"dated": "",
 "cycle": "w"
 },
 {
@@ -950,7 +968,7 @@
 "q-hs-fl-select",
 "q-sch-grade"
 ],
-"dated": "2026-10-22",
+"dated": "",
 "cycle": "w"
 },
 {
@@ -964,7 +982,7 @@
 "q-hs-fl-select",
 "q-hs-local-list"
 ],
-"dated": "2026-10-22",
+"dated": "",
 "cycle": "w"
 },
 {
@@ -977,7 +995,7 @@
 "used": [
 "q-hs-assign"
 ],
-"dated": "2026-10-20",
+"dated": "",
 "cycle": "w"
 },
 {
@@ -991,7 +1009,7 @@
 "penSoc",
 "q-balance"
 ],
-"dated": "2026-11-17",
+"dated": "",
 "cycle": "w"
 },
 {
@@ -1032,7 +1050,7 @@
 "q-hs-choose",
 "q-sch-joint"
 ],
-"dated": "2026-10-21",
+"dated": "",
 "cycle": "w"
 },
 {
@@ -1236,7 +1254,7 @@
 "id": "64b539e7e8",
 "url": "https://jinhak.sen.go.kr/subList/20000000268",
 "host": "jinhak.sen.go.kr",
-"name": "가톨릭대 2028학년도 대학입학전형 시행계획(서울진로진학정보센터 '대입 전형 시행 계획' 표의 PDF)",
+"name": "가톨릭대 2028학년도 대학입학전형 시행계획(서울진로진학정보센터 '대입 전형 시행 계획' 표의 PDF · 14쪽)",
 "kind": "공식",
 "cat": "교육청",
 "used": [
@@ -1244,7 +1262,8 @@
 "q-med-jungsi-record",
 "q-med-quota",
 "q-med-subjects",
-"q-univ-nonsul"
+"q-univ-nonsul",
+"q-univ-nsu"
 ],
 "dated": "2026-04-30",
 "cycle": "w"
@@ -1260,7 +1279,7 @@
 "n01",
 "r-prestudy"
 ],
-"dated": "2026-11-07",
+"dated": "",
 "cycle": "w"
 },
 {
@@ -1289,7 +1308,7 @@
 "used": [
 "q-hs-assign-change"
 ],
-"dated": "2026-12-23",
+"dated": "",
 "cycle": "w"
 },
 {
@@ -1311,7 +1330,7 @@
 "q-hs-when",
 "sh27s"
 ],
-"dated": "2026-12-23",
+"dated": "",
 "cycle": "w"
 },
 {
@@ -1365,6 +1384,22 @@
 "n63"
 ],
 "dated": "2026-11-04",
+"cycle": "w"
+},
+{
+"id": "607ea4eb14",
+"url": "https://more.goe.go.kr/hagjeomje/index.do",
+"host": "more.goe.go.kr",
+"name": "경기고교학점제 지원센터 누리집 첫 화면 — 2028학년도 수능 출제 과목(자주 묻는 질문)",
+"kind": "공식",
+"cat": "교육청",
+"used": [
+"q-hs-choose",
+"q-suneung",
+"q-univ-hs-type-diff",
+"r-csat-g23"
+],
+"dated": "2026-04-08",
 "cycle": "w"
 },
 {
@@ -1469,7 +1504,7 @@
 "q-hs-when",
 "r-contest"
 ],
-"dated": "2026-11-28",
+"dated": "2026-11-04",
 "cycle": "w"
 },
 {
@@ -1503,7 +1538,7 @@
 "r-refund",
 "sh"
 ],
-"dated": "2026-12-04",
+"dated": "",
 "cycle": "w"
 },
 {
@@ -1899,8 +1934,10 @@
 "n03",
 "q-hs-attend",
 "q-hs-autonomous",
+"q-hs-fail",
 "q-hs-fl-select",
 "q-hs-jasa-select",
+"q-hs-local-list",
 "q-hs-national-jasa",
 "q-hs-sci-focus",
 "q-hs-types",
@@ -1962,16 +1999,20 @@
 "id": "8d08d4079f",
 "url": "https://www.sen.go.kr/user/bbs/BD_selectBbsList.do?q_bbsSn=1036",
 "host": "sen.go.kr",
-"name": "서울시교육청 학력평가자료실(2026년 시험 목록 — 5월 고3 날짜는 주관 교육청 공지로 확인 필요)",
+"name": "서울시교육청: 2026학년도 전국연합학력평가 시행 일정(학력평가자료실 묶음 파일)",
 "kind": "공식",
 "cat": "교육청",
 "used": [
-"hpList",
+"hak26",
+"hak27",
+"hs",
+"q-g2-winter",
 "q-mock",
 "q-past",
+"q-retake",
 "sen-hak"
 ],
-"dated": "2026-11-07 확인",
+"dated": "2026-12-26 확인",
 "cycle": "w"
 },
 {
@@ -2082,7 +2123,7 @@
 "used": [
 "q-univ-local-vs-seoul"
 ],
-"dated": "2026-12-22",
+"dated": "",
 "cycle": "m"
 },
 {
@@ -2093,7 +2134,8 @@
 "kind": "공식",
 "cat": "기타",
 "used": [
-"q-hs-add-recruit"
+"q-hs-add-recruit",
+"q-hs-local-list"
 ],
 "dated": "",
 "cycle": "m"
@@ -2109,7 +2151,7 @@
 "n30",
 "q-hs-add-recruit"
 ],
-"dated": "2026-11-25",
+"dated": "2026-11-15",
 "cycle": "m"
 },
 {
@@ -2135,7 +2177,7 @@
 "used": [
 "q-hs-credit"
 ],
-"dated": "2026-10-25",
+"dated": "",
 "cycle": "m"
 },
 {
@@ -2148,7 +2190,7 @@
 "used": [
 "q-hs-credit"
 ],
-"dated": "2026-10-25",
+"dated": "",
 "cycle": "m"
 },
 {
@@ -2161,7 +2203,22 @@
 "used": [
 "q-hs-course-change"
 ],
-"dated": "2026-11-10",
+"dated": "",
+"cycle": "m"
+},
+{
+"id": "162bdf7577",
+"url": "https://www.hscredit.kr/curriculum/intro",
+"host": "hscredit.kr",
+"name": "2022 개정 교육과정 안내(1학년 공통 과목 → 2~3학년 선택 과목), 고교학점제 누리집",
+"kind": "공식",
+"cat": "기타",
+"used": [
+"q-hs-choose",
+"q-suneung",
+"r-csat-g23"
+],
+"dated": "",
 "cycle": "m"
 },
 {
@@ -2178,7 +2235,7 @@
 "q-univ-gyogwa-subjects",
 "q-univ-hs-type-diff"
 ],
-"dated": "2026-12-12",
+"dated": "2022-12-22",
 "cycle": "m"
 },
 {
@@ -2204,7 +2261,7 @@
 "used": [
 "q-csat-day-rules"
 ],
-"dated": "2026-11-07",
+"dated": "",
 "cycle": "m"
 },
 {
@@ -2248,6 +2305,19 @@
 "cycle": "m"
 },
 {
+"id": "7bc420187f",
+"url": "https://www.knuh.kr/content/06introduce/01_01.asp",
+"host": "knuh.kr",
+"name": "경북대병원 — 병원장 인사말(본원 · 칠곡경북대병원)",
+"kind": "공식",
+"cat": "기타",
+"used": [
+"q-med-hospitals"
+],
+"dated": "",
+"cycle": "m"
+},
+{
 "id": "e29f13176d",
 "url": "https://www.kosaf.go.kr/ko/fmlyInfoAgmt.do",
 "host": "kosaf.go.kr",
@@ -2257,7 +2327,7 @@
 "used": [
 "q-hw-kosaf-consent"
 ],
-"dated": "2026-12-04",
+"dated": "",
 "cycle": "m"
 },
 {
@@ -2305,7 +2375,7 @@
 "q-local-univ",
 "q-univ-local-vs-seoul"
 ],
-"dated": "2026-12-04",
+"dated": "",
 "cycle": "m"
 },
 {
@@ -2320,7 +2390,7 @@
 "q-univ-local-vs-seoul",
 "r-tuition"
 ],
-"dated": "2026-12-21",
+"dated": "",
 "cycle": "m"
 },
 {
@@ -2406,7 +2476,7 @@
 "n03",
 "q-hs-add-recruit"
 ],
-"dated": "2026-12-16",
+"dated": "2026-11-15",
 "cycle": "m"
 },
 {
@@ -2465,12 +2535,18 @@
 "id": "04add9051b",
 "url": "https://adm-u.postech.ac.kr/wp-content/uploads/2026/03/2028학년도_POSTECH_대학입학전형_시행계획_통합.pdf",
 "host": "adm-u.postech.ac.kr",
-"name": "POSTECH 2028학년도 대학입학전형 시행계획",
+"name": "POSTECH 2028학년도 대학입학전형 시행계획(2·3쪽)",
 "kind": "공식",
 "cat": "대학 입학처",
 "used": [
 "post28",
-"q-kp"
+"q-courses",
+"q-hs-intl-courses",
+"q-kp",
+"q-semi",
+"q-suneung",
+"q-univ-calc2-geometry",
+"q-univ-med-to-eng"
 ],
 "dated": "",
 "cycle": "w"
@@ -2493,14 +2569,17 @@
 "id": "3ebe1d828d",
 "url": "https://adm-u.postech.ac.kr/wp-content/uploads/2026/05/2027학년도-POSTECH-모집요강.pdf",
 "host": "adm-u.postech.ac.kr",
-"name": "POSTECH 2027학년도 모집요강(46쪽)",
+"name": "POSTECH 2027학년도 모집요강(서류 평가 16쪽 · 과목 52쪽)",
 "kind": "공식",
 "cat": "대학 입학처",
 "used": [
 "post27",
 "q-courses",
 "q-kp",
-"q-susi-reg"
+"q-susi-reg",
+"q-univ-calc2-geometry",
+"q-univ-jungsi-satam",
+"q-univ-med-to-eng"
 ],
 "dated": "",
 "cycle": "w"
@@ -2509,11 +2588,12 @@
 "id": "65c37242c0",
 "url": "https://adm-u.unist.ac.kr/admission/community/etc.do?mode=view&articleNo=280136",
 "host": "adm-u.unist.ac.kr",
-"name": "UNIST 2028학년도 대학입학전형 시행계획(지역인재전형 PDF 5쪽)",
+"name": "UNIST 2028학년도 대학입학전형 시행계획(글 안 첨부 PDF · 2~4쪽)",
 "kind": "공식",
 "cat": "대학 입학처",
 "used": [
 "q-kp",
+"q-semi",
 "q-univ-local-hs"
 ],
 "dated": "2026-04-30",
@@ -2595,7 +2675,8 @@
 "q-univ-gyogwa-what",
 "q-univ-jungsi-record",
 "q-univ-med-to-eng",
-"q-univ-nonsul"
+"q-univ-nonsul",
+"q-univ-nsu"
 ],
 "dated": "2026-04-30",
 "cycle": "w"
@@ -2658,7 +2739,8 @@
 "q-univ-attend",
 "q-univ-gyogwa-what",
 "q-univ-hs-type-diff",
-"q-univ-naesin-compare"
+"q-univ-naesin-compare",
+"q-univ-nsu"
 ],
 "dated": "2026-04-30",
 "cycle": "w"
@@ -2701,7 +2783,7 @@
 "q-gana",
 "q-univ-jungsi-apply"
 ],
-"dated": "2026-11-13",
+"dated": "",
 "cycle": "w"
 },
 {
@@ -2784,12 +2866,15 @@
 "cat": "대학 입학처",
 "used": [
 "q-contest",
+"q-courses",
 "q-dir-reading",
 "q-gana",
 "q-hs-gifted-naesin",
+"q-hs-intl-courses",
 "q-hs-sci-gifted-jungsi",
 "q-hs-sci-naesin",
 "q-kp",
+"q-suneung",
 "q-univ-calc2-geometry",
 "q-univ-med-to-eng",
 "q-univ-nonsul"
@@ -2801,11 +2886,12 @@
 "id": "ab0ec5b344",
 "url": "https://admission.kaist.ac.kr/wz/api/common/files/download/undergraduate/pdf/2027%ED%95%99%EB%85%84%EB%8F%84%20%ED%95%99%EC%82%AC%EA%B3%BC%EC%A0%95%20%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95_%EC%88%98%EB%8A%A5%EC%9A%B0%EC%88%98%EC%9E%90%EC%A0%84%ED%98%95.pdf",
 "host": "admission.kaist.ac.kr",
-"name": "KAIST 2027학년도 학사과정 모집요강(수능우수자전형)",
+"name": "KAIST 2027학년도 학사과정 모집요강(수능우수자전형 53쪽)",
 "kind": "공식",
 "cat": "대학 입학처",
 "used": [
-"q-kp"
+"q-kp",
+"q-univ-jungsi-satam"
 ],
 "dated": "",
 "cycle": "w"
@@ -2927,7 +3013,7 @@
 "q-univ-jungsi-chungwon",
 "q-univ-jungsi-satam"
 ],
-"dated": "2026-12-23",
+"dated": "",
 "cycle": "w"
 },
 {
@@ -3034,7 +3120,7 @@
 "used": [
 "q-info-month"
 ],
-"dated": "2026-11-07",
+"dated": "",
 "cycle": "w"
 },
 {
@@ -3089,6 +3175,7 @@
 "q-med-jungsi-record",
 "q-med-quota",
 "q-med-subjects",
+"q-semi",
 "q-snu",
 "q-suneung",
 "q-susi",
@@ -3099,8 +3186,7 @@
 "q-univ-gyogwa-subjects",
 "q-univ-hs-type-diff",
 "q-univ-jaesu-2028",
-"q-univ-jungsi-only",
-"q-univ-jungsi-record"
+"q-univ-jungsi-only"
 ],
 "dated": "2026-04-30",
 "cycle": "w"
@@ -3147,7 +3233,7 @@
 "r-snu-jungsi-naesin",
 "snu27j"
 ],
-"dated": "2026-12-16",
+"dated": "2026-08-28",
 "cycle": "w"
 },
 {
@@ -3217,6 +3303,7 @@
 "q-univ-jungsi-record",
 "q-univ-med-to-eng",
 "q-univ-nonsul",
+"q-univ-nsu",
 "q-univ-susi-type-choose"
 ],
 "dated": "2026-04-30",
@@ -3282,6 +3369,19 @@
 "cycle": "w"
 },
 {
+"id": "2c2d3eed16",
+"url": "https://admission.yonsei.ac.kr/mirae/admission/html/rolling/previous.asp",
+"host": "admission.yonsei.ac.kr",
+"name": "",
+"kind": "공식",
+"cat": "대학 입학처",
+"used": [
+"yonsei-m"
+],
+"dated": "",
+"cycle": "m"
+},
+{
 "id": "105da54657",
 "url": "https://admission.yonsei.ac.kr/mirae/upload/guide/202609010938064GNJCJ.PDF",
 "host": "admission.yonsei.ac.kr",
@@ -3291,7 +3391,7 @@
 "used": [
 "q-med-jungsi-record"
 ],
-"dated": "2026-11-03",
+"dated": "",
 "cycle": "w"
 },
 {
@@ -3331,6 +3431,19 @@
 "q-info-month"
 ],
 "dated": "2026-04-20",
+"cycle": "w"
+},
+{
+"id": "6afda9396c",
+"url": "https://admission.yonsei.ac.kr/seoul/admission/html/rolling/noticeView.asp?BBS_NO=3572&s_code=BBS_SUBJECT&s_data=&s_page=1",
+"host": "admission.yonsei.ac.kr",
+"name": "연세대 2027학년도 수시 1차 충원 합격자 발표 일정·등록 기간 변경 공지",
+"kind": "공식",
+"cat": "대학 입학처",
+"used": [
+"q-univ-chungwon-call"
+],
+"dated": "2026-12-23",
 "cycle": "w"
 },
 {
@@ -3387,7 +3500,8 @@
 "q-susi",
 "q-univ-gyogwa-subjects",
 "q-univ-gyogwa-what",
-"q-univ-jungsi-record"
+"q-univ-jungsi-record",
+"q-univ-nsu"
 ],
 "dated": "",
 "cycle": "w"
@@ -3402,7 +3516,7 @@
 "used": [
 "q-univ-double-accept"
 ],
-"dated": "2026-12-22",
+"dated": "",
 "cycle": "w"
 },
 {
@@ -3455,6 +3569,19 @@
 "q-univ-edu-quota"
 ],
 "dated": "",
+"cycle": "w"
+},
+{
+"id": "a6b086963f",
+"url": "https://www.dgist.ac.kr/adm/",
+"host": "dgist.ac.kr",
+"name": "DGIST 2028학년도 학부 입학전형 시행 계획(입학 누리집 공지 첨부 · 2쪽)",
+"kind": "공식",
+"cat": "대학 입학처",
+"used": [
+"q-semi"
+],
+"dated": "2026-04-29",
 "cycle": "w"
 },
 {
@@ -3597,7 +3724,7 @@
 "used": [
 "q-med-subjects"
 ],
-"dated": "2026-12-19",
+"dated": "",
 "cycle": "w"
 },
 {
@@ -3638,7 +3765,8 @@
 "used": [
 "q-hs-gifted-naesin",
 "q-hs-sci-naesin",
-"q-kp"
+"q-kp",
+"q-semi"
 ],
 "dated": "2026-04-27",
 "cycle": "w"
@@ -3759,7 +3887,7 @@
 "q-susi-reg",
 "q-univ-jungsi-record"
 ],
-"dated": "2026-11-02",
+"dated": "2026-08-31",
 "cycle": "w"
 },
 {
@@ -3805,7 +3933,7 @@
 "id": "2b6b1e9ebf",
 "url": "https://go.pusan.ac.kr/college_2016/pages/index.asp?p=50&b=B_1_1&bn=49436&m=read",
 "host": "go.pusan.ac.kr",
-"name": "부산대 2028학년도 대학입학전형 시행계획",
+"name": "부산대 2028학년도 대학입학전형 기본계획",
 "kind": "공식",
 "cat": "대학 입학처",
 "used": [
@@ -3930,7 +4058,7 @@
 "used": [
 "q-med-jungsi-interview"
 ],
-"dated": "2026-12-23",
+"dated": "",
 "cycle": "w"
 },
 {
@@ -4014,7 +4142,7 @@
 "used": [
 "q-med-jungsi-interview"
 ],
-"dated": "2026-12-23",
+"dated": "",
 "cycle": "w"
 },
 {
@@ -4081,7 +4209,7 @@
 "used": [
 "q-med-jungsi-record"
 ],
-"dated": "2026-11-03",
+"dated": "",
 "cycle": "w"
 },
 {
@@ -4134,7 +4262,7 @@
 "used": [
 "q-univ-jongbu"
 ],
-"dated": "2026-10-25",
+"dated": "",
 "cycle": "w"
 },
 {
@@ -4176,7 +4304,7 @@
 "used": [
 "q-med-jungsi-interview"
 ],
-"dated": "2026-12-16",
+"dated": "",
 "cycle": "w"
 },
 {
@@ -4206,7 +4334,7 @@
 "used": [
 "q-med-jungsi-interview"
 ],
-"dated": "2026-12-23",
+"dated": "",
 "cycle": "w"
 },
 {
@@ -4290,7 +4418,7 @@
 "q-med-jungsi-interview",
 "q-med-jungsi-record"
 ],
-"dated": "2026-12-23",
+"dated": "",
 "cycle": "w"
 },
 {
@@ -4352,7 +4480,7 @@
 "q-med-jungsi-record",
 "q-univ-jungsi-apply"
 ],
-"dated": "2026-12-23",
+"dated": "",
 "cycle": "w"
 },
 {
@@ -4512,7 +4640,7 @@
 "used": [
 "q-med-jungsi-record"
 ],
-"dated": "2026-11-03",
+"dated": "",
 "cycle": "w"
 },
 {
@@ -4551,7 +4679,7 @@
 "used": [
 "q-med-jungsi-interview"
 ],
-"dated": "2026-12-23",
+"dated": "",
 "cycle": "w"
 },
 {
@@ -4647,19 +4775,6 @@
 "cycle": "w"
 },
 {
-"id": "97c75b5aaf",
-"url": "https://med.knu.ac.kr/pages/sub.htm?nav_code=knu1670508574",
-"host": "med.knu.ac.kr",
-"name": "경북대 의과대학 — 입학 가이드(임상실습)",
-"kind": "공식",
-"cat": "대학 입학처",
-"used": [
-"q-med-hospitals"
-],
-"dated": "",
-"cycle": "w"
-},
-{
 "id": "0a9dc92fe1",
 "url": "https://medical.jejunu.ac.kr/medical/guide/premedical.htm",
 "host": "medical.jejunu.ac.kr",
@@ -4708,7 +4823,7 @@
 "used": [
 "q-med-jungsi-interview"
 ],
-"dated": "2026-12-23",
+"dated": "",
 "cycle": "w"
 },
 {
@@ -4769,7 +4884,7 @@
 "q-univ-jungsi-satam",
 "q-univ-rural"
 ],
-"dated": "2026-12-16",
+"dated": "",
 "cycle": "w"
 },
 {
@@ -4836,6 +4951,7 @@
 "cat": "대학 입학처",
 "used": [
 "q-courses",
+"q-hs-intl-courses",
 "q-med-subjects",
 "q-suneung",
 "q-univ-calc2-geometry",
@@ -4854,7 +4970,7 @@
 "used": [
 "q-info-month"
 ],
-"dated": "2026-11-14",
+"dated": "",
 "cycle": "w"
 },
 {
@@ -4893,7 +5009,7 @@
 "used": [
 "q-univ-banshu"
 ],
-"dated": "2026-12-25",
+"dated": "",
 "cycle": "w"
 },
 {
@@ -4906,7 +5022,7 @@
 "used": [
 "q-univ-free-major"
 ],
-"dated": "2026-12-25",
+"dated": "",
 "cycle": "w"
 },
 {
@@ -4919,7 +5035,7 @@
 "used": [
 "q-univ-free-major"
 ],
-"dated": "2026-12-25",
+"dated": "",
 "cycle": "w"
 },
 {
@@ -4931,6 +5047,45 @@
 "cat": "대학 입학처",
 "used": [
 "q-med"
+],
+"dated": "",
+"cycle": "w"
+},
+{
+"id": "e80ec1d468",
+"url": "https://semi.gist.ac.kr/prog/bbsArticle/BBSMSTR_000000012229/list.do",
+"host": "semi.gist.ac.kr",
+"name": "GIST 반도체공학과 누리집 — 자주 묻는 질문(전과 · 대여장학생)",
+"kind": "공식",
+"cat": "대학 입학처",
+"used": [
+"q-semi"
+],
+"dated": "",
+"cycle": "w"
+},
+{
+"id": "9951777c39",
+"url": "https://semi.postech.ac.kr/semi/department/curriculum.do",
+"host": "semi.postech.ac.kr",
+"name": "POSTECH 반도체공학과 누리집 — 졸업 후 진로",
+"kind": "공식",
+"cat": "대학 입학처",
+"used": [
+"q-semi"
+],
+"dated": "",
+"cycle": "w"
+},
+{
+"id": "6451ece175",
+"url": "https://semi.postech.ac.kr/semi/department/scholarship.do",
+"host": "semi.postech.ac.kr",
+"name": "POSTECH 반도체공학과 누리집 — 장학제도(3~4학년 삼성전자 대여 장학생 선발 시험)",
+"kind": "공식",
+"cat": "대학 입학처",
+"used": [
+"q-semi"
 ],
 "dated": "",
 "cycle": "w"
@@ -4991,7 +5146,7 @@
 "used": [
 "q-univ-banshu"
 ],
-"dated": "2026-12-25",
+"dated": "",
 "cycle": "w"
 },
 {
@@ -5032,7 +5187,7 @@
 "q-choejeo",
 "snu26guide"
 ],
-"dated": "2026-10-17",
+"dated": "",
 "cycle": "w"
 },
 {
@@ -5045,7 +5200,7 @@
 "used": [
 "q-univ-banshu"
 ],
-"dated": "2026-12-25",
+"dated": "",
 "cycle": "w"
 },
 {
@@ -5088,7 +5243,7 @@
 "q-univ-jungsi-satam",
 "q-univ-rural"
 ],
-"dated": "2026-12-16",
+"dated": "2026-09-01",
 "cycle": "w"
 },
 {
@@ -5151,6 +5306,7 @@
 "q-univ-hs-type-diff",
 "q-univ-med-to-eng",
 "q-yk",
+"r-csat-g23",
 "r-joint-more",
 "ysCourse"
 ],
@@ -5161,7 +5317,7 @@
 "id": "69030fdb49",
 "url": "https://www2.yonsei.ac.kr/entrance/plan/2028_plan.pdf",
 "host": "www2.yonsei.ac.kr",
-"name": "연세대학교 2028학년도 입학전형 시행계획(서울캠퍼스, 2026.04.)",
+"name": "연세대 2028학년도 입학전형 시행계획(11쪽 추천형 · 15쪽 농어촌)",
 "kind": "공식",
 "cat": "대학 입학처",
 "used": [
@@ -5210,7 +5366,7 @@
 "q-semi",
 "q-univ-double-accept"
 ],
-"dated": "2026-12-22",
+"dated": "",
 "cycle": "w"
 },
 {
@@ -5410,6 +5566,19 @@
 "q-sch-violence"
 ],
 "dated": "2023-04-12",
+"cycle": "w"
+},
+{
+"id": "db9f5bd6cb",
+"url": "https://www.korea.kr/briefing/policyBriefingView.do?newsId=156593725",
+"host": "korea.kr",
+"name": "교육부 2028 대입 개편 시안 브리핑(수능 과목을 배우는 학년 질문·답)",
+"kind": "공식",
+"cat": "법령·정부",
+"used": [
+"r-csat-g23"
+],
+"dated": "2023-10-10",
 "cycle": "w"
 },
 {
@@ -6369,7 +6538,7 @@
 "used": [
 "q-hs-sci-naesin"
 ],
-"dated": "2026-12-23",
+"dated": "",
 "cycle": "w"
 },
 {
@@ -6425,7 +6594,7 @@
 "used": [
 "q-hs-prep"
 ],
-"dated": "2026-12-24",
+"dated": "",
 "cycle": "w"
 },
 {
@@ -6481,7 +6650,7 @@
 "used": [
 "q-med-hospitals"
 ],
-"dated": "",
+"dated": "2026-10-02",
 "cycle": "w"
 },
 {
@@ -6508,7 +6677,7 @@
 "used": [
 "q-sch-violence"
 ],
-"dated": "2026-11-07",
+"dated": "",
 "cycle": "w"
 },
 {
@@ -6554,7 +6723,7 @@
 "id": "d90ec8b62a",
 "url": "https://ddsciencehs.djsch.kr/sub/info.do?m=0202&s=ddsciencehs",
 "host": "ddsciencehs.djsch.kr",
-"name": "대전동신과학고 2027학년도 입학전형 요강 — 05 전형 일정(학교 누리집)",
+"name": "대전동신과학고 2027학년도 입학전형 요강 — 05 전형 일정(공식 PDF)",
 "kind": "공식",
 "cat": "영재교육",
 "used": [
@@ -6716,7 +6885,7 @@
 "qdev102104",
 "qdev102105"
 ],
-"dated": "2026-12-04",
+"dated": "2026-07-31",
 "cycle": "w"
 },
 {
@@ -6730,6 +6899,7 @@
 "medNotice",
 "q-med",
 "q-med-hospitals",
+"q-med-local-move",
 "q-med-quota",
 "q-med-regions"
 ],
@@ -6980,7 +7150,7 @@
 "q-med-jungsi-interview",
 "q-univ-jungsi-apply"
 ],
-"dated": "2026-12-16",
+"dated": "2026-07-31",
 "cycle": "w"
 },
 {
@@ -7228,6 +7398,19 @@
 "cycle": "m"
 },
 {
+"id": "7dd6eeff64",
+"url": "https://www.suneung.re.kr/boardCnts/list.do?boardID=1500237&m=0403&s=suneung",
+"host": "suneung.re.kr",
+"name": "",
+"kind": "공식",
+"cat": "입시 공식 기관",
+"used": [
+"kice-ex28"
+],
+"dated": "",
+"cycle": "m"
+},
+{
 "id": "bd0f9edd31",
 "url": "https://www.suneung.re.kr/sub/info.do?m=0102&s=suneung",
 "host": "suneung.re.kr",
@@ -7238,7 +7421,7 @@
 "kiceApply",
 "q-retake"
 ],
-"dated": "2026-10-17",
+"dated": "",
 "cycle": "w"
 },
 {
@@ -7293,7 +7476,9 @@
 "ksaSite",
 "q-direction",
 "q-hs-ksa-jangyeongsil",
+"q-hs-local-list",
 "q-hs-prep",
+"q-sch-grade",
 "r-ksa-multi"
 ],
 "dated": "2026-10-18",
@@ -7340,7 +7525,7 @@
 "q-hs-when",
 "r-gifted-ksa"
 ],
-"dated": "2026-11-08",
+"dated": "",
 "cycle": "w"
 },
 {
@@ -7597,14 +7782,16 @@
 "gs",
 "gsa27",
 "q-hs-gifted-vs-sci",
+"q-hs-local-list",
 "q-hs-types",
 "q-hs-when",
 "q-med",
 "q-med-gifted",
+"q-univ-hs-type-diff",
 "r-gifted-ksa",
 "r-ksa-multi"
 ],
-"dated": "2026-12-24",
+"dated": "",
 "cycle": "w"
 },
 {
@@ -7790,7 +7977,7 @@
 "used": [
 "q-hs-gifted-vs-sci"
 ],
-"dated": "2026-11-20",
+"dated": "",
 "cycle": "w"
 },
 {
@@ -7802,9 +7989,11 @@
 "cat": "학교",
 "used": [
 "q-hs-gifted-naesin",
-"q-hs-gifted-vs-sci"
+"q-hs-gifted-vs-sci",
+"q-hs-peer-level",
+"q-univ-hs-type-diff"
 ],
-"dated": "2026-12-24",
+"dated": "",
 "cycle": "w"
 },
 {
@@ -7844,7 +8033,7 @@
 "n51",
 "q-hs-add-recruit"
 ],
-"dated": "2026-12-19",
+"dated": "",
 "cycle": "w"
 },
 {
@@ -7855,6 +8044,7 @@
 "kind": "공식",
 "cat": "학교",
 "used": [
+"q-hs-local-list",
 "r-gifted-ksa"
 ],
 "dated": "",

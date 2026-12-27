@@ -1041,7 +1041,7 @@ def live_only(targets, auto, today):
         fresh = (today - datetime.date.fromisoformat(str(auto.get('made'))[:10])).days <= 14
     except ValueError:
         fresh = False
-    if not live or not fresh:
+    if live is None or not fresh:   # 빈 목록([])은 '일정이 남은 곳 없음'이라는 뜻 — 칸이 없는 것(None)과 다름
         return targets, []
     keep = [t for t in targets if t['id'] in live or t['id'].startswith('u-')]
     return keep, [{'id': t['id'], 'org': t.get('org', t['id'])} for t in targets if t not in keep]

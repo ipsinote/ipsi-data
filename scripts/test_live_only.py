@@ -9,6 +9,7 @@ tg = [{'id': 'n12', 'org': '남음'}, {'id': 'n00', 'org': '손 뗌'}, {'id': 'n
 k, r = fo.live_only(tg, {'live': ['n12'], 'made': '2026-12-27'}, T)
 ok([t['id'] for t in k] == ['n12', 'u-snu'] and [x['id'] for x in r] == ['n00', 'n01'], '남은 곳과 입학처 게시판만 읽음')
 ok(fo.live_only(tg, {'made': '2026-12-27'}, T) == (tg, []), 'live 칸이 없으면 모두 읽음(옛 목록)')
+ok([t['id'] for t in fo.live_only(tg, {'live': [], 'made': '2026-12-27'}, T)[0]] == ['u-snu'], 'live가 빈 목록이면 기관은 모두 쉼(일정이 남은 곳이 없는 철)')
 ok(fo.live_only(tg, {'live': ['n12'], 'made': '2026-12-01'}, T) == (tg, []), '목록이 14일 넘게 낡으면 모두 읽음')
 ok(fo.live_only(tg, {'live': ['n12']}, T) == (tg, []), '만든 날이 없으면 모두 읽음')
 d = tempfile.mkdtemp(); w = lambda n, o: json.dump(o, open(os.path.join(d, n), 'w', encoding='utf-8'), ensure_ascii=False)

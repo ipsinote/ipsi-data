@@ -1,5 +1,5 @@
 {
- "at": "2026-12-27T15:40:41+09:00",
+ "at": "2026-12-27T23:07:45+09:00",
  "targets": 28,
  "withDates": 13,
  "blockedAll": [
@@ -1005,7 +1005,7 @@
   },
   "https://www.jbe.go.kr": {
    "http": "error",
-   "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+   "error": "HTTPSConnectionPool(host='www.jbe.go.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutio",
    "kind": "unreachable"
   },
   "https://www.jge.go.kr": {

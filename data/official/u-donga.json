@@ -1,0 +1,36 @@
+{
+ "id": "u-donga",
+ "org": "동아대",
+ "what": "2027 수시·정시 모집요강(PDF) — 대학 카드 날짜 다시 확인용",
+ "checkedAt": "2026-12-28T21:41:35+09:00",
+ "opened": [
+  {
+   "url": "https://ent.donga.ac.kr/upload/BBS0021/20260827163527S5RCTH.PDF",
+   "status": "ok"
+  }
+ ],
+ "notices": [],
+ "ged": [],
+ "titles": [
+  {
+   "url": "https://ent.donga.ac.kr/upload/BBS0021/20260827163527S5RCTH.PDF",
+   "title": "첨부: 20260827163527S5RCTH.PDF"
+  }
+ ],
+ "files": [
+  {
+   "url": "https://ent.donga.ac.kr/upload/BBS0021/20260827163527S5RCTH.PDF",
+   "name": "20260827163527S5RCTH.PDF",
+   "status": "ok",
+   "direct": true,
+   "type": "pdf",
+   "bytes": 17162904,
+   "sha1": "0b116deef439",
+   "reader": "ocr",
+   "lines": 0
+  }
+ ],
+ "lines": [],
+ "status": "found-no-dates",
+ "route": 1
+}

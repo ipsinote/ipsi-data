@@ -2,11 +2,11 @@
  "id": "u-eulji",
  "org": "을지대",
  "what": "2027 수시·정시 모집요강(PDF) — 대학 카드 날짜 다시 확인용",
- "checkedAt": "2026-12-28T21:17:05+09:00",
+ "checkedAt": "2026-12-28T21:40:33+09:00",
  "opened": [
   {
    "url": "https://admission.eulji.ac.kr/webshr/univ/download/ipsi/2027/2027sy_eu_susiguide.pdf",
-   "status": "too-big"
+   "status": "ok"
   },
   {
    "url": "https://admission.eulji.ac.kr/webshr/univ/download/ipsi/2027/2027sy_eu_jungsiguide.pdf",
@@ -17,11 +17,25 @@
  "ged": [],
  "titles": [
   {
+   "url": "https://admission.eulji.ac.kr/webshr/univ/download/ipsi/2027/2027sy_eu_susiguide.pdf",
+   "title": "첨부: 2027sy_eu_susiguide.pdf"
+  },
+  {
    "url": "https://admission.eulji.ac.kr/webshr/univ/download/ipsi/2027/2027sy_eu_jungsiguide.pdf",
    "title": "첨부: 2027sy_eu_jungsiguide.pdf"
   }
  ],
  "files": [
+  {
+   "url": "https://admission.eulji.ac.kr/webshr/univ/download/ipsi/2027/2027sy_eu_susiguide.pdf",
+   "name": "2027sy_eu_susiguide.pdf",
+   "status": "ok",
+   "direct": true,
+   "type": "pdf",
+   "bytes": 42471271,
+   "sha1": "bc5a459ce6a7",
+   "lines": 10
+  },
   {
    "url": "https://admission.eulji.ac.kr/webshr/univ/download/ipsi/2027/2027sy_eu_jungsiguide.pdf",
    "name": "2027sy_eu_jungsiguide.pdf",
@@ -34,6 +48,113 @@
   }
  ],
  "lines": [
+  {
+   "text": "- 우편 및 방문 접수 미실시 | 2026. 9. 14.(월) ~ 9. 18.(금) 18:00까지",
+   "dates": [
+    "2026-09-14",
+    "2026-09-18"
+   ],
+   "words": [
+    "접수"
+   ],
+   "src": "https://admission.eulji.ac.kr/webshr/univ/download/ipsi/2027/2027sy_eu_susiguide.pdf"
+  },
+  {
+   "text": "- 제출방법: 해당고교 담당교사가 원서접수 사이트(진학사)에서 추천여부 체크 | 2026. 9. 18.(금) 17:00까지 도착완료 하여야 함",
+   "dates": [
+    "2026-09-18"
+   ],
+   "words": [
+    "원서",
+    "접수"
+   ],
+   "src": "https://admission.eulji.ac.kr/webshr/univ/download/ipsi/2027/2027sy_eu_susiguide.pdf"
+  },
+  {
+   "text": "※ 원서접수 기간 전 개인 신청 필요(신청기간: 8. 24.(월) ~ 9. 11.(금) 18:00)",
+   "dates": [
+    "2026-08-24",
+    "2026-09-11"
+   ],
+   "words": [
+    "원서",
+    "접수"
+   ],
+   "src": "https://admission.eulji.ac.kr/webshr/univ/download/ipsi/2027/2027sy_eu_susiguide.pdf"
+  },
+  {
+   "text": "발표일자 | 2026. 11. 18.(수)",
+   "dates": [
+    "2026-11-18"
+   ],
+   "words": [
+    "발표"
+   ],
+   "src": "https://admission.eulji.ac.kr/webshr/univ/download/ipsi/2027/2027sy_eu_susiguide.pdf"
+  },
+  {
+   "text": "발표일자 | 2026. 12. 18.(금)",
+   "dates": [
+    "2026-12-18"
+   ],
+   "words": [
+    "발표"
+   ],
+   "src": "https://admission.eulji.ac.kr/webshr/univ/download/ipsi/2027/2027sy_eu_susiguide.pdf"
+  },
+  {
+   "text": "2) 최초 합격자 등록일정(문서등록) : 2026. 12. 21.(월) ~ 12. 23.(수)",
+   "dates": [
+    "2026-12-21",
+    "2026-12-23"
+   ],
+   "words": [
+    "등록"
+   ],
+   "src": "https://admission.eulji.ac.kr/webshr/univ/download/ipsi/2027/2027sy_eu_susiguide.pdf"
+  },
+  {
+   "text": "- 문서등록 기간 내에 정상적으로 문서등록을 한 합격자는 반드시 등록금 납부기간(2027. 2. 10.(수) ~ 2. 12.(금))에 등록금 납부 필수",
+   "dates": [
+    "2027-02-10",
+    "2027-02-12"
+   ],
+   "words": [
+    "등록"
+   ],
+   "src": "https://admission.eulji.ac.kr/webshr/univ/download/ipsi/2027/2027sy_eu_susiguide.pdf"
+  },
+  {
+   "text": "다. 최종 등록금 납부(본 등록) | - 납부일정: 2027. 2. 10.(수) ~ 2. 12.(금)",
+   "dates": [
+    "2027-02-10",
+    "2027-02-12"
+   ],
+   "words": [
+    "등록"
+   ],
+   "src": "https://admission.eulji.ac.kr/webshr/univ/download/ipsi/2027/2027sy_eu_susiguide.pdf"
+  },
+  {
+   "text": "라. 면접고사 | 1) 고사일자: 2026. 9. 19.(토)",
+   "dates": [
+    "2026-09-19"
+   ],
+   "words": [
+    "면접"
+   ],
+   "src": "https://admission.eulji.ac.kr/webshr/univ/download/ipsi/2027/2027sy_eu_susiguide.pdf"
+  },
+  {
+   "text": "다. 면접고사 | 1) 고사일자 : 2026. 11. 21.(토)",
+   "dates": [
+    "2026-11-21"
+   ],
+   "words": [
+    "면접"
+   ],
+   "src": "https://admission.eulji.ac.kr/webshr/univ/download/ipsi/2027/2027sy_eu_susiguide.pdf"
+  },
   {
    "text": "원서접수 | 2027. 1. 4.(월) ~ 1. 7.(목) 18:00 마감",
    "dates": [

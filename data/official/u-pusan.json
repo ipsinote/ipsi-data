@@ -1,0 +1,686 @@
+{
+ "id": "u-pusan",
+ "org": "부산대",
+ "what": "2027 수시·정시 모집요강(PDF) — 대학 카드 날짜 다시 확인용",
+ "checkedAt": "2026-12-28T21:42:25+09:00",
+ "opened": [
+  {
+   "url": "https://go.pusan.ac.kr/down/mojib/RF(0)_2607079150.pdf",
+   "status": "ok"
+  },
+  {
+   "url": "https://go.pusan.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=4436",
+   "status": "ok"
+  }
+ ],
+ "notices": [],
+ "ged": [],
+ "titles": [
+  {
+   "url": "https://go.pusan.ac.kr/down/mojib/RF(0)_2607079150.pdf",
+   "title": "첨부: RF(0)_2607079150.pdf"
+  },
+  {
+   "url": "https://go.pusan.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=4436",
+   "title": "첨부: new_download_file.asp"
+  }
+ ],
+ "files": [
+  {
+   "url": "https://go.pusan.ac.kr/down/mojib/RF(0)_2607079150.pdf",
+   "name": "RF(0)_2607079150.pdf",
+   "status": "ok",
+   "direct": true,
+   "type": "pdf",
+   "bytes": 7664764,
+   "sha1": "fe719b279d25",
+   "lines": 31
+  },
+  {
+   "url": "https://go.pusan.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=4436",
+   "name": "new_download_file.asp",
+   "status": "ok",
+   "direct": true,
+   "type": "pdf",
+   "bytes": 1755743,
+   "sha1": "e37a01c15f43",
+   "lines": 40
+  }
+ ],
+ "lines": [
+  {
+   "text": "1 원서 접수 기간 : 2026. 9. 8.(화) 10:00 ~ 9. 11.(금) 17:00 (오후 5시)",
+   "dates": [
+    "2026-09-08",
+    "2026-09-11"
+   ],
+   "words": [
+    "원서",
+    "접수"
+   ],
+   "src": "https://go.pusan.ac.kr/down/mojib/RF(0)_2607079150.pdf"
+  },
+  {
+   "text": "•면접 12. 5.(토)",
+   "dates": [
+    "2026-12-05"
+   ],
+   "words": [
+    "면접"
+   ],
+   "src": "https://go.pusan.ac.kr/down/mojib/RF(0)_2607079150.pdf"
+  },
+  {
+   "text": "• 원서접수 : | 9. 8.(화) 10시",
+   "dates": [
+    "2026-09-08"
+   ],
+   "words": [
+    "원서",
+    "접수"
+   ],
+   "src": "https://go.pusan.ac.kr/down/mojib/RF(0)_2607079150.pdf"
+  },
+  {
+   "text": "최초 합격자 온라인 문서등록 | 12. 21.(월) 10:00 ~ 23.(수) 16:00",
+   "dates": [
+    "2026-12-21"
+   ],
+   "words": [
+    "등록"
+   ],
+   "src": "https://go.pusan.ac.kr/down/mojib/RF(0)_2607079150.pdf"
+  },
+  {
+   "text": "3차 충원합격자 발표에 한해 개별 통보함 | 12. 29.(화) 18:00까지 (개별 통보)",
+   "dates": [
+    "2026-12-29"
+   ],
+   "words": [
+    "발표",
+    "충원"
+   ],
+   "src": "https://go.pusan.ac.kr/down/mojib/RF(0)_2607079150.pdf"
+  },
+  {
+   "text": "3차 충원합격자 발표에 한해 개별 통보함 | 12. 24.(목) 18:00 ~ 27.(일) 12:00",
+   "dates": [
+    "2026-12-24"
+   ],
+   "words": [
+    "발표",
+    "충원"
+   ],
+   "src": "https://go.pusan.ac.kr/down/mojib/RF(0)_2607079150.pdf"
+  },
+  {
+   "text": "기간 내 온라인 문서등록을 반드시 해야 함 | 12. 30.(수) 10:00 ~ 16:00",
+   "dates": [
+    "2026-12-30"
+   ],
+   "words": [
+    "등록"
+   ],
+   "src": "https://go.pusan.ac.kr/down/mojib/RF(0)_2607079150.pdf"
+  },
+  {
+   "text": "등록금 납부 | 2027. 2. 10.(수) 10:00 ~ 12.(금) 16:00",
+   "dates": [
+    "2027-02-10"
+   ],
+   "words": [
+    "등록"
+   ],
+   "src": "https://go.pusan.ac.kr/down/mojib/RF(0)_2607079150.pdf"
+  },
+  {
+   "text": "3 제출방법 : 서류는 등기우편 접수만 가능합니다.(방문 제출 불가) | 가) 서류 제출 기간 : 2026. 9. 8.(화) ~ 14.(월)",
+   "dates": [
+    "2026-09-08"
+   ],
+   "words": [
+    "접수"
+   ],
+   "src": "https://go.pusan.ac.kr/down/mojib/RF(0)_2607079150.pdf"
+  },
+  {
+   "text": "3 제출방법 : 서류는 등기우편 접수만 가능합니다.(방문 제출 불가) | 나) 등기우편은 서류제출 마감일[2026. 9. 14.(월)] 소인까지 유효합니다.",
+   "dates": [
+    "2026-09-14"
+   ],
+   "words": [
+    "접수"
+   ],
+   "src": "https://go.pusan.ac.kr/down/mojib/RF(0)_2607079150.pdf"
+  },
+  {
+   "text": "▣ 제출방법 : 등기우편 접수만 가능하며, 2027. 2. 24.(수) 소인까지 유효합니다.(방문 제출 불가)",
+   "dates": [
+    "2027-02-24"
+   ],
+   "words": [
+    "접수"
+   ],
+   "src": "https://go.pusan.ac.kr/down/mojib/RF(0)_2607079150.pdf"
+  },
+  {
+   "text": "3차 충원합격자 | 2026. 12. 24.(목) 18:00",
+   "dates": [
+    "2026-12-24"
+   ],
+   "words": [
+    "충원"
+   ],
+   "src": "https://go.pusan.ac.kr/down/mojib/RF(0)_2607079150.pdf"
+  },
+  {
+   "text": "다) 등록금 납부 기간 : 2027. 2. 10.(수) 10:00 ~ 2. 12.(금) 16:00",
+   "dates": [
+    "2027-02-10",
+    "2027-02-12"
+   ],
+   "words": [
+    "등록"
+   ],
+   "src": "https://go.pusan.ac.kr/down/mojib/RF(0)_2607079150.pdf"
+  },
+  {
+   "text": "* 온라인 문서등록을 완료하더라도 등록금 납부 기간[2027. 2. 10.(수) 10:00 ~ 2. 12.(금) 16:00] 내 등록금을 반드시 납부해야 함",
+   "dates": [
+    "2027-02-10",
+    "2027-02-12"
+   ],
+   "words": [
+    "등록"
+   ],
+   "src": "https://go.pusan.ac.kr/down/mojib/RF(0)_2607079150.pdf"
+  },
+  {
+   "text": "9. 8.(화) 10시 ~ 11.(금) 17시 - 인터넷 원서접수",
+   "dates": [
+    "2026-09-08"
+   ],
+   "words": [
+    "원서",
+    "접수"
+   ],
+   "src": "https://go.pusan.ac.kr/down/mojib/RF(0)_2607079150.pdf"
+  },
+  {
+   "text": "최초 합격자 발표 | 12. 18.(금) 16시",
+   "dates": [
+    "2026-12-18"
+   ],
+   "words": [
+    "발표"
+   ],
+   "src": "https://go.pusan.ac.kr/down/mojib/RF(0)_2607079150.pdf"
+  },
+  {
+   "text": "1단계 합격자 발표 | 12. 1.(화) 16시",
+   "dates": [
+    "2026-12-01"
+   ],
+   "words": [
+    "발표"
+   ],
+   "src": "https://go.pusan.ac.kr/down/mojib/RF(0)_2607079150.pdf"
+  },
+  {
+   "text": "면접고사 | 12. 5.(토)",
+   "dates": [
+    "2026-12-05"
+   ],
+   "words": [
+    "면접"
+   ],
+   "src": "https://go.pusan.ac.kr/down/mojib/RF(0)_2607079150.pdf"
+  },
+  {
+   "text": "원서접수 9. 8.(화) 10시 ~ 11.(금) 17시 - 인터넷 원서접수",
+   "dates": [
+    "2026-09-08"
+   ],
+   "words": [
+    "원서",
+    "접수"
+   ],
+   "src": "https://go.pusan.ac.kr/down/mojib/RF(0)_2607079150.pdf"
+  },
+  {
+   "text": "발표 | 12. 18.(금) 16시",
+   "dates": [
+    "2026-12-18"
+   ],
+   "words": [
+    "발표"
+   ],
+   "src": "https://go.pusan.ac.kr/down/mojib/RF(0)_2607079150.pdf"
+  },
+  {
+   "text": "원서접수 | 9. 8.(화) 10:00 ~",
+   "dates": [
+    "2026-09-08"
+   ],
+   "words": [
+    "원서",
+    "접수"
+   ],
+   "src": "https://go.pusan.ac.kr/down/mojib/RF(0)_2607079150.pdf"
+  },
+  {
+   "text": "원서접수 | 9. 11.(금) 17:00",
+   "dates": [
+    "2026-09-11"
+   ],
+   "words": [
+    "원서",
+    "접수"
+   ],
+   "src": "https://go.pusan.ac.kr/down/mojib/RF(0)_2607079150.pdf"
+  },
+  {
+   "text": "- 인터넷 원서접수 | 9. 8.(화) ~ 9. 14.(월)",
+   "dates": [
+    "2026-09-08",
+    "2026-09-14"
+   ],
+   "words": [
+    "원서",
+    "접수"
+   ],
+   "src": "https://go.pusan.ac.kr/down/mojib/RF(0)_2607079150.pdf"
+  },
+  {
+   "text": "1단계 합격자 발표 | 10. 16.(금) 16:00",
+   "dates": [
+    "2026-10-16"
+   ],
+   "words": [
+    "발표"
+   ],
+   "src": "https://go.pusan.ac.kr/down/mojib/RF(0)_2607079150.pdf"
+  },
+  {
+   "text": "- 등록 및 충원합격자 발표 일정 | 12. 18.(금) 16:00",
+   "dates": [
+    "2026-12-18"
+   ],
+   "words": [
+    "발표",
+    "등록",
+    "충원"
+   ],
+   "src": "https://go.pusan.ac.kr/down/mojib/RF(0)_2607079150.pdf"
+  },
+  {
+   "text": "- 입학홈페이지 발표 | 11. 5.(목) ~ 11. 6.(금)",
+   "dates": [
+    "2026-11-05",
+    "2026-11-06"
+   ],
+   "words": [
+    "발표"
+   ],
+   "src": "https://go.pusan.ac.kr/down/mojib/RF(0)_2607079150.pdf"
+  },
+  {
+   "text": "최초 합격자 발표 | 11. 24.(화) 16시",
+   "dates": [
+    "2026-11-24"
+   ],
+   "words": [
+    "발표"
+   ],
+   "src": "https://go.pusan.ac.kr/down/mojib/RF(0)_2607079150.pdf"
+  },
+  {
+   "text": "2 면접고사 일자 : 2026. 12. 5.(토)",
+   "dates": [
+    "2026-12-05"
+   ],
+   "words": [
+    "면접"
+   ],
+   "src": "https://go.pusan.ac.kr/down/mojib/RF(0)_2607079150.pdf"
+  },
+  {
+   "text": "면접고사 관련 사항(시간, 장소, 유의사항 등)은 2026. 12. 1.(화) 16:00 입학홈페이지(https://go.pusan.ac.kr)에 공지합니다.",
+   "dates": [
+    "2026-12-01"
+   ],
+   "words": [
+    "면접"
+   ],
+   "src": "https://go.pusan.ac.kr/down/mojib/RF(0)_2607079150.pdf"
+  },
+  {
+   "text": "원서접수 마지막일인 2026년 9월 11일로 기재합니다.",
+   "dates": [
+    "2026-09-11"
+   ],
+   "words": [
+    "원서",
+    "접수"
+   ],
+   "src": "https://go.pusan.ac.kr/down/mojib/RF(0)_2607079150.pdf"
+  },
+  {
+   "text": "•본 양식은 인터넷 원서 접수와 함께 입력하여 제출하는 방식이므로 별도 출력하여 제출할 필요 없습니다. | - 입력 및 제출 기간 : 2026. 9. 8.(화) 10:00 ~ 11.(금) 17:00",
+   "dates": [
+    "2026-09-08"
+   ],
+   "words": [
+    "원서",
+    "접수"
+   ],
+   "src": "https://go.pusan.ac.kr/down/mojib/RF(0)_2607079150.pdf"
+  },
+  {
+   "text": "원서 접수 | 2027. 1. 5.(화) 10:00 ~ 1. 7.(목) 18:00",
+   "dates": [
+    "2027-01-05",
+    "2027-01-07"
+   ],
+   "words": [
+    "원서",
+    "접수"
+   ],
+   "src": "https://go.pusan.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=4436"
+  },
+  {
+   "text": "∙원서접수 후 반드시 수험표를 출력하여 보관하여 | 2027. 1. 5.(화) 10:00 ~1. 8.(금) 12:00",
+   "dates": [
+    "2027-01-05",
+    "2027-01-08"
+   ],
+   "words": [
+    "원서",
+    "접수"
+   ],
+   "src": "https://go.pusan.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=4436"
+  },
+  {
+   "text": "합격자 발표 | 2027. 2. 4.(목) 16:00 (예정)",
+   "dates": [
+    "2027-02-04"
+   ],
+   "words": [
+    "발표"
+   ],
+   "src": "https://go.pusan.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=4436"
+  },
+  {
+   "text": "등록금 납부 | 2027. 2. 10.(수) 10:00 ~ 12.(금) 16:00",
+   "dates": [
+    "2027-02-10"
+   ],
+   "words": [
+    "등록"
+   ],
+   "src": "https://go.pusan.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=4436"
+  },
+  {
+   "text": "발표 | 2027. 2. 15.(월) 22:00(예정)",
+   "dates": [
+    "2027-02-15"
+   ],
+   "words": [
+    "발표"
+   ],
+   "src": "https://go.pusan.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=4436"
+  },
+  {
+   "text": "∙등록금 납부에 대한 자세한 사항은 2027. 2 .4.(목)",
+   "dates": [
+    "2027-02-04"
+   ],
+   "words": [
+    "등록"
+   ],
+   "src": "https://go.pusan.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=4436"
+  },
+  {
+   "text": "등록금 납부 | 2. 16.(화) 10:00 ~ 16:00",
+   "dates": [
+    "2027-02-16"
+   ],
+   "words": [
+    "등록"
+   ],
+   "src": "https://go.pusan.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=4436"
+  },
+  {
+   "text": "등록금 납부 | 2. 18.(목) 10:00 ~ 16:00",
+   "dates": [
+    "2027-02-18"
+   ],
+   "words": [
+    "등록"
+   ],
+   "src": "https://go.pusan.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=4436"
+  },
+  {
+   "text": "1. 원서접수 기간 : 2027. 1. 5.(화) 10:00 ~ 1. 7.(목) 18:00",
+   "dates": [
+    "2027-01-05",
+    "2027-01-07"
+   ],
+   "words": [
+    "원서",
+    "접수"
+   ],
+   "src": "https://go.pusan.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=4436"
+  },
+  {
+   "text": "∙ 단, 정시모집 미등록 충원 등록 마감일[2027. 2. 18.(목)] 16시까지 정시모집 등록을 포기한 자에 한해서만",
+   "dates": [
+    "2027-02-18"
+   ],
+   "words": [
+    "등록",
+    "충원"
+   ],
+   "src": "https://go.pusan.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=4436"
+  },
+  {
+   "text": "2. 제출방법 : 원서작성 시 PDF파일 업로드 제출 ‣ 전형료 결제 ‣ 원서접수 완료 | ※ 제출서류는 2026. 12. 28.(월)부터 발급된 원본 서류여야 합니다.",
+   "dates": [
+    "2026-12-28"
+   ],
+   "words": [
+    "원서",
+    "접수"
+   ],
+   "src": "https://go.pusan.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=4436"
+  },
+  {
+   "text": "- 주민등록초본은 고등학교 졸업일 이후에 발급된 것에 | 제출기한 2027. 2. 19.(금) 09:00 ~ 2. 24.(수) 18:00까지",
+   "dates": [
+    "2027-02-19",
+    "2027-02-24"
+   ],
+   "words": [
+    "등록"
+   ],
+   "src": "https://go.pusan.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=4436"
+  },
+  {
+   "text": "등록금 납부기간 | 2027. 2. 4.(목) 16:00(예정)",
+   "dates": [
+    "2027-02-04"
+   ],
+   "words": [
+    "등록"
+   ],
+   "src": "https://go.pusan.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=4436"
+  },
+  {
+   "text": "충원 1차 | 2027. 2. 13.(토) 20:00(예정)",
+   "dates": [
+    "2027-02-13"
+   ],
+   "words": [
+    "충원"
+   ],
+   "src": "https://go.pusan.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=4436"
+  },
+  {
+   "text": "충원 1차 | 2. 15.(월) 10:00 ~ 16:00",
+   "dates": [
+    "2027-02-15"
+   ],
+   "words": [
+    "충원"
+   ],
+   "src": "https://go.pusan.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=4436"
+  },
+  {
+   "text": "충원 2차 | 2027. 2. 15.(월) 22:00(예정)",
+   "dates": [
+    "2027-02-15"
+   ],
+   "words": [
+    "충원"
+   ],
+   "src": "https://go.pusan.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=4436"
+  },
+  {
+   "text": "충원 2차 | 2. 16.(화) 10:00 ~ 16:00",
+   "dates": [
+    "2027-02-16"
+   ],
+   "words": [
+    "충원"
+   ],
+   "src": "https://go.pusan.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=4436"
+  },
+  {
+   "text": "충원 3차 | 2027. 2. 17.(수) 18:00까지 개별통보",
+   "dates": [
+    "2027-02-17"
+   ],
+   "words": [
+    "충원"
+   ],
+   "src": "https://go.pusan.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=4436"
+  },
+  {
+   "text": "• 원서 접수 기간 : 2027. 1. 4.(월) 10시 ~ 2027. 1. 7.(목) 17시까지",
+   "dates": [
+    "2027-01-04",
+    "2027-01-07"
+   ],
+   "words": [
+    "원서",
+    "접수"
+   ],
+   "src": "https://go.pusan.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=4436"
+  },
+  {
+   "text": "면접 영상 제출 | • 제출기간 : 2027. 1. 18.(월) ~ 1. 20.(수) 14시까지",
+   "dates": [
+    "2027-01-18",
+    "2027-01-20"
+   ],
+   "words": [
+    "면접"
+   ],
+   "src": "https://go.pusan.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=4436"
+  },
+  {
+   "text": "온라인 접수 | 2027. 1. 4.(월) 10시",
+   "dates": [
+    "2027-01-04"
+   ],
+   "words": [
+    "접수"
+   ],
+   "src": "https://go.pusan.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=4436"
+  },
+  {
+   "text": "온라인 접수 | ~ 1. 7.(목) 17시까지",
+   "dates": [
+    "2027-01-07"
+   ],
+   "words": [
+    "접수"
+   ],
+   "src": "https://go.pusan.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=4436"
+  },
+  {
+   "text": "- 면접 문제 공개 : 2027. 1. 18.(월) 10시 예정",
+   "dates": [
+    "2027-01-18"
+   ],
+   "words": [
+    "면접"
+   ],
+   "src": "https://go.pusan.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=4436"
+  },
+  {
+   "text": "- 면접 영상 업로드 : 2027. 1. 18.(월) ~ 1. 20.(수) 14시까지",
+   "dates": [
+    "2027-01-18",
+    "2027-01-20"
+   ],
+   "words": [
+    "면접"
+   ],
+   "src": "https://go.pusan.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=4436"
+  },
+  {
+   "text": "합격자 발표 | 2027. 2. 5.(금) 예정",
+   "dates": [
+    "2027-02-05"
+   ],
+   "words": [
+    "발표"
+   ],
+   "src": "https://go.pusan.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=4436"
+  },
+  {
+   "text": "등록 | 2027. 2. 10.(수) ~ 2. 12.(금)",
+   "dates": [
+    "2027-02-10",
+    "2027-02-12"
+   ],
+   "words": [
+    "등록"
+   ],
+   "src": "https://go.pusan.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=4436"
+  },
+  {
+   "text": "합격자 발표 | 2027. 2. 15.(월) 예정",
+   "dates": [
+    "2027-02-15"
+   ],
+   "words": [
+    "발표"
+   ],
+   "src": "https://go.pusan.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=4436"
+  },
+  {
+   "text": "등록 | 2027. 2. 15.(월)",
+   "dates": [
+    "2027-02-15"
+   ],
+   "words": [
+    "등록"
+   ],
+   "src": "https://go.pusan.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=4436"
+  },
+  {
+   "text": "합격자 발표 | 2027. 2. 16.(화) 예정",
+   "dates": [
+    "2027-02-16"
+   ],
+   "words": [
+    "발표"
+   ],
+   "src": "https://go.pusan.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=4436"
+  }
+ ],
+ "status": "dates",
+ "route": 1
+}

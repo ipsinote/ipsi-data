@@ -1,7 +1,7 @@
 {
- "at": "2026-12-28T21:23:10+09:00",
- "targets": 30,
- "withDates": 15,
+ "at": "2026-12-28T21:49:37+09:00",
+ "targets": 36,
+ "withDates": 20,
  "blockedAll": [
   "n48",
   "n33",
@@ -148,8 +148,68 @@
    "id": "u-eulji",
    "org": "을지대",
    "status": "dates",
-   "lines": 7,
+   "lines": 17,
+   "files": 2,
+   "opened": 2,
+   "route": 1,
+   "tried": null
+  },
+  {
+   "id": "u-chungbuk",
+   "org": "충북대",
+   "status": "dates",
+   "lines": 28,
    "files": 1,
+   "opened": 1,
+   "route": 1,
+   "tried": null
+  },
+  {
+   "id": "u-dcu",
+   "org": "대구가톨릭대",
+   "status": "dates",
+   "lines": 24,
+   "files": 1,
+   "opened": 1,
+   "route": 1,
+   "tried": null
+  },
+  {
+   "id": "u-donga",
+   "org": "동아대",
+   "status": "found-no-dates",
+   "lines": 0,
+   "files": 1,
+   "opened": 1,
+   "route": 1,
+   "tried": null
+  },
+  {
+   "id": "u-pusan",
+   "org": "부산대",
+   "status": "dates",
+   "lines": 60,
+   "files": 2,
+   "opened": 2,
+   "route": 1,
+   "tried": null
+  },
+  {
+   "id": "u-kangwon",
+   "org": "강원대",
+   "status": "dates",
+   "lines": 56,
+   "files": 2,
+   "opened": 2,
+   "route": 1,
+   "tried": null
+  },
+  {
+   "id": "u-yonsei_mirae",
+   "org": "연세대 미래",
+   "status": "dates",
+   "lines": 60,
+   "files": 2,
    "opened": 2,
    "route": 1,
    "tried": null
@@ -669,6 +729,19 @@
    "disallow": 0,
    "kind": "rules"
   },
+  "https://admission.kangwon.ac.kr": {
+   "http": 200,
+   "bytes": 994,
+   "sha": "be3e70fa",
+   "rules": 25,
+   "disallow": 12,
+   "kind": "rules",
+   "blockAt": "2026-12-28"
+  },
+  "https://admission.yonsei.ac.kr": {
+   "http": 404,
+   "kind": "none"
+  },
   "https://asp.djsch.kr": {
    "blockAt": "2026-12-17",
    "kept": true
@@ -709,6 +782,14 @@
    "disallow": 0,
    "kind": "rules"
   },
+  "https://ent.donga.ac.kr": {
+   "http": 200,
+   "bytes": 71,
+   "sha": "8816d3a6",
+   "rules": 1,
+   "disallow": 0,
+   "kind": "rules"
+  },
   "https://ewha-gfh.hs.kr": {
    "http": 200,
    "bytes": 526,
@@ -731,6 +812,14 @@
   "https://gifted.cnu.ac.kr": {
    "blockAt": "2026-12-24",
    "kept": true
+  },
+  "https://go.pusan.ac.kr": {
+   "http": 200,
+   "bytes": 61,
+   "sha": "99113084",
+   "rules": 0,
+   "disallow": 0,
+   "kind": "rules"
   },
   "https://gshs-h.gne.go.kr": {
    "http": 200,
@@ -800,6 +889,10 @@
    "blockAt": "2026-12-26",
    "kept": true
   },
+  "https://ibsi.cu.ac.kr": {
+   "http": 404,
+   "kind": "none"
+  },
   "https://ice.go.kr": {
    "blockAt": "2026-12-26",
    "kept": true
@@ -807,6 +900,10 @@
   "https://ijss.icehs.kr": {
    "blockAt": "2026-12-26",
    "kept": true
+  },
+  "https://ipsi.chungbuk.ac.kr": {
+   "http": 404,
+   "kind": "none"
   },
   "https://ipsi.dankook.ac.kr": {
    "http": 404,

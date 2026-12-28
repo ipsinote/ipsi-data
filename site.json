@@ -1,1 +1,1 @@
-{"ok": true, "at": "2026-12-28T21:12:37Z", "checks": [{"u": "https://ipsinote.com/", "code": "200", "ok": true}, {"u": "https://ipsinote.com/app/", "code": "200", "ok": true}], "ver": "v28.456", "run": "52386638858", "by": "site_check.yml"}
+{"ok": true, "at": "2026-12-28T22:45:11Z", "checks": [{"u": "https://ipsinote.com/", "code": "200", "ok": true}, {"u": "https://ipsinote.com/app/", "code": "200", "ok": true}], "ver": "v28.456", "run": "52401827388", "by": "site_check.yml"}

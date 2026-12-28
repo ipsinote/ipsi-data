@@ -1,11 +1,10 @@
 {
- "at": "2026-12-29T02:30:41+09:00",
- "targets": 36,
- "withDates": 18,
+ "at": "2026-12-29T06:19:30+09:00",
+ "targets": 34,
+ "withDates": 19,
  "blockedAll": [
   "n48",
   "n33",
-  "n56",
   "n63",
   "n83"
  ],
@@ -39,21 +38,6 @@
    "opened": 3,
    "route": 1,
    "tried": null
-  },
-  {
-   "id": "n13",
-   "org": "인천하늘고",
-   "status": "dates",
-   "lines": 38,
-   "files": 4,
-   "opened": 8,
-   "route": 1,
-   "tried": [
-    {
-     "rank": 1,
-     "status": "dates"
-    }
-   ]
   },
   {
    "id": "n89",
@@ -158,15 +142,12 @@
   {
    "id": "u-chungbuk",
    "org": "충북대",
-   "status": "robots",
-   "lines": 0,
-   "files": 0,
+   "status": "dates",
+   "lines": 28,
+   "files": 1,
    "opened": 1,
    "route": 1,
-   "tried": null,
-   "robotsWhy": [
-    "unreachable"
-   ]
+   "tried": null
   },
   {
    "id": "u-dcu",
@@ -321,23 +302,20 @@
   {
    "id": "n56",
    "org": "전북 고입",
-   "status": "blocked-all",
-   "lines": 0,
-   "files": 0,
+   "status": "dates",
+   "lines": 3,
+   "files": 2,
    "opened": 1,
    "route": 2,
    "tried": [
     {
-     "rank": 2,
+     "rank": 1,
      "status": "robots"
     },
     {
-     "rank": 1,
-     "status": "robots"
+     "rank": 2,
+     "status": "dates"
     }
-   ],
-   "robotsWhy": [
-    "unreachable"
    ]
   },
   {
@@ -497,21 +475,6 @@
    ]
   },
   {
-   "id": "n95",
-   "org": "경남과학고",
-   "status": "found-no-dates",
-   "lines": 0,
-   "files": 7,
-   "opened": 8,
-   "route": 1,
-   "tried": [
-    {
-     "rank": 1,
-     "status": "found-no-dates"
-    }
-   ]
-  },
-  {
    "id": "n97",
    "org": "경남 고입",
    "status": "dates",
@@ -625,6 +588,10 @@
    "org": "부산교육청 영재원"
   },
   {
+   "id": "n13",
+   "org": "인천하늘고"
+  },
+  {
    "id": "n87",
    "org": "경북과학고"
   },
@@ -683,6 +650,10 @@
   {
    "id": "n62",
    "org": "전남과학고"
+  },
+  {
+   "id": "n95",
+   "org": "경남과학고"
   },
   {
    "id": "n96",
@@ -833,13 +804,8 @@
    "kind": "rules"
   },
   "https://gshs-h.gne.go.kr": {
-   "http": 200,
-   "bytes": 702,
-   "sha": "5578767f",
-   "rules": 15,
-   "disallow": 15,
-   "kind": "rules",
-   "blockAt": "2026-12-29"
+   "blockAt": "2026-12-29",
+   "kept": true
   },
   "https://gwangcheol.hs.jne.kr": {
    "http": "error",
@@ -858,13 +824,8 @@
    "kept": true
   },
   "https://haneul.icehs.kr": {
-   "http": 200,
-   "bytes": 391,
-   "sha": "c8f83538",
-   "rules": 13,
-   "disallow": 13,
-   "kind": "rules",
-   "blockAt": "2026-12-29"
+   "blockAt": "2026-12-29",
+   "kept": true
   },
   "https://hansol.dge.es.kr": {
    "blockAt": "2026-12-26",
@@ -913,9 +874,8 @@
    "kept": true
   },
   "https://ipsi.chungbuk.ac.kr": {
-   "http": "error",
-   "error": "HTTPSConnectionPool(host='ipsi.chungbuk.ac.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by Connect",
-   "kind": "unreachable"
+   "http": 404,
+   "kind": "none"
   },
   "https://ipsi.dankook.ac.kr": {
    "http": 404,
@@ -987,10 +947,13 @@
    "blockAt": "2026-12-29"
   },
   "https://school.jbedu.kr": {
-   "http": "error",
-   "error": "HTTPSConnectionPool(host='school.jbedu.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTime",
-   "kind": "unreachable",
-   "blockAt": "2026-12-28"
+   "http": 200,
+   "bytes": 108,
+   "sha": "ea0ea286",
+   "rules": 2,
+   "disallow": 2,
+   "kind": "rules",
+   "blockAt": "2026-12-29"
   },
   "https://school.jje.go.kr": {
    "http": 200,
@@ -1131,7 +1094,7 @@
   },
   "https://www.jbe.go.kr": {
    "http": "error",
-   "error": "HTTPSConnectionPool(host='www.jbe.go.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeou",
+   "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
    "kind": "unreachable"
   },
   "https://www.jge.go.kr": {

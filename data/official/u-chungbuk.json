@@ -2,19 +2,329 @@
  "id": "u-chungbuk",
  "org": "충북대",
  "what": "2027 수시·정시 모집요강(PDF) — 대학 카드 날짜 다시 확인용",
- "checkedAt": "2026-12-29T02:20:10+09:00",
+ "checkedAt": "2026-12-29T06:11:35+09:00",
  "opened": [
   {
    "url": "https://ipsi.chungbuk.ac.kr/cmm/fms/getPdf/FILE_000000000003303Qkmpp/2.do",
-   "status": "robots",
-   "why": "unreachable"
+   "status": "ok"
   }
  ],
  "notices": [],
  "ged": [],
- "titles": [],
- "files": [],
- "lines": [],
- "status": "robots",
+ "titles": [
+  {
+   "url": "https://ipsi.chungbuk.ac.kr/cmm/fms/getPdf/FILE_000000000003303Qkmpp/2.do",
+   "title": "첨부: 2.do"
+  }
+ ],
+ "files": [
+  {
+   "url": "https://ipsi.chungbuk.ac.kr/cmm/fms/getPdf/FILE_000000000003303Qkmpp/2.do",
+   "name": "2.do",
+   "status": "ok",
+   "direct": true,
+   "type": "pdf",
+   "bytes": 1225139,
+   "sha1": "69aabdc94066",
+   "lines": 28
+  }
+ ],
+ "lines": [
+  {
+   "text": "(인터넷 접수) | 2027. 1. 4.(월) 09:00 ~",
+   "dates": [
+    "2027-01-04"
+   ],
+   "words": [
+    "접수"
+   ],
+   "src": "https://ipsi.chungbuk.ac.kr/cmm/fms/getPdf/FILE_000000000003303Qkmpp/2.do"
+  },
+  {
+   "text": "(인터넷 접수) | 2027. 1. 7.(목) 19:00까지",
+   "dates": [
+    "2027-01-07"
+   ],
+   "words": [
+    "접수"
+   ],
+   "src": "https://ipsi.chungbuk.ac.kr/cmm/fms/getPdf/FILE_000000000003303Qkmpp/2.do"
+  },
+  {
+   "text": "∘24시간 접수 가능 | ∘2027. 1. 7.(목) 19시 마감 유의",
+   "dates": [
+    "2027-01-07"
+   ],
+   "words": [
+    "접수"
+   ],
+   "src": "https://ipsi.chungbuk.ac.kr/cmm/fms/getPdf/FILE_000000000003303Qkmpp/2.do"
+  },
+  {
+   "text": "합격자 발표 | 2027. 2. 5.(금) 17:00 (예정)",
+   "dates": [
+    "2027-02-05"
+   ],
+   "words": [
+    "발표"
+   ],
+   "src": "https://ipsi.chungbuk.ac.kr/cmm/fms/getPdf/FILE_000000000003303Qkmpp/2.do"
+  },
+  {
+   "text": "합격자발표일 이후 ~ | 2027. 2. 12.(금)",
+   "dates": [
+    "2027-02-12"
+   ],
+   "words": [
+    "발표"
+   ],
+   "src": "https://ipsi.chungbuk.ac.kr/cmm/fms/getPdf/FILE_000000000003303Qkmpp/2.do"
+  },
+  {
+   "text": "등록금 납부 | 2027. 2. 10.(수) ~",
+   "dates": [
+    "2027-02-10"
+   ],
+   "words": [
+    "등록"
+   ],
+   "src": "https://ipsi.chungbuk.ac.kr/cmm/fms/getPdf/FILE_000000000003303Qkmpp/2.do"
+  },
+  {
+   "text": "등록금 납부 | 2. 12.(금) 16:00까지",
+   "dates": [
+    "2027-02-12"
+   ],
+   "words": [
+    "등록"
+   ],
+   "src": "https://ipsi.chungbuk.ac.kr/cmm/fms/getPdf/FILE_000000000003303Qkmpp/2.do"
+  },
+  {
+   "text": "충원합격자 발표 | 2027. 2. 17.(수) 18:00까지",
+   "dates": [
+    "2027-02-17"
+   ],
+   "words": [
+    "발표",
+    "충원"
+   ],
+   "src": "https://ipsi.chungbuk.ac.kr/cmm/fms/getPdf/FILE_000000000003303Qkmpp/2.do"
+  },
+  {
+   "text": "충원합격자 등록 2027. 2. 18.(목) 16:00까지 ∘우리 대학 지정방법",
+   "dates": [
+    "2027-02-18"
+   ],
+   "words": [
+    "등록",
+    "충원"
+   ],
+   "src": "https://ipsi.chungbuk.ac.kr/cmm/fms/getPdf/FILE_000000000003303Qkmpp/2.do"
+  },
+  {
+   "text": "가. 입학원서 접수에 관한 사항 | - 기간: 2027. 1. 4.(월) 09:00 ~ 1. 7.(목) 19:00",
+   "dates": [
+    "2027-01-04",
+    "2027-01-07"
+   ],
+   "words": [
+    "원서",
+    "접수"
+   ],
+   "src": "https://ipsi.chungbuk.ac.kr/cmm/fms/getPdf/FILE_000000000003303Qkmpp/2.do"
+  },
+  {
+   "text": "- 입학원서 접수 마감일은 지원자 폭주로 접수가 원활하지 않을 수 있으므로 접수 마감일<2027. 1. 7.(목)",
+   "dates": [
+    "2027-01-07"
+   ],
+   "words": [
+    "원서",
+    "접수"
+   ],
+   "src": "https://ipsi.chungbuk.ac.kr/cmm/fms/getPdf/FILE_000000000003303Qkmpp/2.do"
+  },
+  {
+   "text": "최초합격자 발표 | 2027. 2. 5.(금) 17:00 (예정)",
+   "dates": [
+    "2027-02-05"
+   ],
+   "words": [
+    "발표"
+   ],
+   "src": "https://ipsi.chungbuk.ac.kr/cmm/fms/getPdf/FILE_000000000003303Qkmpp/2.do"
+  },
+  {
+   "text": "발표방법 | 2027. 2. 13.(토) 14:00",
+   "dates": [
+    "2027-02-13"
+   ],
+   "words": [
+    "발표"
+   ],
+   "src": "https://ipsi.chungbuk.ac.kr/cmm/fms/getPdf/FILE_000000000003303Qkmpp/2.do"
+  },
+  {
+   "text": "※ 2027. 2. 17.(수) 17:50 이후 환불 신청자에 대하여는 충원4차(최종) 합격 여석으로 산정하지 않음",
+   "dates": [
+    "2027-02-17"
+   ],
+   "words": [
+    "충원"
+   ],
+   "src": "https://ipsi.chungbuk.ac.kr/cmm/fms/getPdf/FILE_000000000003303Qkmpp/2.do"
+  },
+  {
+   "text": "충원1차 | 2027. 2. 13.(토) 14:00 ~ 2. 15.(월) 10:00",
+   "dates": [
+    "2027-02-13",
+    "2027-02-15"
+   ],
+   "words": [
+    "충원"
+   ],
+   "src": "https://ipsi.chungbuk.ac.kr/cmm/fms/getPdf/FILE_000000000003303Qkmpp/2.do"
+  },
+  {
+   "text": "충원2차 | 2027. 2. 15.(월) 16:00 ~ 2. 16.(화) 10:00",
+   "dates": [
+    "2027-02-15",
+    "2027-02-16"
+   ],
+   "words": [
+    "충원"
+   ],
+   "src": "https://ipsi.chungbuk.ac.kr/cmm/fms/getPdf/FILE_000000000003303Qkmpp/2.do"
+  },
+  {
+   "text": "충원3차 | 2027. 2. 16.(화) 21:00 ~ 2. 17.(수) 10:00",
+   "dates": [
+    "2027-02-16",
+    "2027-02-17"
+   ],
+   "words": [
+    "충원"
+   ],
+   "src": "https://ipsi.chungbuk.ac.kr/cmm/fms/getPdf/FILE_000000000003303Qkmpp/2.do"
+  },
+  {
+   "text": "충원4차 | 2027. 2. 17.(수) 20:00 ~ 2. 18.(목) 16:00",
+   "dates": [
+    "2027-02-17",
+    "2027-02-18"
+   ],
+   "words": [
+    "충원"
+   ],
+   "src": "https://ipsi.chungbuk.ac.kr/cmm/fms/getPdf/FILE_000000000003303Qkmpp/2.do"
+  },
+  {
+   "text": "졸업 후 2027. 2. 24.(수)까지 지원자격 확인서류(주민등록초본, 학교생활기록부)를 추가로 제",
+   "dates": [
+    "2027-02-24"
+   ],
+   "words": [
+    "등록"
+   ],
+   "src": "https://ipsi.chungbuk.ac.kr/cmm/fms/getPdf/FILE_000000000003303Qkmpp/2.do"
+  },
+  {
+   "text": "※ 최종합격자 중 졸업예정자는 고교 졸업 후 2027. 2. 24.(수)까지 지원자격 확인서류(주민등록",
+   "dates": [
+    "2027-02-24"
+   ],
+   "words": [
+    "등록"
+   ],
+   "src": "https://ipsi.chungbuk.ac.kr/cmm/fms/getPdf/FILE_000000000003303Qkmpp/2.do"
+  },
+  {
+   "text": "※ 최종합격자 중 졸업예정자는 고교 졸업 후 2027. 2. 24(수)까지 지원자격 확인서류(주민등록",
+   "dates": [
+    "2027-02-24"
+   ],
+   "words": [
+    "등록"
+   ],
+   "src": "https://ipsi.chungbuk.ac.kr/cmm/fms/getPdf/FILE_000000000003303Qkmpp/2.do"
+  },
+  {
+   "text": "입학원서 접수 | 2027. 1. 4.(월) 09:00 ~ 2027. 1. 7.(목) 19:00",
+   "dates": [
+    "2027-01-04",
+    "2027-01-07"
+   ],
+   "words": [
+    "원서",
+    "접수"
+   ],
+   "src": "https://ipsi.chungbuk.ac.kr/cmm/fms/getPdf/FILE_000000000003303Qkmpp/2.do"
+  },
+  {
+   "text": "- 원서접수 시작일 이후 발급된 서류만 인정(학교생활기록부는 2026. 12. 1.(화) 이후 발급된 서류에 한해 인정)",
+   "dates": [
+    "2026-12-01"
+   ],
+   "words": [
+    "원서",
+    "접수"
+   ],
+   "src": "https://ipsi.chungbuk.ac.kr/cmm/fms/getPdf/FILE_000000000003303Qkmpp/2.do"
+  },
+  {
+   "text": "※ 최종합격자 중 졸업예정자는 고교 졸업 후 2027. 2. 24.(수)까지 지원자격 확인서류(주민등록초본, 학교",
+   "dates": [
+    "2027-02-24"
+   ],
+   "words": [
+    "등록"
+   ],
+   "src": "https://ipsi.chungbuk.ac.kr/cmm/fms/getPdf/FILE_000000000003303Qkmpp/2.do"
+  },
+  {
+   "text": "※ 원서접수 시작일 이후 발급된 서류만 인정(학교생활기록부는 2026. 12. 1.(화) 이후 발급된 서류에 한해 인정)",
+   "dates": [
+    "2026-12-01"
+   ],
+   "words": [
+    "원서",
+    "접수"
+   ],
+   "src": "https://ipsi.chungbuk.ac.kr/cmm/fms/getPdf/FILE_000000000003303Qkmpp/2.do"
+  },
+  {
+   "text": "※ 최종합격자 중 졸업예정자는 고교 졸업 후 2027. 2. 24.(수)까지 지원자격 확인서류(주민등록초본, 학교생활",
+   "dates": [
+    "2027-02-24"
+   ],
+   "words": [
+    "등록"
+   ],
+   "src": "https://ipsi.chungbuk.ac.kr/cmm/fms/getPdf/FILE_000000000003303Qkmpp/2.do"
+  },
+  {
+   "text": "※ 4대보험 미가입 영세창업․자영업자는 사업자등록증명서와 납세사실증명서 확인을 통해 인정 | ○ 재직기간 산정기준일: 2027. 3. 1.(월) 기준 재직 중 이어야 함",
+   "dates": [
+    "2027-03-01"
+   ],
+   "words": [
+    "등록"
+   ],
+   "src": "https://ipsi.chungbuk.ac.kr/cmm/fms/getPdf/FILE_000000000003303Qkmpp/2.do"
+  },
+  {
+   "text": "나. 원서접수일[2027. 1. 7.(목)] 기준으로 산업체 재직기간이 3년 미만인 자는 재직 확인 관련 서류를",
+   "dates": [
+    "2027-01-07"
+   ],
+   "words": [
+    "원서",
+    "접수"
+   ],
+   "src": "https://ipsi.chungbuk.ac.kr/cmm/fms/getPdf/FILE_000000000003303Qkmpp/2.do"
+  }
+ ],
+ "status": "dates",
  "route": 1
 }

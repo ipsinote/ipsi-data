@@ -1,0 +1,117 @@
+{
+ "id": "u-eulji",
+ "org": "을지대",
+ "what": "2027 수시·정시 모집요강(PDF) — 대학 카드 날짜 다시 확인용",
+ "checkedAt": "2026-12-28T21:17:05+09:00",
+ "opened": [
+  {
+   "url": "https://admission.eulji.ac.kr/webshr/univ/download/ipsi/2027/2027sy_eu_susiguide.pdf",
+   "status": "too-big"
+  },
+  {
+   "url": "https://admission.eulji.ac.kr/webshr/univ/download/ipsi/2027/2027sy_eu_jungsiguide.pdf",
+   "status": "ok"
+  }
+ ],
+ "notices": [],
+ "ged": [],
+ "titles": [
+  {
+   "url": "https://admission.eulji.ac.kr/webshr/univ/download/ipsi/2027/2027sy_eu_jungsiguide.pdf",
+   "title": "첨부: 2027sy_eu_jungsiguide.pdf"
+  }
+ ],
+ "files": [
+  {
+   "url": "https://admission.eulji.ac.kr/webshr/univ/download/ipsi/2027/2027sy_eu_jungsiguide.pdf",
+   "name": "2027sy_eu_jungsiguide.pdf",
+   "status": "ok",
+   "direct": true,
+   "type": "pdf",
+   "bytes": 7318071,
+   "sha1": "f795d04b5bdf",
+   "lines": 7
+  }
+ ],
+ "lines": [
+  {
+   "text": "원서접수 | 2027. 1. 4.(월) ~ 1. 7.(목) 18:00 마감",
+   "dates": [
+    "2027-01-04",
+    "2027-01-07"
+   ],
+   "words": [
+    "원서",
+    "접수"
+   ],
+   "src": "https://admission.eulji.ac.kr/webshr/univ/download/ipsi/2027/2027sy_eu_jungsiguide.pdf"
+  },
+  {
+   "text": "온라인접수하며 우편 및 방문 접수 미실시 | 2027. 1. 14.(목) 17:00까지 도착 완료해야 유효",
+   "dates": [
+    "2027-01-14"
+   ],
+   "words": [
+    "접수"
+   ],
+   "src": "https://admission.eulji.ac.kr/webshr/univ/download/ipsi/2027/2027sy_eu_jungsiguide.pdf"
+  },
+  {
+   "text": "※ 원서접수 기간 전 개인 신청 필요(신청기간 : ’26. 12. 22.(화) ~ ’27. 1. 7.(목) 18:00까지)",
+   "dates": [
+    "2026-12-22",
+    "2027-01-07"
+   ],
+   "words": [
+    "원서",
+    "접수"
+   ],
+   "src": "https://admission.eulji.ac.kr/webshr/univ/download/ipsi/2027/2027sy_eu_jungsiguide.pdf"
+  },
+  {
+   "text": "1) 발표 일정 : 2027. 2. 5.(금)",
+   "dates": [
+    "2027-02-05"
+   ],
+   "words": [
+    "발표"
+   ],
+   "src": "https://admission.eulji.ac.kr/webshr/univ/download/ipsi/2027/2027sy_eu_jungsiguide.pdf"
+  },
+  {
+   "text": "3) 최초 합격자 등록 : 2027. 2. 10.(수) ~ 2. 12.(금)",
+   "dates": [
+    "2027-02-10",
+    "2027-02-12"
+   ],
+   "words": [
+    "등록"
+   ],
+   "src": "https://admission.eulji.ac.kr/webshr/univ/download/ipsi/2027/2027sy_eu_jungsiguide.pdf"
+  },
+  {
+   "text": "- 미등록충원 합격 통보 마감 : 2027. 2. 17.(수) 18:00까지",
+   "dates": [
+    "2027-02-17"
+   ],
+   "words": [
+    "등록",
+    "충원"
+   ],
+   "src": "https://admission.eulji.ac.kr/webshr/univ/download/ipsi/2027/2027sy_eu_jungsiguide.pdf"
+  },
+  {
+   "text": "- 미등록충원 등록 마감 : 2027. 2. 18.(목)까지",
+   "dates": [
+    "2027-02-18"
+   ],
+   "words": [
+    "등록",
+    "충원"
+   ],
+   "src": "https://admission.eulji.ac.kr/webshr/univ/download/ipsi/2027/2027sy_eu_jungsiguide.pdf"
+  }
+ ],
+ "status": "dates",
+ "route": 1
+}

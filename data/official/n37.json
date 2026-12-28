@@ -2,7 +2,7 @@
  "id": "n37",
  "org": "충북 고입",
  "what": "앞으로 120일 안 일정 4단계",
- "checkedAt": "2026-12-28T08:03:01+09:00",
+ "checkedAt": "2026-12-28T21:18:54+09:00",
  "opened": [
   {
    "url": "https://www.cbe.go.kr/cbe/na/ntt/selectNttInfo.do?mi=11465&bbsId=1779&nttSn=1579190",
@@ -17,30 +17,30 @@
    "status": "ok"
   },
   {
-   "url": "https://www.cbe.go.kr/cbe/na/ntt/selectNttInfo.do?mi=11465&bbsId=1779&nttSn=1583041",
+   "url": "https://www.cbe.go.kr/cbe/na/ntt/selectNttInfo.do?mi=11465&bbsId=1779&nttSn=1585069",
    "status": "ok"
   },
   {
-   "url": "https://www.cbe.go.kr/cbe/na/ntt/selectNttInfo.do?mi=11465&bbsId=1779&nttSn=1582546",
+   "url": "https://www.cbe.go.kr/cbe/na/ntt/selectNttInfo.do?mi=11465&bbsId=1779&nttSn=1585068",
    "status": "ok"
   },
   {
-   "url": "https://www.cbe.go.kr/cbe/na/ntt/selectNttInfo.do?mi=11465&bbsId=1779&nttSn=1582247",
+   "url": "https://www.cbe.go.kr/cbe/na/ntt/selectNttInfo.do?mi=11465&bbsId=1779&nttSn=1585062",
    "status": "ok"
   }
  ],
  "notices": [
   {
-   "title": "2027학년도 충청북도 교육감전형 고등학교(평준화고) 소개자료",
-   "url": "https://www.cbe.go.kr/cbe/na/ntt/selectNttInfo.do?mi=11465&bbsId=1779&nttSn=1583041"
+   "title": "새글 N 2027. 한국교원대학교부설고등학교 신입생 입학전형 추가모집 시행 요강",
+   "url": "https://www.cbe.go.kr/cbe/na/ntt/selectNttInfo.do?mi=11465&bbsId=1779&nttSn=1585069"
   },
   {
-   "title": "2027학년도 단양고등학교 입학전형 시행 요강(수정)",
-   "url": "https://www.cbe.go.kr/cbe/na/ntt/selectNttInfo.do?mi=11465&bbsId=1779&nttSn=1582546"
+   "title": "새글 N 2027. 보은여자고등학교 신입생 추가모집 입학전형 시행 요강 공고",
+   "url": "https://www.cbe.go.kr/cbe/na/ntt/selectNttInfo.do?mi=11465&bbsId=1779&nttSn=1585068"
   },
   {
-   "title": "2027학년도 충주공업고등학교 입학전형 시행요강 (수정)",
-   "url": "https://www.cbe.go.kr/cbe/na/ntt/selectNttInfo.do?mi=11465&bbsId=1779&nttSn=1582247"
+   "title": "새글 N 2027학년도 괴산고등학교 신입생 추가모집 입학전형 시행 요강",
+   "url": "https://www.cbe.go.kr/cbe/na/ntt/selectNttInfo.do?mi=11465&bbsId=1779&nttSn=1585062"
   }
  ],
  "ged": [],
@@ -54,15 +54,15 @@
    "title": "2027학년도 고입전형<진학안내<알림마당<대제중학교"
   },
   {
-   "url": "https://www.cbe.go.kr/cbe/na/ntt/selectNttInfo.do?mi=11465&bbsId=1779&nttSn=1583041",
+   "url": "https://www.cbe.go.kr/cbe/na/ntt/selectNttInfo.do?mi=11465&bbsId=1779&nttSn=1585069",
    "title": "고입시"
   },
   {
-   "url": "https://www.cbe.go.kr/cbe/na/ntt/selectNttInfo.do?mi=11465&bbsId=1779&nttSn=1582546",
+   "url": "https://www.cbe.go.kr/cbe/na/ntt/selectNttInfo.do?mi=11465&bbsId=1779&nttSn=1585068",
    "title": "고입시"
   },
   {
-   "url": "https://www.cbe.go.kr/cbe/na/ntt/selectNttInfo.do?mi=11465&bbsId=1779&nttSn=1582247",
+   "url": "https://www.cbe.go.kr/cbe/na/ntt/selectNttInfo.do?mi=11465&bbsId=1779&nttSn=1585062",
    "title": "고입시"
   }
  ],
@@ -74,20 +74,20 @@
    "why": "rules"
   },
   {
-   "url": "https://www.cbe.go.kr/comm/nttFileDownload.do?file=2027%ED%95%99%EB%85%84%EB%8F%84%20%EC%B6%A9%EC%B2%AD%EB%B6%81%EB%8F%84%20%EA%B5%90%EC%9C%A1%EA%B0%90%EC%A0%84%ED%98%95%20%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90%20%EC%86%8C%EA%B0%9C%EC%9E%90%EB%A3%8C.pdf",
-   "name": "2027학년도 충청북도 교육감전형 고등학교 소개자료.pdf",
+   "url": "https://www.cbe.go.kr/comm/nttFileDownload.do?file=2027%ED%95%99%EB%85%84%EB%8F%84%20%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90%20%EC%8B%A0%EC%9E%85%EC%83%9D%20%EC%B6%94%EA%B0%80%EB%AA%A8%EC%A7%91%20%EC%9E%85%ED%95%99%EC%A0%84%ED%98%95%20%EC%8B%9C%ED%96%89%20%EC%9A%94%EA%B0%95%28%ED%95%9C%EA%B5%AD%EA%B5%90%EC%9B%90%EB%8C%80%ED%95%99%EA%B5%90%EB%B6%80%EC%84%A4%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90%29.pdf",
+   "name": "2027학년도 고등학교 신입생 추가모집 입학전형 시행 요강(한국교원대학교부설고등학교).pdf",
    "status": "robots",
    "why": "rules"
   },
   {
-   "url": "https://www.cbe.go.kr/comm/nttFileDownload.do?file=2027%ED%95%99%EB%85%84%EB%8F%84%20%EB%8B%A8%EC%96%91%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90%20%EC%9E%85%ED%95%99%EC%A0%84%ED%98%95%20%EC%8B%9C%ED%96%89%20%EC%9A%94%EA%B0%95%28%EC%88%98%EC%A0%95%29.hwp",
-   "name": "2027학년도 단양고등학교 입학전형 시행 요강(수정).hwp",
+   "url": "https://www.cbe.go.kr/comm/nttFileDownload.do?file=2027%ED%95%99%EB%85%84%EB%8F%84%20%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90%20%EC%8B%A0%EC%9E%85%EC%83%9D%20%EC%B6%94%EA%B0%80%EB%AA%A8%EC%A7%91%20%EC%9E%85%ED%95%99%EC%A0%84%ED%98%95%20%EC%8B%9C%ED%96%89%20%EC%9A%94%EA%B0%95%28%EB%B3%B4%EC%9D%80%EC%97%AC%EC%9E%90%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90%29.pdf",
+   "name": "2027학년도 고등학교 신입생 추가모집 입학전형 시행 요강(보은여자고등학교).pdf",
    "status": "robots",
    "why": "rules"
   },
   {
-   "url": "https://www.cbe.go.kr/comm/nttFileDownload.do?file=2027%ED%95%99%EB%85%84%EB%8F%84%20%EC%B6%A9%EC%A3%BC%EA%B3%B5%EC%97%85%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90%20%EC%9E%85%ED%95%99%EC%A0%84%ED%98%95%20%EC%8B%9C%ED%96%89%20%EC%9A%94%EA%B0%95%28%EC%88%98%EC%A0%95-%EC%8A%B9%EC%9D%B8%29.hwp",
-   "name": "2027학년도 충주공업고등학교 입학전형 시행 요강(수정-승인).hwp",
+   "url": "https://www.cbe.go.kr/comm/nttFileDownload.do?file=2027%ED%95%99%EB%85%84%EB%8F%84%20%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90%20%EC%8B%A0%EC%9E%85%EC%83%9D%20%EC%B6%94%EA%B0%80%EB%AA%A8%EC%A7%91%20%EC%9E%85%ED%95%99%EC%A0%84%ED%98%95%20%EC%8B%9C%ED%96%89%20%EC%9A%94%EA%B0%95%28%EA%B4%B4%EC%82%B0%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90%29.hwp",
+   "name": "2027학년도 고등학교 신입생 추가모집 입학전형 시행 요강(괴산고등학교).hwp",
    "status": "robots",
    "why": "rules"
   }

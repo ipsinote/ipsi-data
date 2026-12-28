@@ -1,7 +1,7 @@
 {
- "at": "2026-12-28T08:06:38+09:00",
- "targets": 28,
- "withDates": 13,
+ "at": "2026-12-28T21:23:10+09:00",
+ "targets": 30,
+ "withDates": 15,
  "blockedAll": [
   "n48",
   "n33",
@@ -131,6 +131,26 @@
    "lines": 6,
    "files": 1,
    "opened": 1,
+   "route": 1,
+   "tried": null
+  },
+  {
+   "id": "u-dankook_cheonan_s27",
+   "org": "단국대 천안(의예과)",
+   "status": "dates",
+   "lines": 54,
+   "files": 2,
+   "opened": 2,
+   "route": 1,
+   "tried": null
+  },
+  {
+   "id": "u-eulji",
+   "org": "을지대",
+   "status": "dates",
+   "lines": 7,
+   "files": 1,
+   "opened": 2,
    "route": 1,
    "tried": null
   },
@@ -389,7 +409,7 @@
    "route": 1,
    "tried": null,
    "robotsWhy": [
-    "rules"
+    "unreachable"
    ]
   },
   {
@@ -402,7 +422,7 @@
    "route": 1,
    "tried": null,
    "robotsWhy": [
-    "rules"
+    "unreachable"
    ]
   },
   {
@@ -637,6 +657,10 @@
    "error": "HTTPConnectionPool(host='www.sjgl.hs.kr', port=80): Max retries exceeded with url: /robots.txt (Caused by NameResolution",
    "kind": "unreachable"
   },
+  "https://admission.eulji.ac.kr": {
+   "http": 404,
+   "kind": "none"
+  },
   "https://admission.hafs.hs.kr": {
    "http": 200,
    "bytes": 61,
@@ -700,7 +724,7 @@
   },
   "https://gf.gwe.hs.kr": {
    "http": "error",
-   "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
+   "error": "HTTPSConnectionPool(host='gf.gwe.hs.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCe",
    "kind": "unreachable",
    "blockAt": "2026-11-26"
   },
@@ -784,6 +808,10 @@
    "blockAt": "2026-12-26",
    "kept": true
   },
+  "https://ipsi.dankook.ac.kr": {
+   "http": 404,
+   "kind": "none"
+  },
   "https://jjedu.gne.go.kr": {
    "blockAt": "2026-12-26",
    "kept": true
@@ -841,12 +869,9 @@
    "blockAt": "2026-12-28"
   },
   "https://school.gyo6.net": {
-   "http": 200,
-   "bytes": 282,
-   "sha": "6e8a5ae2",
-   "rules": 1,
-   "disallow": 1,
-   "kind": "rules",
+   "http": "error",
+   "error": "HTTPSConnectionPool(host='school.gyo6.net', port=443): Read timed out. (read timeout=30)",
+   "kind": "unreachable",
    "blockAt": "2026-12-28"
   },
   "https://school.jbedu.kr": {
@@ -969,7 +994,7 @@
   },
   "https://www.gwe.go.kr": {
    "http": "error",
-   "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
+   "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
    "kind": "unreachable",
    "blockAt": "2026-12-16"
   },

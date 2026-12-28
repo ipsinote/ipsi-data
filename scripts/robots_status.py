@@ -38,7 +38,7 @@ TOKENS_OLD = ['claude-web', 'anthropic-ai', 'claude-searchbot']   # 이름 묶�
 TOKENS = TOKENS_MAIN + TOKENS_OLD
 SKIP = ['ged.kedi', 'adiga', 'ipsinote.com', 'veritas-a', 'kyobit', 'newsis', 'hankyung', 'mt.co.kr', 'asiae', 'nocutnews',
         'gnnews', 'khan.co.kr', 'etoday', 'kyosu', 'dhnews', 'thesegye', 'kbmaeil', 'kyeonggi', 'kukinews', 'dailypharm',
-        'heraldk', 'supple.kr', 'negagea', 'sanedu']
+        'heraldk', 'supple.kr', 'negagea', 'sanedu.com']   # 2026-12-28: 'sanedu'만 쓰면 부산 학교 누리집(school.busanedu.net)까지 빠져 늘 '모름'이었음
 MEMORY_DAYS = 30
 TIMEOUT = 15
 PAUSE = 0.3

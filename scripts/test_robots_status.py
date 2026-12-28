@@ -77,6 +77,7 @@ check('⑤ ClaudeBot만 막은 곳 = 열림', V('https://bot.go.kr', '/a'), True
 check('⑥ 30일 안 막은 기억 + 404 = 애매(막힘)', H['https://mem.go.kr']['kind'], 'ambiguous')
 check('⑦ 언론·GED 빠짐', [o for o in H if 'newsis' in o or 'ged.kedi' in o], [])
 check('⑦ 공식 공고 읽기 대상도 들어감', 'targets' in H['https://star.go.kr']['from'], True)
+check('⑦ 학원(sanedu.com)은 빠지고 부산 학교 누리집(busanedu.net)은 안 빠짐', [rs.skipped(o) for o in ('https://sanedu.com', 'https://www.sanedu.com', 'https://school.busanedu.net')], [True, True, False])
 raw = open(out, encoding='utf-8').read()
 check('⑧ robots 글 통째로 없음(주석·sitemap 없음)', ('User-agent' in raw, 'Sitemap' in raw), (False, False))
 check('요약 수 = 곳 수', doc['summary']['hosts'], len(H))

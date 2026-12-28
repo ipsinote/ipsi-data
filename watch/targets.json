@@ -1255,6 +1255,156 @@
     "추가합격",
     "면접"
    ]
+  },
+  {
+   "id": "u-chungbuk",
+   "org": "충북대",
+   "what": "2027 수시·정시 모집요강(PDF) — 대학 카드 날짜 다시 확인용",
+   "pages": [
+    {
+     "kind": "post",
+     "url": "https://ipsi.chungbuk.ac.kr/cmm/fms/getPdf/FILE_000000000003303Qkmpp/2.do"
+    }
+   ],
+   "title": [
+    "2027"
+   ],
+   "near": [
+    "원서",
+    "접수",
+    "발표",
+    "등록",
+    "충원",
+    "추가합격",
+    "면접"
+   ]
+  },
+  {
+   "id": "u-dcu",
+   "org": "대구가톨릭대",
+   "what": "2027 수시·정시 모집요강(PDF) — 대학 카드 날짜 다시 확인용",
+   "pages": [
+    {
+     "kind": "post",
+     "url": "https://ibsi.cu.ac.kr/cmm/fms/getPdf/FILE_000000000000011/155.do"
+    }
+   ],
+   "title": [
+    "2027"
+   ],
+   "near": [
+    "원서",
+    "접수",
+    "발표",
+    "등록",
+    "충원",
+    "추가합격",
+    "면접"
+   ]
+  },
+  {
+   "id": "u-donga",
+   "org": "동아대",
+   "what": "2027 수시·정시 모집요강(PDF) — 대학 카드 날짜 다시 확인용",
+   "pages": [
+    {
+     "kind": "post",
+     "url": "https://ent.donga.ac.kr/upload/BBS0021/20260827163527S5RCTH.PDF"
+    }
+   ],
+   "title": [
+    "2027"
+   ],
+   "near": [
+    "원서",
+    "접수",
+    "발표",
+    "등록",
+    "충원",
+    "추가합격",
+    "면접"
+   ]
+  },
+  {
+   "id": "u-pusan",
+   "org": "부산대",
+   "what": "2027 수시·정시 모집요강(PDF) — 대학 카드 날짜 다시 확인용",
+   "pages": [
+    {
+     "kind": "post",
+     "url": "https://go.pusan.ac.kr/down/mojib/RF(0)_2607079150.pdf"
+    },
+    {
+     "kind": "post",
+     "url": "https://go.pusan.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=4436"
+    }
+   ],
+   "title": [
+    "2027"
+   ],
+   "near": [
+    "원서",
+    "접수",
+    "발표",
+    "등록",
+    "충원",
+    "추가합격",
+    "면접"
+   ]
+  },
+  {
+   "id": "u-kangwon",
+   "org": "강원대",
+   "what": "2027 수시·정시 모집요강(PDF) — 대학 카드 날짜 다시 확인용",
+   "pages": [
+    {
+     "kind": "post",
+     "url": "https://admission.kangwon.ac.kr/admission/cmmn/download.do?dn=20260813112628101.pdf&path=%2Fbbs%2F20260504144625&fn=2027%ED%95%99%EB%85%84%EB%8F%84%20%EA%B0%95%EC%9B%90%EB%8C%80%ED%95%99%EA%B5%90%20%EC%B6%98%EC%B2%9C%C2%B7%EC%82%BC%EC%B2%99%28%EB%8F%84%EA%B3%84%ED%8F%AC%ED%95%A8%29%EC%BA%A0%ED%8D%BC%EC%8A%A4%20%EC%88%98%EC%8B%9C%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95%28%EC%84%9C%EC%8B%9D%20%EB%B3%80%EA%B2%BD%202%EC%B0%A8%29_%EA%B3%B5%EA%B0%9C%EC%9A%A9%E2%98%85.pdf"
+    },
+    {
+     "kind": "post",
+     "url": "https://admission.kangwon.ac.kr/admission/cmmn/download.do?dn=20260831042029821.pdf&path=%2Fbbs%2F20260504144625&fn=2027%ED%95%99%EB%85%84%EB%8F%84%20%EA%B0%95%EC%9B%90%EB%8C%80%ED%95%99%EA%B5%90%20%EC%B6%98%EC%B2%9C%C2%B7%EC%82%BC%EC%B2%99%28%EB%8F%84%EA%B3%84%ED%8F%AC%ED%95%A8%29%EC%BA%A0%ED%8D%BC%EC%8A%A4%20%EC%A0%95%EC%8B%9C%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95%28%EC%95%88%29_%EC%97%85%EB%A1%9C%EB%93%9C%EC%9A%A9.pdf"
+    }
+   ],
+   "title": [
+    "2027"
+   ],
+   "near": [
+    "원서",
+    "접수",
+    "발표",
+    "등록",
+    "충원",
+    "추가합격",
+    "면접"
+   ]
+  },
+  {
+   "id": "u-yonsei_mirae",
+   "org": "연세대 미래",
+   "what": "2027 수시·정시 모집요강(PDF) — 대학 카드 날짜 다시 확인용",
+   "pages": [
+    {
+     "kind": "post",
+     "url": "https://admission.yonsei.ac.kr/mirae/upload/guide/202609091128343AZAWL.PDF"
+    },
+    {
+     "kind": "post",
+     "url": "https://admission.yonsei.ac.kr/mirae/upload/guide/202609010938064GNJCJ.PDF"
+    }
+   ],
+   "title": [
+    "2027"
+   ],
+   "near": [
+    "원서",
+    "접수",
+    "발표",
+    "등록",
+    "충원",
+    "추가합격",
+    "면접"
+   ]
   }
  ],
  "ged": false

@@ -34,6 +34,7 @@ from bs4 import BeautifulSoup
 UA = 'ipsi-data-bot/1.0 (+https://github.com/ipsinote/ipsi-data; public admission notice dates)'
 TIMEOUT = 30
 MAX_BYTES = 20 * 1024 * 1024
+MAX_BYTES_U = 45 * 1024 * 1024   # 2026-12-28: 대학 요강 PDF(id가 'u-') — 을지대 수시 요강이 20MB를 넘어 못 읽음 · ipsi-site tools/univ_pdf_fetch.py와 같은 한도
 PER_HOST = 15
 HOST_LIMIT = {'https://ged.kedi.re.kr': 45}   # the GED notice list is 25 pages
 PAUSE = 1.2
@@ -132,6 +133,7 @@ def load_robots_memory(path='data/official_run.json'):
 
 class Fetcher:
     def __init__(self, robots_memory=None):
+        self.max_bytes = MAX_BYTES
         self.s = requests.Session()
         self.s.headers.update({'User-Agent': UA, 'Accept-Language': 'ko-KR,ko;q=0.9'})
         self.robots = {}
@@ -235,7 +237,7 @@ class Fetcher:
             self.last[host] = time.time()
             if r.status_code >= 400:
                 return 'http-%d' % r.status_code, None, r.url, ''
-            if len(r.content) > MAX_BYTES:
+            if len(r.content) > self.max_bytes:
                 return 'too-big', None, r.url, ''
             if binary:
                 return 'ok', r.content, r.url, r.headers.get('Content-Type', '')
@@ -266,7 +268,7 @@ class Fetcher:
                 data = b''
                 for chunk in r.iter_content(65536):
                     data += chunk
-                    if len(data) > MAX_BYTES:
+                    if len(data) > self.max_bytes:
                         return 'too-big', None, r.url, ''
                 ctype = r.headers.get('Content-Type', '')
                 if binary:
@@ -1105,6 +1107,7 @@ def run(targets_path, out_dir):
     F = Fetcher(robots_memory=load_robots_memory(run_path))
     summary = []
     for tgt in cfg['targets']:
+        F.max_bytes = MAX_BYTES_U if tgt['id'].startswith('u-') else MAX_BYTES
         res = read_target(F, cfg, tgt, today, out_dir)
         res['lines'] = res['lines'][:60]
         if res.get('ocr_lines'):

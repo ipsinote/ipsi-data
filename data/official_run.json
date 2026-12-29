@@ -1,11 +1,13 @@
 {
- "at": "2026-12-29T06:19:30+09:00",
+ "at": "2026-12-29T18:57:38+09:00",
  "targets": 34,
- "withDates": 19,
+ "withDates": 17,
  "blockedAll": [
   "n48",
+  "n12",
   "n33",
   "n63",
+  "n64",
   "n83"
  ],
  "items": [
@@ -215,16 +217,27 @@
   {
    "id": "n12",
    "org": "인천 고입",
-   "status": "dates",
-   "lines": 2,
-   "files": 6,
-   "opened": 5,
+   "status": "blocked-all",
+   "lines": 0,
+   "files": 0,
+   "opened": 2,
    "route": 1,
    "tried": [
     {
      "rank": 1,
-     "status": "dates"
+     "status": "robots"
+    },
+    {
+     "rank": 2,
+     "status": "robots"
+    },
+    {
+     "rank": 3,
+     "status": "robots"
     }
+   ],
+   "robotsWhy": [
+    "ambiguous"
    ]
   },
   {
@@ -266,12 +279,15 @@
   {
    "id": "n37",
    "org": "충북 고입",
-   "status": "dates",
-   "lines": 9,
-   "files": 4,
-   "opened": 6,
+   "status": "robots",
+   "lines": 0,
+   "files": 0,
+   "opened": 3,
    "route": 1,
-   "tried": null
+   "tried": null,
+   "robotsWhy": [
+    "unreachable"
+   ]
   },
   {
    "id": "n42",
@@ -308,10 +324,6 @@
    "opened": 1,
    "route": 2,
    "tried": [
-    {
-     "rank": 1,
-     "status": "robots"
-    },
     {
      "rank": 2,
      "status": "dates"
@@ -360,11 +372,11 @@
   {
    "id": "n64",
    "org": "광양제철고",
-   "status": "not-found",
+   "status": "blocked-all",
    "lines": 0,
    "files": 0,
-   "opened": 1,
-   "route": 3,
+   "opened": 2,
+   "route": 1,
    "tried": [
     {
      "rank": 1,
@@ -376,8 +388,11 @@
     },
     {
      "rank": 3,
-     "status": "not-found"
+     "status": "robots"
     }
+   ],
+   "robotsWhy": [
+    "unreachable"
    ]
   },
   {
@@ -458,7 +473,7 @@
    "route": 1,
    "tried": null,
    "robotsWhy": [
-    "rules"
+    "unreachable"
    ]
   },
   {
@@ -471,7 +486,7 @@
    "route": 1,
    "tried": null,
    "robotsWhy": [
-    "rules"
+    "unreachable"
    ]
   },
   {
@@ -869,6 +884,22 @@
    "blockAt": "2026-12-26",
    "kept": true
   },
+  "https://icf.icehs.kr": {
+   "http": 200,
+   "bytes": 77,
+   "sha": "20246313",
+   "rules": 0,
+   "disallow": 0,
+   "kind": "html"
+  },
+  "https://ii.icehs.kr": {
+   "http": 200,
+   "bytes": 77,
+   "sha": "20246313",
+   "rules": 0,
+   "disallow": 0,
+   "kind": "html"
+  },
   "https://ijss.icehs.kr": {
    "blockAt": "2026-12-26",
    "kept": true
@@ -929,21 +960,15 @@
    "kept": true
   },
   "https://school.cbe.go.kr": {
-   "http": 200,
-   "bytes": 1474,
-   "sha": "786dc510",
-   "rules": 3,
-   "disallow": 3,
-   "kind": "rules",
+   "http": "error",
+   "error": "HTTPSConnectionPool(host='school.cbe.go.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTim",
+   "kind": "unreachable",
    "blockAt": "2026-12-29"
   },
   "https://school.gyo6.net": {
-   "http": 200,
-   "bytes": 282,
-   "sha": "6e8a5ae2",
-   "rules": 1,
-   "disallow": 1,
-   "kind": "rules",
+   "http": "error",
+   "error": "HTTPSConnectionPool(host='school.gyo6.net', port=443): Read timed out. (read timeout=30)",
+   "kind": "unreachable",
    "blockAt": "2026-12-29"
   },
   "https://school.jbedu.kr": {
@@ -995,12 +1020,9 @@
    "blockAt": "2026-12-29"
   },
   "https://www.cbe.go.kr": {
-   "http": 200,
-   "bytes": 457,
-   "sha": "7bc13474",
-   "rules": 19,
-   "disallow": 18,
-   "kind": "rules",
+   "http": "error",
+   "error": "HTTPSConnectionPool(host='www.cbe.go.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeou",
+   "kind": "unreachable",
    "blockAt": "2026-12-29"
   },
   "https://www.cncae.go.kr": {
@@ -1085,11 +1107,11 @@
   },
   "https://www.ice.go.kr": {
    "http": 200,
-   "bytes": 635,
-   "sha": "29226834",
-   "rules": 17,
-   "disallow": 16,
-   "kind": "rules",
+   "bytes": 77,
+   "sha": "20246313",
+   "rules": 0,
+   "disallow": 0,
+   "kind": "ambiguous",
    "blockAt": "2026-12-29"
   },
   "https://www.jbe.go.kr": {
@@ -1130,8 +1152,9 @@
    "kept": true
   },
   "https://www.posef.or.kr": {
-   "http": 400,
-   "kind": "none"
+   "http": "error",
+   "error": "HTTPSConnectionPool(host='www.posef.or.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTime",
+   "kind": "unreachable"
   },
   "https://www.scnu.ac.kr": {
    "blockAt": "2026-12-09",

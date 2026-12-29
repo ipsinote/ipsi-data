@@ -1,13 +1,11 @@
 {
- "at": "2026-12-29T18:57:38+09:00",
+ "at": "2026-12-29T21:08:29+09:00",
  "targets": 34,
- "withDates": 17,
+ "withDates": 19,
  "blockedAll": [
   "n48",
-  "n12",
   "n33",
   "n63",
-  "n64",
   "n83"
  ],
  "items": [
@@ -217,27 +215,16 @@
   {
    "id": "n12",
    "org": "인천 고입",
-   "status": "blocked-all",
-   "lines": 0,
-   "files": 0,
-   "opened": 2,
+   "status": "dates",
+   "lines": 2,
+   "files": 6,
+   "opened": 5,
    "route": 1,
    "tried": [
     {
      "rank": 1,
-     "status": "robots"
-    },
-    {
-     "rank": 2,
-     "status": "robots"
-    },
-    {
-     "rank": 3,
-     "status": "robots"
+     "status": "dates"
     }
-   ],
-   "robotsWhy": [
-    "ambiguous"
    ]
   },
   {
@@ -279,15 +266,12 @@
   {
    "id": "n37",
    "org": "충북 고입",
-   "status": "robots",
-   "lines": 0,
-   "files": 0,
-   "opened": 3,
+   "status": "dates",
+   "lines": 11,
+   "files": 4,
+   "opened": 6,
    "route": 1,
-   "tried": null,
-   "robotsWhy": [
-    "unreachable"
-   ]
+   "tried": null
   },
   {
    "id": "n42",
@@ -372,11 +356,11 @@
   {
    "id": "n64",
    "org": "광양제철고",
-   "status": "blocked-all",
+   "status": "not-found",
    "lines": 0,
    "files": 0,
-   "opened": 2,
-   "route": 1,
+   "opened": 1,
+   "route": 3,
    "tried": [
     {
      "rank": 1,
@@ -388,11 +372,8 @@
     },
     {
      "rank": 3,
-     "status": "robots"
+     "status": "not-found"
     }
-   ],
-   "robotsWhy": [
-    "unreachable"
    ]
   },
   {
@@ -473,7 +454,7 @@
    "route": 1,
    "tried": null,
    "robotsWhy": [
-    "unreachable"
+    "rules"
    ]
   },
   {
@@ -486,7 +467,7 @@
    "route": 1,
    "tried": null,
    "robotsWhy": [
-    "unreachable"
+    "rules"
    ]
   },
   {
@@ -884,22 +865,6 @@
    "blockAt": "2026-12-26",
    "kept": true
   },
-  "https://icf.icehs.kr": {
-   "http": 200,
-   "bytes": 77,
-   "sha": "20246313",
-   "rules": 0,
-   "disallow": 0,
-   "kind": "html"
-  },
-  "https://ii.icehs.kr": {
-   "http": 200,
-   "bytes": 77,
-   "sha": "20246313",
-   "rules": 0,
-   "disallow": 0,
-   "kind": "html"
-  },
   "https://ijss.icehs.kr": {
    "blockAt": "2026-12-26",
    "kept": true
@@ -960,15 +925,21 @@
    "kept": true
   },
   "https://school.cbe.go.kr": {
-   "http": "error",
-   "error": "HTTPSConnectionPool(host='school.cbe.go.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTim",
-   "kind": "unreachable",
+   "http": 200,
+   "bytes": 1474,
+   "sha": "786dc510",
+   "rules": 3,
+   "disallow": 3,
+   "kind": "rules",
    "blockAt": "2026-12-29"
   },
   "https://school.gyo6.net": {
-   "http": "error",
-   "error": "HTTPSConnectionPool(host='school.gyo6.net', port=443): Read timed out. (read timeout=30)",
-   "kind": "unreachable",
+   "http": 200,
+   "bytes": 282,
+   "sha": "6e8a5ae2",
+   "rules": 1,
+   "disallow": 1,
+   "kind": "rules",
    "blockAt": "2026-12-29"
   },
   "https://school.jbedu.kr": {
@@ -1020,9 +991,12 @@
    "blockAt": "2026-12-29"
   },
   "https://www.cbe.go.kr": {
-   "http": "error",
-   "error": "HTTPSConnectionPool(host='www.cbe.go.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeou",
-   "kind": "unreachable",
+   "http": 200,
+   "bytes": 457,
+   "sha": "7bc13474",
+   "rules": 19,
+   "disallow": 18,
+   "kind": "rules",
    "blockAt": "2026-12-29"
   },
   "https://www.cncae.go.kr": {
@@ -1107,11 +1081,11 @@
   },
   "https://www.ice.go.kr": {
    "http": 200,
-   "bytes": 77,
-   "sha": "20246313",
-   "rules": 0,
-   "disallow": 0,
-   "kind": "ambiguous",
+   "bytes": 635,
+   "sha": "29226834",
+   "rules": 17,
+   "disallow": 16,
+   "kind": "rules",
    "blockAt": "2026-12-29"
   },
   "https://www.jbe.go.kr": {
@@ -1152,9 +1126,8 @@
    "kept": true
   },
   "https://www.posef.or.kr": {
-   "http": "error",
-   "error": "HTTPSConnectionPool(host='www.posef.or.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTime",
-   "kind": "unreachable"
+   "http": 400,
+   "kind": "none"
   },
   "https://www.scnu.ac.kr": {
    "blockAt": "2026-12-09",

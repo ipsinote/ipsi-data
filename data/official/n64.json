@@ -2,17 +2,11 @@
  "id": "n64",
  "org": "광양제철고",
  "what": "앞으로 120일 안 일정 3단계",
- "checkedAt": "2026-12-29T18:55:12+09:00",
+ "checkedAt": "2026-12-29T21:08:02+09:00",
  "opened": [
   {
-   "url": "https://gwangcheol.jge.hs.kr/gwangcheol_hs/cm/cntnts/cntntsView.do?mi=71445&cntntsId=71445",
-   "status": "robots",
-   "why": "unreachable"
-  },
-  {
-   "url": "https://gwangcheol.hs.jne.kr/",
-   "status": "robots",
-   "why": "unreachable"
+   "url": "https://www.posef.or.kr/06_center/01.jsp?bid=1",
+   "status": "ok"
   }
  ],
  "notices": [],
@@ -20,8 +14,8 @@
  "titles": [],
  "files": [],
  "lines": [],
- "status": "blocked-all",
- "route": 1,
+ "status": "not-found",
+ "route": 3,
  "tried": [
   {
    "rank": 1,
@@ -33,7 +27,7 @@
   },
   {
    "rank": 3,
-   "status": "robots"
+   "status": "not-found"
   }
  ]
 }

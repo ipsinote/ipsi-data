@@ -1,8 +1,8 @@
 {
-"note": "페이지(공개판 v28.460)가 근거로 쓰는 주소 목록. ipsi-site tools/build_sources.py가 만든다. 주소·이름만 있고 원문 내용은 없다.",
+"note": "페이지(공개판 v28.462)가 근거로 쓰는 주소 목록. ipsi-site tools/build_sources.py가 만든다. 주소·이름만 있고 원문 내용은 없다.",
 "generated": "2026-12-29",
-"ver": "v28.460",
-"count": 693,
+"ver": "v28.462",
+"count": 692,
 "sources": [
 {
 "id": "1084a42981",
@@ -1063,7 +1063,7 @@
 "id": "6b547020e6",
 "url": "https://home.pen.go.kr/hischool/cm/cntnts/cntntsView.do?mi=12723&cntntsId=1844",
 "host": "home.pen.go.kr",
-"name": "고교입학 안내 — 공통사항, 부산광역시교육청 고입포털",
+"name": "고교입학 안내 - 공통사항, 부산광역시교육청 고입포털",
 "kind": "공식",
 "cat": "교육청",
 "used": [
@@ -1083,7 +1083,7 @@
 "id": "997cb8ad04",
 "url": "https://home.pen.go.kr/hischool/cm/cntnts/cntntsView.do?mi=12734&cntntsId=1847",
 "host": "home.pen.go.kr",
-"name": "부산광역시교육청 고입포털 후기고(특목고·자사고·학교장전형고) 안내",
+"name": "후기고(특목고, 자사고, 학교장전형고), 부산광역시교육청 고입포털",
 "kind": "공식",
 "cat": "교육청",
 "used": [
@@ -2215,7 +2215,7 @@
 "id": "8d08d4079f",
 "url": "https://www.sen.go.kr/user/bbs/BD_selectBbsList.do?q_bbsSn=1036",
 "host": "sen.go.kr",
-"name": "서울시교육청: 2026학년도 전국연합학력평가 시행 일정(학력평가자료실 묶음 파일)",
+"name": "서울시교육청 학력평가자료실: 2027학년도 전국연합학력평가 시행 일정(묶음 파일)",
 "kind": "공식",
 "cat": "교육청",
 "used": [
@@ -3178,7 +3178,7 @@
 "id": "7cb9f54c6c",
 "url": "https://admission.ewha.ac.kr/admission/html/ewharo/noticeView.asp?idx=15320",
 "host": "admission.ewha.ac.kr",
-"name": "이화여대 2028학년도 입학전형 시행계획(고교추천전형 10쪽)",
+"name": "이화여대 2028학년도 입학전형 시행계획(10쪽 고교추천전형)",
 "kind": "공식",
 "cat": "대학 입학처",
 "used": [
@@ -3479,7 +3479,7 @@
 "id": "ab0ec5b344",
 "url": "https://admission.kaist.ac.kr/wz/api/common/files/download/undergraduate/pdf/2027%ED%95%99%EB%85%84%EB%8F%84%20%ED%95%99%EC%82%AC%EA%B3%BC%EC%A0%95%20%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95_%EC%88%98%EB%8A%A5%EC%9A%B0%EC%88%98%EC%9E%90%EC%A0%84%ED%98%95.pdf",
 "host": "admission.kaist.ac.kr",
-"name": "KAIST 2027학년도 학사과정 모집요강(수능우수자전형 53쪽)",
+"name": "2027학년도 학사과정 모집요강 — 수능우수자전형 — PDF 2쪽",
 "kind": "공식",
 "cat": "대학 입학처",
 "used": [
@@ -4122,7 +4122,7 @@
 "id": "ddbb19a1b6",
 "url": "https://admission.sookmyung.ac.kr/admission/html/regular/subMain.asp",
 "host": "admission.sookmyung.ac.kr",
-"name": "숙명여대 2027학년도 정시모집요강(과목별 비율 36쪽)",
+"name": "숙명여자대학교 2027학년도 정시모집요강 — PDF 9쪽",
 "kind": "공식",
 "cat": "대학 입학처",
 "used": [
@@ -5024,10 +5024,15 @@
 "id": "eae3a1c562",
 "url": "https://go.hanyang.ac.kr/web/mojib/mojib.do?m_type=JEONGSI&m_year=2027",
 "host": "go.hanyang.ac.kr",
-"name": "2027학년도 한양대학교 신입학 정시 모집요강(2026-11-02 올린 파일) — PDF 6·8·19쪽",
+"name": "한양대 2027학년도 정시모집요강(응시 영역·가산점 9·10·37쪽 · 계산식 40·41쪽 · 변환표 43·44쪽)",
 "kind": "공식",
 "cat": "대학 입학처",
 "used": [
+"q-med-jungsi-tamgu",
+"q-univ-2028-tamgu-weight",
+"q-univ-jungsi-satam",
+"q-univ-jungsi-tam-mix",
+"q-univ-jungsi-weight",
 "u|hanyang|j|서류 제출 마감",
 "u|hanyang|j|원서 접수",
 "u|hanyang|j|최초 합격 등록",
@@ -5035,7 +5040,7 @@
 "u|hanyang|j|충원 등록 마감",
 "u|hanyang|j|충원 합격 발표 마감"
 ],
-"dated": "",
+"dated": "2026-12-27",
 "cycle": "w"
 },
 {
@@ -5184,7 +5189,7 @@
 "id": "2b6b1e9ebf",
 "url": "https://go.pusan.ac.kr/college_2016/pages/index.asp?p=50&b=B_1_1&bn=49436&m=read",
 "host": "go.pusan.ac.kr",
-"name": "부산대 2028학년도 대학입학전형 시행계획",
+"name": "부산대 2028학년도 대학입학전형 기본계획",
 "kind": "공식",
 "cat": "대학 입학처",
 "used": [
@@ -5482,7 +5487,7 @@
 "id": "0bffc715c2",
 "url": "https://ibsi.jejunu.ac.kr/10000048",
 "host": "ibsi.jejunu.ac.kr",
-"name": "2027학년도 제주대학교 정시 신입생 모집요강 — PDF 6쪽",
+"name": "제주대 2027학년도 정시 신입생 모집요강(반영 영역 28쪽)",
 "kind": "공식",
 "cat": "대학 입학처",
 "used": [
@@ -6441,7 +6446,7 @@
 "id": "51fd40870c",
 "url": "https://ipsi.sch.ac.kr/submenu.do?menuord=2",
 "host": "ipsi.sch.ac.kr",
-"name": "순천향대 2027학년도 정시 모집요강(응시 조건·가산점 64쪽)",
+"name": "순천향대학교 2027학년도 정시 모집요강 — PDF 30·58쪽",
 "kind": "공식",
 "cat": "대학 입학처",
 "used": [
@@ -7214,20 +7219,6 @@
 "cycle": "w"
 },
 {
-"id": "86dbff112f",
-"url": "https://site.hanyang.ac.kr/documents/11081467/141054756/2027%ED%95%99%EB%85%84%EB%8F%84+%ED%95%9C%EC%96%91%EB%8C%80%ED%95%99%EA%B5%90+%EC%8B%A0%EC%9E%85%ED%95%99+%EC%A0%84%ED%98%95%EA%B3%84%ED%9A%8D.pdf/027468c2-d69a-e7b4-9437-1e66d12f76f4?t=1745975250171",
-"host": "site.hanyang.ac.kr",
-"name": "한양대 2027학년도 신입학 전형계획(과목별 비율 27쪽)",
-"kind": "공식",
-"cat": "대학 입학처",
-"used": [
-"q-univ-jungsi-satam",
-"q-univ-jungsi-weight"
-],
-"dated": "2025-04-30",
-"cycle": "w"
-},
-{
 "id": "78fabbf03b",
 "url": "https://site.hanyang.ac.kr/documents/11081467/664542580/2028%ED%95%99%EB%85%84%EB%8F%84+%ED%95%9C%EC%96%91%EB%8C%80%ED%95%99%EA%B5%90+%EC%8B%A0%EC%9E%85%ED%95%99+%EC%A0%84%ED%98%95%EA%B3%84%ED%9A%8D(4.30.).pdf/76d2915e-2d98-32dd-191f-f61e5d458b3d?t=1777512208890",
 "host": "site.hanyang.ac.kr",
@@ -7484,7 +7475,7 @@
 "id": "69030fdb49",
 "url": "https://www2.yonsei.ac.kr/entrance/plan/2028_plan.pdf",
 "host": "www2.yonsei.ac.kr",
-"name": "연세대학교 2028학년도 입학전형 시행계획(서울캠퍼스, 2026.04.)",
+"name": "연세대 2028학년도 입학전형 시행계획(11쪽 추천형 · 15쪽 농어촌)",
 "kind": "공식",
 "cat": "대학 입학처",
 "used": [

@@ -1,14 +1,9 @@
 {
  "id": "n57",
  "org": "상산고",
- "what": "앞으로 120일 안 일정 2단계",
- "checkedAt": "2026-12-30T00:36:10+09:00",
+ "what": "앞으로 120일 안 일정 1단계",
+ "checkedAt": "2026-12-30T09:22:49+09:00",
  "opened": [
-  {
-   "url": "https://www.jbe.go.kr/jinro/index.jbe?menuCd=DOM_000001104000000000",
-   "status": "robots",
-   "why": "unreachable"
-  },
   {
    "url": "https://www.jbe.go.kr/board/view.jbe?boardId=BBS_0000201&menuCd=DOM_000001104004000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1186835",
    "status": "robots",

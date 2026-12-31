@@ -1,12 +1,23 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "mode": "rotate",
  "planned": 1721,
- "fetched": 1721,
- "errors": 0,
- "with_exams_today": 167,
+ "fetched": 1163,
+ "errors": 558,
+ "with_exams_today": 46,
  "schools_total": 12043,
- "schools_with_exams": 1850,
+ "schools_with_exams": 1760,
  "limit_hit": false,
- "error_samples": []
+ "error_samples": [
+  "7140296 목상고등학교: <urlopen error [Errno -3] Temporary failure in name resolution>",
+  "7140298 영광공업고등학교: <urlopen error [Errno -3] Temporary failure in name resolution>",
+  "7140303 여수고등학교: <urlopen error [Errno -3] Temporary failure in name resolution>",
+  "7140305 함평학다리고등학교: <urlopen error [Errno -3] Temporary failure in name resolution>",
+  "7140306 한국창의예술고등학교: <urlopen error [Errno -3] Temporary failure in name resolution>",
+  "7140311 삼계부사관고등학교: <urlopen error [Errno -3] Temporary failure in name resolution>",
+  "7140316 목포조리과학고등학교: <urlopen error [Errno -3] Temporary failure in name resolution>",
+  "7140319 광주고등학교: <urlopen error [Errno -3] Temporary failure in name resolution>",
+  "7140321 광주여자고등학교: <urlopen error [Errno -3] Temporary failure in name resolution>",
+  "7140322 광주예술고등학교: <urlopen error [Errno -3] Temporary failure in name resolution>"
+ ]
 }

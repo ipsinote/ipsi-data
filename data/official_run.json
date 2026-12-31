@@ -1,7 +1,7 @@
 {
- "at": "2026-12-31T09:07:48+09:00",
+ "at": "2027-01-01T00:06:47+09:00",
  "targets": 32,
- "withDates": 16,
+ "withDates": 18,
  "blockedAll": [
   "n48",
   "n33",
@@ -12,15 +12,12 @@
   {
    "id": "n43",
    "org": "북일고",
-   "status": "robots",
-   "lines": 0,
-   "files": 0,
-   "opened": 2,
+   "status": "dates",
+   "lines": 32,
+   "files": 2,
+   "opened": 3,
    "route": 1,
-   "tried": null,
-   "robotsWhy": [
-    "ambiguous"
-   ]
+   "tried": null
   },
   {
    "id": "n51",
@@ -276,6 +273,7 @@
    "route": 1,
    "tried": null,
    "robotsWhy": [
+    "rules",
     "unreachable"
    ]
   },
@@ -412,33 +410,29 @@
    "tried": [
     {
      "rank": 1,
-     "status": "robots"
+     "status": "error"
     },
     {
      "rank": 2,
-     "status": "robots"
+     "status": "error"
     },
     {
      "rank": 3,
-     "status": "robots"
+     "status": "error"
     }
-   ],
-   "robotsWhy": [
-    "unreachable"
    ]
   },
   {
    "id": "n84",
    "org": "현대청운고",
-   "status": "robots",
+   "status": "error",
    "lines": 0,
    "files": 0,
    "opened": 2,
    "route": 1,
    "tried": null,
    "robotsWhy": [
-    "html",
-    "unreachable"
+    "html"
    ]
   },
   {
@@ -451,29 +445,21 @@
    "route": 1,
    "tried": null,
    "robotsWhy": [
-    "unreachable"
+    "rules"
    ]
   },
   {
    "id": "n97",
    "org": "경남 고입",
-   "status": "not-found",
-   "lines": 0,
+   "status": "dates",
+   "lines": 8,
    "files": 0,
-   "opened": 1,
-   "route": 3,
+   "opened": 5,
+   "route": 1,
    "tried": [
     {
      "rank": 1,
-     "status": "robots"
-    },
-    {
-     "rank": 2,
-     "status": "robots"
-    },
-    {
-     "rank": 3,
-     "status": "not-found"
+     "status": "dates"
     }
    ]
   }
@@ -667,7 +653,7 @@
   },
   "http://www.cnfl.cnehs.kr": {
    "http": "error",
-   "error": "HTTPConnectionPool(host='www.cnfl.cnehs.kr', port=80): Max retries exceeded with url: /robots.txt (Caused by ConnectTime",
+   "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
    "kind": "unreachable",
    "blockAt": "2026-12-30"
   },
@@ -707,7 +693,7 @@
    "rules": 25,
    "disallow": 12,
    "kind": "rules",
-   "blockAt": "2026-12-31"
+   "blockAt": "2027-01-01"
   },
   "https://admission.yonsei.ac.kr": {
    "http": 404,
@@ -768,7 +754,7 @@
    "rules": 6,
    "disallow": 6,
    "kind": "rules",
-   "blockAt": "2026-12-31"
+   "blockAt": "2027-01-01"
   },
   "https://gasuwones.djsch.kr": {
    "blockAt": "2026-12-26",
@@ -821,9 +807,8 @@
    "kept": true
   },
   "https://highschool.gne.go.kr": {
-   "http": "error",
-   "error": "HTTPSConnectionPool(host='highschool.gne.go.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by Connec",
-   "kind": "unreachable"
+   "http": 404,
+   "kind": "none"
   },
   "https://hischoolgbe.kr": {
    "http": 404,
@@ -836,7 +821,7 @@
    "rules": 79,
    "disallow": 79,
    "kind": "rules",
-   "blockAt": "2026-12-31"
+   "blockAt": "2027-01-01"
   },
   "https://hyfl.sen.hs.kr": {
    "http": 200,
@@ -845,7 +830,7 @@
    "rules": 5,
    "disallow": 1,
    "kind": "rules",
-   "blockAt": "2026-12-31"
+   "blockAt": "2027-01-01"
   },
   "https://i-science.icehs.kr": {
    "blockAt": "2026-12-26",
@@ -925,13 +910,16 @@
    "rules": 3,
    "disallow": 3,
    "kind": "rules",
-   "blockAt": "2026-12-31"
+   "blockAt": "2027-01-01"
   },
   "https://school.gyo6.net": {
-   "http": "error",
-   "error": "HTTPSConnectionPool(host='school.gyo6.net', port=443): Read timed out. (read timeout=30)",
-   "kind": "unreachable",
-   "blockAt": "2026-12-30"
+   "http": 200,
+   "bytes": 282,
+   "sha": "6e8a5ae2",
+   "rules": 1,
+   "disallow": 1,
+   "kind": "rules",
+   "blockAt": "2027-01-01"
   },
   "https://school.jbedu.kr": {
    "http": 200,
@@ -940,7 +928,7 @@
    "rules": 2,
    "disallow": 2,
    "kind": "rules",
-   "blockAt": "2026-12-31"
+   "blockAt": "2027-01-01"
   },
   "https://school.jje.go.kr": {
    "http": 200,
@@ -949,7 +937,7 @@
    "rules": 9,
    "disallow": 8,
    "kind": "rules",
-   "blockAt": "2026-12-31"
+   "blockAt": "2027-01-01"
   },
   "https://sghs.sen.hs.kr": {
    "http": 200,
@@ -958,16 +946,15 @@
    "rules": 5,
    "disallow": 1,
    "kind": "rules",
-   "blockAt": "2026-12-31"
+   "blockAt": "2027-01-01"
   },
   "https://ssei.sen.go.kr": {
    "blockAt": "2026-12-26",
    "kept": true
   },
   "https://use.go.kr": {
-   "http": "error",
-   "error": "HTTPSConnectionPool(host='use.go.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutErr",
-   "kind": "unreachable"
+   "http": 400,
+   "kind": "none"
   },
   "https://wjgift.gwe.go.kr": {
    "blockAt": "2026-12-26",
@@ -975,12 +962,12 @@
   },
   "https://www.bugil.hs.kr": {
    "http": 200,
-   "bytes": 12022,
-   "sha": "b0c54410",
-   "rules": 0,
-   "disallow": 0,
-   "kind": "ambiguous",
-   "blockAt": "2026-12-30"
+   "bytes": 209,
+   "sha": "c8b7d9a7",
+   "rules": 6,
+   "disallow": 4,
+   "kind": "rules",
+   "blockAt": "2026-12-31"
   },
   "https://www.cbe.go.kr": {
    "http": 200,
@@ -989,17 +976,20 @@
    "rules": 19,
    "disallow": 18,
    "kind": "rules",
-   "blockAt": "2026-12-31"
+   "blockAt": "2027-01-01"
   },
   "https://www.cncae.go.kr": {
    "blockAt": "2026-12-24",
    "kept": true
   },
   "https://www.cne.go.kr": {
-   "http": "error",
-   "error": "HTTPSConnectionPool(host='www.cne.go.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeou",
-   "kind": "unreachable",
-   "blockAt": "2026-12-30"
+   "http": 200,
+   "bytes": 605,
+   "sha": "25688aea",
+   "rules": 1,
+   "disallow": 1,
+   "kind": "rules",
+   "blockAt": "2027-01-01"
   },
   "https://www.dge.go.kr": {
    "http": 200,
@@ -1036,10 +1026,6 @@
    "blockAt": "2026-12-09",
    "kept": true
   },
-  "https://www.gne.go.kr": {
-   "http": 404,
-   "kind": "none"
-  },
   "https://www.gnu.ac.kr": {
    "blockAt": "2026-12-09",
    "kept": true
@@ -1075,7 +1061,7 @@
    "rules": 17,
    "disallow": 16,
    "kind": "rules",
-   "blockAt": "2026-12-31"
+   "blockAt": "2027-01-01"
   },
   "https://www.jbe.go.kr": {
    "http": "error",
@@ -1094,7 +1080,7 @@
    "rules": 3,
    "disallow": 1,
    "kind": "rules",
-   "blockAt": "2026-12-31"
+   "blockAt": "2027-01-01"
   },
   "https://www.jne.go.kr": {
    "http": "error",

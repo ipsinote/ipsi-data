@@ -6,7 +6,7 @@
  "startedAt": "2027-01-01T18:18:54Z",
  "finishedAt": "2027-01-01T18:39:27Z",
  "why": "unreachable",
- "downSince": "2027-01-01T18:18:33Z",
+ "downSince": "2026-12-31T15:00:00Z",
  "dns": {
   "here": false,
   "korea": true

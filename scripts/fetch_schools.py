@@ -18,7 +18,7 @@ import os
 import re
 import sys
 
-from neis import LONG, SHORT, fetch, get_key, kst_today
+from neis import LONG, SHORT, exit_code, fetch, get_key, kst_today
 
 OUT = os.environ.get('OUT_DIR', 'data')
 DROP_LIMIT = 0.10
@@ -197,4 +197,4 @@ if __name__ == '__main__':
         main()
     except Exception as e:  # show a clear message in the Actions log and mark the run as failed
         print('실패:', re.sub(r'KEY=[^&\s]+', 'KEY=***', str(e)))
-        sys.exit(1)
+        sys.exit(exit_code(e))   # 75 = 나이스가 안 열림(neis.py DOWN)

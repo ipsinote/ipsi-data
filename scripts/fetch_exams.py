@@ -29,7 +29,7 @@ import sys
 import time
 import unicodedata
 
-from neis import LONG, fetch, get_key, kst_now, kst_today, safe, temporary, DailyLimit, NeisError
+from neis import LONG, exit_code, fetch, get_key, kst_now, kst_today, safe, temporary, DailyLimit, NeisError, Outage
 
 OUT = os.environ.get('OUT_DIR', 'data')
 MODE = os.environ.get('MODE', 'rotate').strip() or 'rotate'
@@ -259,7 +259,7 @@ def main(fetch_school=None, now=None, sleep=time.sleep):
     if limit_hit:
         print('하루 호출 한도에 걸려, 남은 학교는 다음 실행 때 먼저 받습니다.')
     if bad:
-        raise NeisError('오늘 몫 %d곳 중 %d곳을 못 받았습니다 — 받은 것은 저장했고, 다음 예약이 밀린 학교부터 이어받습니다' % (len(todo), short))
+        raise (Outage if outage else NeisError)('오늘 몫 %d곳 중 %d곳을 못 받았습니다 — 받은 것은 저장했고, 다음 예약이 밀린 학교부터 이어받습니다' % (len(todo), short))
 
 
 if __name__ == '__main__':
@@ -267,4 +267,4 @@ if __name__ == '__main__':
         main()
     except (NeisError, OSError, ValueError) as e:
         print('실패:', safe(e))
-        sys.exit(1)
+        sys.exit(exit_code(e))   # 75 = 나이스가 안 열림(neis.py DOWN)

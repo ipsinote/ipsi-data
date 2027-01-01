@@ -80,31 +80,56 @@ jobs:
       - name: 받는 도구 시험(네트워크 없이 1초 — 끊김에 견디는지 · 밀린 학교부터 받는지)
         if: steps.key.outputs.ready == 'yes' && steps.fresh.outputs.skip != 'yes'
         run: python scripts/test_retry.py && python scripts/test_rotate.py
+      # 2027-01-02: 끝내는 번호 75 = 나이스가 안 열림(우리가 고칠 것 없음) → 실행은 노란 알림으로 끝내 실패 메일을 안 보내고,
+      #  data/status.json에는 failure · why 'unreachable'로 적는다(운영실이 그것을 봄). 그 밖의 오류는 지금처럼 빨강 + 메일.
       - name: 학교 목록 받기
+        id: schools
         if: steps.key.outputs.ready == 'yes' && steps.fresh.outputs.skip != 'yes'
         env:
           NEIS_KEY: ${{ secrets.NEIS_KEY }}
-        run: python scripts/fetch_schools.py
+        run: |
+          c=0; python scripts/fetch_schools.py || c=$?
+          if [ "$c" = 75 ]; then echo "::warning::나이스가 안 열려 못 받았습니다 — 다음 예약이 다시 받습니다"; echo "down=yes" >> "$GITHUB_OUTPUT"; exit 0; fi
+          exit $c
       - name: 시험 날짜 받기(중·고등학교 학사일정)
-        if: steps.key.outputs.ready == 'yes' && steps.fresh.outputs.skip != 'yes'
+        id: exams
+        if: steps.key.outputs.ready == 'yes' && steps.fresh.outputs.skip != 'yes' && steps.schools.outputs.down != 'yes'
         env:
           NEIS_KEY: ${{ secrets.NEIS_KEY }}
           MODE: ${{ github.event.inputs.mode || 'rotate' }}
-        run: python scripts/fetch_exams.py
+        run: |
+          c=0; python scripts/fetch_exams.py || c=$?
+          if [ "$c" = 75 ]; then echo "::warning::받다가 나이스가 안 열려 일부만 받았습니다 — 다음 예약이 이어 받습니다"; echo "down=yes" >> "$GITHUB_OUTPUT"; exit 0; fi
+          exit $c
       - name: 실행 결과 남기기(data/status.json — 운영실 '자료 수집기' 상태의 근거)
         # 예약 작업 세션에서는 GitHub API가 막혀 실행 기록을 못 읽는다. 저장소 복사는 되므로 결과를 파일로 남긴다(성공·실패 모두).
         if: always() && steps.key.outputs.ready == 'yes' && steps.fresh.outputs.skip != 'yes'
         env:
           CONCLUSION: ${{ job.status }}
+          DOWN: ${{ (steps.schools.outputs.down == 'yes' || steps.exams.outputs.down == 'yes') && 'yes' || '' }}
           STARTED: ${{ steps.key.outputs.started }}
           RUN_URL: https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }}
           EVENT: ${{ github.event_name }}
         run: |
           python - <<'PY'
-          import json, os, datetime
+          import json, os, datetime, subprocess
           now = datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
           st = {'workflow': 'neis', 'conclusion': os.environ['CONCLUSION'], 'event': os.environ['EVENT'],
                 'runUrl': os.environ['RUN_URL'], 'startedAt': os.environ['STARTED'], 'finishedAt': now}
+          try:
+              old = json.load(open('data/status.json', encoding='utf-8'))
+          except Exception:
+              old = {}
+          if os.environ.get('DOWN') == 'yes':
+              # 나이스가 안 열림: 언제부터인지 이어 적고, 한국 이름 서버로는 주소가 나오는지 함께 적는다('외국에서만' 안 열리는 것인지 가르려고 — 그 길로 받지는 않음)
+              st.update(conclusion='failure', why='unreachable', downSince=old.get('downSince') or (old.get('finishedAt') if old.get('conclusion') != 'success' else None) or os.environ['STARTED'])
+              def ask(server):
+                  try:
+                      r = subprocess.run(['dig', '+short', '+time=5', '+tries=2', 'open.neis.go.kr', 'A'] + ([server] if server else []), capture_output=True, text=True, timeout=30)
+                      return any(x[:1].isdigit() for x in r.stdout.split())
+                  except Exception:
+                      return None
+              st['dns'] = {'here': ask(None), 'korea': ask('@168.126.63.1')}
           try:
               st['schools'] = json.load(open('data/run.json', encoding='utf-8')).get('schools')
           except Exception:

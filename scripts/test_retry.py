@@ -42,6 +42,9 @@ def fake_open(url, timeout=60):
 urllib.request.urlopen = fake_open
 import datetime
 import fetch_exams, fetch_schools   # noqa: E402
+import neis   # noqa: E402
+code_of = getattr(neis, 'exit_code', lambda e: 1)   # 75 = 나이스가 안 열림(메일 없이 끝내고 결과 기록에만 실패)
+last = [0]
 
 fails = []
 def check(name, ok, note=''):
@@ -63,7 +66,7 @@ def run(mod, n=100, outage=(), bad=()):
         try:
             mod.main(**({'now': datetime.datetime(2027, 1, 2, 10, 0)} if mod is fetch_exams else {})); ok = True
         except Exception as e:
-            ok = False; print('실패:', re.sub(r'KEY=[^&\s]+', 'KEY=***', str(e)))
+            ok = False; last[0] = code_of(e); print('실패:', re.sub(r'KEY=[^&\s]+', 'KEY=***', str(e)))
         f = os.path.join(tmp, 'exams_run.json' if mod is fetch_exams else 'run.json')
         rec = json.load(open(f, encoding='utf-8')) if os.path.exists(f) else {}
         if mod is fetch_exams and rec:
@@ -80,6 +83,7 @@ ok, rec, t, _ = run(fetch_schools, outage=[(0, 600)])
 check('학교 목록: 10분 끊겨도 받음', ok and rec.get('schools') == 2500, '%d초' % t)
 ok, rec, t, _ = run(fetch_schools, outage=[(0, 10 ** 9)])
 check('학교 목록: 내내 끊기면 실패로 끝남(30분 안)', not ok and not rec and t < 1800, '%d초' % t)
+check('학교 목록: 그 실패는 "안 열림"(75)으로 갈라짐', last[0] == 75, last[0])
 
 # 시험 날짜(학교마다 한 번)
 ok, rec, t, _ = run(fetch_exams)
@@ -88,6 +92,7 @@ ok, rec, t, log2 = run(fetch_exams, outage=[(30, 330)])
 check('시험 날짜: 중간에 5분 끊겨도 100곳 모두', ok and rec['fetched'] == 100 and rec['errors'] == 0, '받음 %d · 오류 %d · %d초' % (rec['fetched'], rec['errors'], t))
 ok, rec, t, _ = run(fetch_exams, outage=[(54, 10 ** 9)])
 check('시험 날짜: 12/31처럼 3분의 1을 못 받으면 실패로 적힘', not ok and rec['errors'] >= 30, '받음 %d · 오류 %d · %s' % (rec['fetched'], rec['errors'], '성공' if ok else '실패'))
+check('시험 날짜: 그 실패도 "안 열림"(75)으로 갈라짐', last[0] == 75, last[0])
 check('시험 날짜: 그래도 받은 것은 저장', rec['saved'] == rec['fetched'] >= 50, rec['saved'])
 ok, rec, t, _ = run(fetch_exams, bad=['C0010'])
 check('시험 날짜: 늘 안 되는 학교 1곳이 나머지를 막지 않음', ok and rec['fetched'] == 99 and rec['errors'] == 1)
@@ -99,5 +104,6 @@ check('인증키가 화면 글에 없음', KEY not in log1 + log2)
 os.environ['NEIS_KEY'] = 'WRONG'
 ok, rec, t, _ = run(fetch_schools)
 check('키가 틀리면(4xx) 기다리지 않고 바로 실패', not ok and calls[0] == 1 and t < 5, '부름 %d번' % calls[0])
+check('키가 틀린 것은 우리가 고칠 것 — 메일 오는 실패(1)', last[0] == 1, last[0])
 
 print('FAILS:', fails); sys.exit(1 if fails else 0)

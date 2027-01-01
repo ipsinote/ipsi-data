@@ -5,7 +5,9 @@
 - 하루 호출 한도(ERROR-337)를 만나면 DailyLimit 예외를 내서, 그때까지 받은 것을 저장하고 멈추게 합니다.
 - 잠깐 끊긴 것(주소를 못 찾음 · 시간 초과 · 연결 끊김 · 서버 5xx)은 기다렸다 다시 부릅니다(2027-01-02).
   2027-01-01 23:56 실행이 'Temporary failure in name resolution' 한 번에 13초 만에 실패했고, 12/31 실행은 같은 까닭으로
-  1,721곳 중 558곳을 못 받고도 성공으로 적혔습니다. 점검: python scripts/test_retry.py
+  1,721곳 중 558곳을 못 받고도 성공으로 적혔습니다. 알고 보니 1/1 0시 무렵부터 neis.go.kr 이름 서버 2대가 외국에서 온 물음에
+  답하지 않습니다(한국 통신사 이름 서버로 물으면 나옴 · 깃허브 러너는 미국). 그래서 다시 불러도 안 되면 '안 열림'(끝내는 번호 75)으로
+  갈라 적습니다 — 한국 이름 서버로 바꿔 돌아가지는 않습니다(일부러 막은 것인지 확인 전). 점검: python scripts/test_retry.py
 """
 import datetime
 import http.client
@@ -29,6 +31,13 @@ class NeisError(RuntimeError):
 
 class DailyLimit(NeisError):
     pass
+
+
+class Outage(NeisError):
+    """나이스가 안 열려 못 받음 — 우리 쪽에서 고칠 것이 없음. 끝내는 번호 DOWN(75)으로 알려, 실행은 메일 없이 끝내고 결과 기록에는 실패로 적는다."""
+
+
+DOWN = 75   # 유닉스 sysexits의 EX_TEMPFAIL('잠깐 안 됨 — 나중에 다시')
 
 
 def kst_now():
@@ -59,6 +68,10 @@ def temporary(e):
         return e.code >= 500 or e.code == 429
     # 주소 못 찾음·시간 초과·연결 끊김은 모두 OSError · 답이 JSON이 아니면(점검 안내 화면 등) 그것도 잠깐으로 봄
     return isinstance(e, (OSError, http.client.HTTPException, json.JSONDecodeError, UnicodeDecodeError))
+
+
+def exit_code(e):
+    return DOWN if isinstance(e, Outage) or temporary(e) else 1
 
 
 def http_get(url, timeout=60):

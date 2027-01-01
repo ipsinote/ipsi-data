@@ -11,15 +11,14 @@ jobs:
     steps:
       - run: |
           set +e
-          which dig
-          date -u
-          for h in open.neis.go.kr neis.go.kr www.neis.go.kr www.schoolinfo.go.kr www.keris.or.kr www.moe.go.kr www.data.go.kr; do
-            echo "== $h"
-            getent hosts $h || echo "러너 기본: 못 찾음"
-            for s in 8.8.8.8 1.1.1.1 9.9.9.9 168.126.63.1; do
-              echo "-- @$s: $(dig +time=4 +tries=1 +noall +answer +comments $h A @$s 2>&1 | grep -E 'status:|IN|timed out|no servers' | tr '\n' ' ' | cut -c1-300)"
-            done
-          done
-          echo "== 이름 서버"; for z in neis.go.kr schoolinfo.go.kr go.kr; do echo "-- $z"; dig +time=4 +tries=1 +short NS $z @8.8.8.8; dig +time=4 +tries=1 +noall +authority +answer +comments NS $z @b.dns.kr 2>&1 | head -12; done
-          echo "== 길 따라가기"; dig +time=4 +tries=1 +trace +nodnssec open.neis.go.kr A 2>&1 | tail -25
-          echo "== 열어 보기(키 없이 1건)"; curl -sS -m 20 -o /tmp/o -w '%{http_code} %{remote_ip}\n' 'https://open.neis.go.kr/hub/schoolInfo?Type=json&pIndex=1&pSize=1'; head -c 200 /tmp/o
+          date -u; echo "러너 나라: $(curl -s -m 8 https://www.cloudflare.com/cdn-cgi/trace | grep loc=)"
+          t() { timeout 8 bash -c "exec 3<>/dev/tcp/$2/$3" 2>/dev/null && echo "연결 됨  $1 $2:$3" || echo "연결 안 됨 $1 $2:$3"; }
+          t 나이스개방포털 210.102.102.216 443
+          t 나이스대국민 210.102.118.221 443
+          t 나이스이름서버1 210.102.102.105 53
+          t 나이스이름서버2 210.102.118.200 53
+          t 교육학술정보원 210.102.100.91 443
+          t 학교알리미 123.41.17.9 443
+          t 교육부 27.101.207.36 443
+          for h in open.neis.go.kr; do for s in 127.0.0.53 8.8.8.8 168.126.63.1 210.220.163.82 164.124.101.2; do echo "-- $h @$s: $(dig +time=5 +tries=1 +short $h A @$s 2>&1 | tr '\n' ' ' | cut -c1-120)"; done; done
+          exit 0

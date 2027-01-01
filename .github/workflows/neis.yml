@@ -43,7 +43,7 @@ jobs:
           else
             echo "ready=yes" >> "$GITHUB_OUTPUT"
           fi
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5   # 2027-01-02: v4는 실행할 때마다 'Node.js 20 is deprecated' 경고를 붙여 실패 메일의 오류 수가 부풀었음
         if: steps.key.outputs.ready == 'yes'
         with:
           ref: main   # 2026-12-09: 늦게 시작한 예약도 예약이 생긴 때가 아니라 지금의 main(앞 실행이 올린 status.json·exams.json)을 받음
@@ -73,10 +73,13 @@ jobs:
           print('예약 %s · %s → %s' % (os.environ.get('SCHED') or '-', why, '쉼' if skip == 'yes' else '받음'))
           open(os.environ['GITHUB_OUTPUT'], 'a').write('skip=%s\n' % skip)
           PY
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         if: steps.key.outputs.ready == 'yes' && steps.fresh.outputs.skip != 'yes'
         with:
           python-version: '3.12'
+      - name: 받는 도구 시험(네트워크 없이 1초 — 끊김에 견디는지 · 밀린 학교부터 받는지)
+        if: steps.key.outputs.ready == 'yes' && steps.fresh.outputs.skip != 'yes'
+        run: python scripts/test_retry.py && python scripts/test_rotate.py
       - name: 학교 목록 받기
         if: steps.key.outputs.ready == 'yes' && steps.fresh.outputs.skip != 'yes'
         env:

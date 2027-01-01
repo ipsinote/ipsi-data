@@ -37,7 +37,8 @@ jobs:
         env:
           SCHOOLINFO_KEY: ${{ secrets.SCHOOLINFO_KEY }}
           MODE: ${{ github.event_name == 'schedule' && 'ping' || github.event.inputs.mode || 'diag' }}
-        run: python scripts/fetch_schoolinfo.py "$MODE"
+        # 2027-01-02: 한 달에 한 번뿐이라 잠깐 끊기면 한 달이 빔 → 실패하면 10분 뒤 한 번 더
+        run: python scripts/fetch_schoolinfo.py "$MODE" || { echo '실패 — 10분 뒤 한 번 더'; sleep 600; python scripts/fetch_schoolinfo.py "$MODE"; }
       - name: 바뀐 것이 있으면 저장
         if: always() && (github.event_name == 'schedule' || github.event.inputs.mode == 'run' || github.event.inputs.mode == 'ping')
         run: |

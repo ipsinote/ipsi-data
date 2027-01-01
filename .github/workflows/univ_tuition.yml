@@ -27,7 +27,8 @@ jobs:
         with:
           python-version: '3.12'
       - name: 평균등록금 받기
-        run: python scripts/fetch_tuition.py
+        # 2027-01-02: 한 달에 한 번뿐이라 잠깐 끊기면 한 달이 빔 → 실패하면 10분 뒤 한 번 더
+        run: python scripts/fetch_tuition.py || { echo '실패 — 10분 뒤 한 번 더'; sleep 600; python scripts/fetch_tuition.py; }
       - name: 바뀐 것이 있으면 저장
         if: always()
         run: |

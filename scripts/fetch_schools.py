@@ -18,7 +18,7 @@ import os
 import re
 import sys
 
-from neis import fetch, get_key, kst_today
+from neis import LONG, SHORT, fetch, get_key, kst_today
 
 OUT = os.environ.get('OUT_DIR', 'data')
 DROP_LIMIT = 0.10
@@ -162,7 +162,7 @@ def main(rows=None):
     day = kst_today()
     csv_path = os.path.join(OUT, 'schools.csv')
     if rows is None:
-        rows = fetch('schoolInfo', {}, get_key())
+        rows = fetch('schoolInfo', {}, get_key(), waits=SHORT + LONG)   # 한 쪽이라도 못 받으면 목록 전체를 못 쓰므로 오래 기다림
     schools = [normalize(r) for r in rows]
     schools = [s for s in schools if s['name']]
     new = {key_of(s): s for s in schools}

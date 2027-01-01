@@ -6,6 +6,8 @@
   그래서 깃허브 예약이 하루 빠지거나 자정을 넘겨 돌아도 다음 실행이 밀린 학교를 먼저 받아, 모든 학교를 1주일 안팎에 한 번 새로 받습니다.
   (2026-12-09 전에는 날짜(toordinal % 7)로 몫을 정해, 빠진 날의 몫이 1주일 더 밀렸습니다 — 12/5·12/8 몫 중·고 1,639곳이 8~11일 묵음.)
   처음 한 번은 MODE=all로 전부 받습니다.
+- 잠깐 끊긴 학교는 다시 부르고, 3곳이 이어서 안 되면 누리집이 통째로 안 열리는 것으로 보고 쉬었다 이어 받습니다(모두 18분까지).
+  그래도 오늘 몫의 10% 넘게 못 받으면, 받은 것은 저장하되 실패로 끝냅니다 — 예비 예약이 밀린 학교부터 이어받습니다(2027-01-02).
 - 하루 호출 한도(ERROR-337)에 걸리면 그때까지 받은 것을 저장하고 멈춥니다. 한 번도 못 받은 학교는 다음 실행 때 먼저 받습니다.
 - 학교가 나이스에 올린 행사 이름을 기준으로 거릅니다. 이름이 학교마다 달라서, 거른 이름과 놓친 이름을
   data/exam_names.md에 적어 규칙을 고칠 수 있게 합니다.
@@ -27,13 +29,15 @@ import sys
 import time
 import unicodedata
 
-from neis import fetch, get_key, kst_now, kst_today, DailyLimit, NeisError
+from neis import LONG, fetch, get_key, kst_now, kst_today, safe, temporary, DailyLimit, NeisError
 
 OUT = os.environ.get('OUT_DIR', 'data')
 MODE = os.environ.get('MODE', 'rotate').strip() or 'rotate'
 DAYS_BACK, DAYS_AHEAD, KEEP_PAST = 14, 210, 30
 PAUSE = float(os.environ.get('PAUSE', '0.3'))
 MAX_PER_RUN = int(os.environ.get('MAX_PER_RUN', '2500'))   # 2026-10-21: 하루 5,728+843번 불러도 한도에 안 걸림 → 초등학교를 4일 안에 채움
+STREAK = 3          # 이만큼 이어서 끊기면 그 학교 탓이 아니라 누리집이 통째로 안 열리는 것으로 봄
+MISS_LIMIT = 0.10   # 오늘 몫 중 못 받은 학교가 이보다 많으면 실패로 끝냄(12/31에 32%를 못 받고도 성공으로 적힌 일을 막음)
 LEVELS = tuple(x for x in os.environ.get('LEVELS', 'e,m,h').split(',') if x in ('e', 'm', 'h'))
 
 # v4 (2026-11-15 대표 '이름 규칙만 고치기'): data/exam_names.md '뺀 이름'(10/18~11/14 28번)에서 실제 시험인데 빠진 모양을 더함 —
@@ -54,11 +58,6 @@ OTHER = [('vac', re.compile(r'방학|개학')), ('off', re.compile(r'재량\s*�
 OTHER_EXCLUDE = re.compile(r'토요|공휴일|대체|휴무|봉사|준비|협의|회의|연수\(교원|교직원|교사')
 GRADE_FIELDS = ['ONE_GRADE_EVENT_YN', 'TW_GRADE_EVENT_YN', 'THREE_GRADE_EVENT_YN',
                 'FR_GRADE_EVENT_YN', 'FIV_GRADE_EVENT_YN', 'SIX_GRADE_EVENT_YN']
-
-
-def safe(msg):
-    # never let the API key reach a log or a file
-    return re.sub(r'KEY=[^&\s]+', 'KEY=***', str(msg))
 
 
 def is_exam(name):
@@ -154,7 +153,7 @@ def load_json(path, default):
     return default
 
 
-def main(fetch_school=None, now=None):
+def main(fetch_school=None, now=None, sleep=time.sleep):
     os.makedirs(OUT, exist_ok=True)
     now = now or kst_now()
     today = now.date()
@@ -183,19 +182,36 @@ def main(fetch_school=None, now=None):
         todo = todo[:MAX_PER_RUN]
     stats = collections.Counter()
     names, near, every = collections.Counter(), collections.Counter(), collections.Counter()
-    limit_hit, errors = False, []
-    for s in todo:
+    limit_hit, outage, limit_msg = False, False, []
+    missed = {}                                       # 못 받은 학교 {코드: 오류 글} — 다시 불러 받으면 지움
+    queue, again, streak, waits, waited = collections.deque(todo), set(), 0, list(LONG), 0
+    while queue:
+        s = queue.popleft()
         try:
             rows = fetch_school(s)
         except DailyLimit as e:
             limit_hit = True
-            errors.append(safe(e))
+            limit_msg.append(safe(e))
             break
         except Exception as e:  # one school failing must not stop the rest
-            stats['error'] += 1
-            if len(errors) < 20:
-                errors.append('%s %s: %s' % (s['code'], s['name'], safe(e)))
+            missed[s['code']] = '%s %s: %s' % (s['code'], s['name'], safe(e))
+            if not temporary(e):
+                continue
+            if s['code'] not in again:                # 맨 뒤에서 한 번 더 — 늘 안 되는 학교 하나가 나머지를 막지 않게
+                again.add(s['code'])
+                queue.append(s)
+            streak += 1
+            if streak >= STREAK:
+                if not waits:
+                    outage = True
+                    break
+                w = waits.pop(0)
+                waited += w
+                print('%d곳 이어서 끊김 — %d초 쉬고 이어 받음: %s' % (streak, w, safe(e)), flush=True)
+                sleep(w)
             continue
+        streak = 0
+        missed.pop(s['code'], None)
         stats['fetched'] += 1
         for r in rows:
             n = (r.get('EVENT_NM') or '').strip()
@@ -211,7 +227,10 @@ def main(fetch_school=None, now=None):
         data['schools'][s['code']] = {'r': region, 'n': s['name'], 'lv': s['level'], 'at': today.isoformat(), 'x': ex, 'o': ot}
         if ex:
             stats['with_exams'] += 1
-        time.sleep(PAUSE)
+        sleep(PAUSE)
+    short = len(todo) - stats['fetched']                     # 오늘 몫 중 못 받은 학교(통째로 끊겨 부르지도 못한 학교까지)
+    bad = not limit_hit and short > len(todo) * MISS_LIMIT   # 하루 한도는 예전처럼 성공(다시 돌아도 또 걸림)
+    errors = limit_msg + list(missed.values())
     cut = (today - datetime.timedelta(days=KEEP_PAST)).isoformat()
     for v in data['schools'].values():
         v['x'] = [e for e in v.get('x', []) if e[1] >= cut]
@@ -223,7 +242,7 @@ def main(fetch_school=None, now=None):
         json.dump(data, f, ensure_ascii=False, separators=(',', ':'), sort_keys=True)
     total_with = sum(1 for v in data['schools'].values() if v['x'])
     run = {'date': today.isoformat(), 'mode': MODE, 'planned': len(todo), 'fetched': stats['fetched'],
-           'errors': stats['error'], 'with_exams_today': stats['with_exams'], 'schools_total': len(data['schools']),
+           'errors': len(missed) if limit_hit else short, 'outage': outage, 'waited_sec': waited, 'with_exams_today': stats['with_exams'], 'schools_total': len(data['schools']),
            'schools_with_exams': total_with, 'limit_hit': limit_hit, 'error_samples': errors[:10]}
     with open(os.path.join(OUT, 'exams_run.json'), 'w', encoding='utf-8') as f:
         json.dump(run, f, ensure_ascii=False, indent=1)
@@ -235,10 +254,12 @@ def main(fetch_school=None, now=None):
     with open(os.path.join(OUT, 'exam_names.md'), 'w', encoding='utf-8') as f:
         f.write('\n'.join(lines) + '\n')
     print('시험 날짜: 오늘 %d곳 중 %d곳 받음 · 시험 있는 곳 %d · 오류 %d · 한도 %s · 누적 %d곳(시험 있음 %d)' % (
-        len(todo), stats['fetched'], stats['with_exams'], stats['error'], '걸림' if limit_hit else '안 걸림',
+        len(todo), stats['fetched'], stats['with_exams'], run['errors'], '걸림' if limit_hit else '안 걸림',
         len(data['schools']), total_with))
     if limit_hit:
         print('하루 호출 한도에 걸려, 남은 학교는 다음 실행 때 먼저 받습니다.')
+    if bad:
+        raise NeisError('오늘 몫 %d곳 중 %d곳을 못 받았습니다 — 받은 것은 저장했고, 다음 예약이 밀린 학교부터 이어받습니다' % (len(todo), short))
 
 
 if __name__ == '__main__':

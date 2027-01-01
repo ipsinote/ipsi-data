@@ -1,5 +1,5 @@
 {
- "at": "2027-01-02T00:34:38+09:00",
+ "at": "2027-01-02T08:07:51+09:00",
  "targets": 31,
  "withDates": 18,
  "blockedAll": [
@@ -295,19 +295,19 @@
    "status": "blocked-all",
    "lines": 0,
    "files": 0,
-   "opened": 1,
-   "route": 3,
+   "opened": 3,
+   "route": 1,
    "tried": [
-    {
-     "rank": 3,
-     "status": "robots"
-    },
     {
      "rank": 1,
      "status": "robots"
     },
     {
      "rank": 2,
+     "status": "robots"
+    },
+    {
+     "rank": 3,
      "status": "robots"
     }
    ],

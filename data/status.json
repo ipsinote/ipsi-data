@@ -1,10 +1,10 @@
 {
  "workflow": "neis",
  "conclusion": "failure",
- "event": "workflow_dispatch",
- "runUrl": "https://github.com/ipsinote/ipsi-data/actions/runs/53179458027",
- "startedAt": "2027-01-01T18:18:54Z",
- "finishedAt": "2027-01-01T18:39:27Z",
+ "event": "schedule",
+ "runUrl": "https://github.com/ipsinote/ipsi-data/actions/runs/53195032314",
+ "startedAt": "2027-01-01T20:27:30Z",
+ "finishedAt": "2027-01-01T20:48:06Z",
  "why": "unreachable",
  "downSince": "2026-12-31T15:00:00Z",
  "dns": {

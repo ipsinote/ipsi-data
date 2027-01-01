@@ -3,17 +3,15 @@ name: 학교알리미 받기(사립·국립 초등학교 학생 수)
 # 2026-11-22 대표가 학교알리미 Open API 키를 받아 비밀 값 SCHOOLINFO_KEY에 넣음 · 18:10 대표 '둘 다'(학교 규모 자료 줄 + 맞춰 보기).
 # 저장은 사립·국립 초등학교만(data/schoolinfo/) · 키는 로그에서 가림 · 화면에 쓸 때 출처 '학교알리미(한국교육학술정보원)'.
 on:
-  schedule:
-    - cron: '23 20 1 * *'   # 매달 2일 05:23(한국 시간) — 키 점검(ping): 서울 종로구 하나만 불러 키가 살아 있는지 보고, 공시연도·표본이 바뀌었으면 그때만 전체를 다시 받음
+  # 2027-01-02: 매달 예약과 push 실행을 끔(손으로 돌리기만 남김) — 이 자료(사립·국립 초등학교 학생 수)는 2026-12-08에 손 떼기로 정한 예비 초1에만 쓰였고,
+  #  12/31 낮부터 학교알리미가 외국(깃허브 러너)에서 온 요청을 모두 400으로 거절해 달마다 실패 메일만 왔을 것. 모은 파일(data/schoolinfo)은 보관.
+  #  다시 켤 때: schedule '23 20 1 * *'(매달 2일 05:23 한국 시간 — 키 점검 ping)
   workflow_dispatch:
     inputs:
       mode:
         description: 'diag = 응답 모양만(저장 안 함) · run = 받아서 저장 · ping = 키 점검(시·군·구 하나)'
         required: false
         default: 'diag'
-  push:
-    branches: [main]
-    paths: ['scripts/fetch_schoolinfo.py', '.github/workflows/schoolinfo.yml']
 
 permissions:
   contents: write

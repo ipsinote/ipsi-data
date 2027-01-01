@@ -1,0 +1,25 @@
+name: 나이스 주소 찾기 살펴보기(한 번만)
+on:
+  push:
+    branches: [diag-neis]
+permissions:
+  contents: read
+jobs:
+  look:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - run: |
+          set +e
+          which dig
+          date -u
+          for h in open.neis.go.kr neis.go.kr www.neis.go.kr www.schoolinfo.go.kr www.keris.or.kr www.moe.go.kr www.data.go.kr; do
+            echo "== $h"
+            getent hosts $h || echo "러너 기본: 못 찾음"
+            for s in 8.8.8.8 1.1.1.1 9.9.9.9 168.126.63.1; do
+              echo "-- @$s: $(dig +time=4 +tries=1 +noall +answer +comments $h A @$s 2>&1 | grep -E 'status:|IN|timed out|no servers' | tr '\n' ' ' | cut -c1-300)"
+            done
+          done
+          echo "== 이름 서버"; for z in neis.go.kr schoolinfo.go.kr go.kr; do echo "-- $z"; dig +time=4 +tries=1 +short NS $z @8.8.8.8; dig +time=4 +tries=1 +noall +authority +answer +comments NS $z @b.dns.kr 2>&1 | head -12; done
+          echo "== 길 따라가기"; dig +time=4 +tries=1 +trace +nodnssec open.neis.go.kr A 2>&1 | tail -25
+          echo "== 열어 보기(키 없이 1건)"; curl -sS -m 20 -o /tmp/o -w '%{http_code} %{remote_ip}\n' 'https://open.neis.go.kr/hub/schoolInfo?Type=json&pIndex=1&pSize=1'; head -c 200 /tmp/o
